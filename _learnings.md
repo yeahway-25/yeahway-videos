@@ -63,3 +63,8 @@ Dec 5 cloud run: logged Dec 4 POV + Dec 5 porch-lights Shorts (no stats today; s
 - Personality: quiet, ordinary-looking, underestimated; calm sly smile, never loud; always the one who secretly outsmarts the loud, arrogant person who laughs at him first. Only shows shock when the plot turns.
 - His Shorts: 2026-11-28 "He Filled His Race Kart With 200 Pounds Of Bricks" (https://www.youtube.com/shorts/RtTItpd8n_4; new); 2026-11-26 "He Glued 2,000 Mirrors All Over His House" (https://www.youtube.com/shorts/Rrr_ZQs5s5w; new); 2026-11-15 "He Spray-Painted His Brand-New Bike To Look Like Junk" (https://www.youtube.com/shorts/Odm3tZeUjoM; 12,204 views, 82.6%); 2026-11-16 "He Left His Wipers Up Every Time It Snowed" (29 views, 53.8%); 2026-11-23 "He Poured 100 Buckets Of Water On The Same Sand" (1,163 views, 62.0%).
 - RETIRED: OTIS (teal jacket, orange beanie, glasses). His only Short was deleted by the user as not entertaining. Never use him again.
+
+## LONG-FORM NOTES (2026-12-06 run)
+- CLEANUP ONLY: branch v-2026-12-06-last-one-inside-wins-the-store is ALREADY PUBLISHED (https://www.youtube.com/watch?v=UeE5lrtjw8k). Branch delete failed again (git push --delete: proxy "unexpected disconnect"; gh api DELETE ref: 403). Safe to delete together with the Dec 5 branch; do NOT re-upload.
+- Flow-voice cut detection can misplace a cut when two short lines share one pause (line end < start). Check lines.json for any line shorter than ~0.17 s/word and re-split that line with its neighbours by character length before words.py.
+- Never use ctx.filter drop-shadow for night "glow" on stick figures: it made frames ~5x slower. Draw a light under-stroke pass instead (now in the kit).
