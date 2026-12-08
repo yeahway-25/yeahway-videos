@@ -58,10 +58,12 @@ Dec 5 cloud run: logged Dec 4 POV + Dec 5 porch-lights Shorts (no stats today; s
 | S3-1 | The Real Reason | 2026-12-06 | The Real Reason Mistletoe Is Named After Poop | https://www.youtube.com/shorts/qDSUoRMX7Co | 1,705 at ~1 d (fill 3-d value Thu) | - |
 | S1-1 | Milo Tries | 2026-12-07 | Milo Tries Buying One Banana 🍌 | https://www.youtube.com/shorts/LiQUTLgW-g0 | - | - |
 | S2-1 | One Weird Rule | 2026-12-08 (afternoon) | This Village Has One Weird Rule: Never Wear Yellow 🐐 | https://www.youtube.com/shorts/ZzZ_xThiufg | - | - |
-Rotation note: last slot = S2 (Dec 8 afternoon, Stick Story style). Next run (Dec 8 evening): a ONE-OFF (not S2, not Stick Story, no goats/village/raincoat), then S3, S1, ... Pattern target: S1, S2, one-off, S3, ...
+| (one-off) | creepy twist | 2026-12-08 (evening) | My Advent Calendar Grew An Extra Door 😨 | https://www.youtube.com/shorts/5Zwv7nBrezM | - | - |
+Rotation note: Dec 8 evening = ONE-OFF #8 clean creepy twist (Night File style, 2D, first time; https://www.youtube.com/shorts/5Zwv7nBrezM). Next run (Dec 9 afternoon): S3 The Real Reason (not Night File, not living room/calendar), then S1, S2, one-off ... Pattern target: S1, S2, one-off, S3, ...
 SELF-REVIEW Dec 7 (Mon): too early to judge series (S3-1 one episode: 1,705 in ~1 day, already above the 1,655 last-12 median and above porch-lights 1,605 at 2 d; S1-1 just posted). One-offs since the reset: POV 2,164, porch 1,605, shopping 1,136 (avg 1,635). Decision: no rule change; keep 2-of-3 series rotation; re-check Thursday with 3-day numbers. Long-form episodes are weak (grocery store 79 views, hide-and-seek 53, old compilation 95) — noted for the Sunday task.
 
 ## READY-TO-PUBLISH QUEUE (finished, fully checked Shorts waiting in this Drive folder)
+- CLEANUP ONLY: branch v-2026-12-08-my-advent-calendar-grew-an-extra-door is ALREADY PUBLISHED (https://www.youtube.com/shorts/5Zwv7nBrezM, thumbnail applied in the upload). Delete blocked (git push --delete: 'remote end hung up'; a bulk delete of the older cleanup branches was also refused by the session's safety check). Safe to delete; do NOT re-upload.
 - CLEANUP ONLY: branch v-2026-12-08-this-village-has-one-weird-rule-never-wear-yellow is ALREADY PUBLISHED (https://www.youtube.com/shorts/ZzZ_xThiufg, thumbnail applied in the upload). Delete blocked (git push --delete: 'remote end hung up'). Safe to delete; do NOT re-upload.
 - CLEANUP ONLY: branch v-2026-12-07-milo-tries-buying-one-banana is ALREADY PUBLISHED (https://www.youtube.com/shorts/LiQUTLgW-g0). Delete blocked again (git push --delete: 'unexpected disconnect'). Safe to delete; do NOT re-upload.
 - NOTE: the 'Stampede' entry below has no GitHub branch (old Drive-era item), so QUEUE FIRST cannot apply to it.
@@ -81,6 +83,9 @@ SELF-REVIEW Dec 7 (Mon): too early to judge series (S3-1 one episode: 1,705 in ~
 - Personality: quiet, ordinary-looking, underestimated; calm sly smile, never loud; always the one who secretly outsmarts the loud, arrogant person who laughs at him first. Only shows shock when the plot turns.
 - His Shorts: 2026-12-07 "Milo Tries Buying One Banana" (https://www.youtube.com/shorts/LiQUTLgW-g0; S1 ep 1; new; supermarket kit in Claude project doc claude/supermarket-kit.md); 2026-11-28 "He Filled His Race Kart With 200 Pounds Of Bricks" (https://www.youtube.com/shorts/RtTItpd8n_4; new); 2026-11-26 "He Glued 2,000 Mirrors All Over His House" (https://www.youtube.com/shorts/Rrr_ZQs5s5w; new); 2026-11-15 "He Spray-Painted His Brand-New Bike To Look Like Junk" (https://www.youtube.com/shorts/Odm3tZeUjoM; 12,204 views, 82.6%); 2026-11-16 "He Left His Wipers Up Every Time It Snowed" (29 views, 53.8%); 2026-11-23 "He Poured 100 Buckets Of Water On The Same Sand" (1,163 views, 62.0%).
 - RETIRED: OTIS (teal jacket, orange beanie, glasses). His only Short was deleted by the user as not entertaining. Never use him again.
+
+## NIGHT FILE 2D NOTES (2026-12-08 evening)
+- Night File drawn fully in 2D (kit.js figure/beam/filmLook, no three.js engine) renders 1,128 frames in ~85 s, so there is time for 2 QA passes. Removed main.js fade-in/out; captions swapped to Inter Black white/yellow spoken word at y 1345; '?nocap=1' (QS env) renders caption-free frames for thumbnails.
 
 ## LONG-FORM NOTES (2026-12-06 run)
 - CLEANUP ONLY: branch v-2026-12-06-last-one-inside-wins-the-store is ALREADY PUBLISHED (https://www.youtube.com/watch?v=UeE5lrtjw8k). Branch delete failed again (git push --delete: proxy "unexpected disconnect"; gh api DELETE ref: 403). Safe to delete together with the Dec 5 branch; do NOT re-upload.
