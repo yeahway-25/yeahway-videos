@@ -1,4 +1,5 @@
 # Yeahway Shorts: performance table and current rules
+Dec 9 afternoon cloud run (Wednesday): no stats (Mon/Thu only). Published S3 'The Real Reason' ep 2 in Paper Atlas (kit now has acting faces, bigger heads, tophat/reader roles, hand props; karaoke captions y 1345; 'parlor' music + stamp/snip/ding cues). Music level raised to -15 dB under voice (at -24 it was inaudible in gaps).
 Dec 8 afternoon cloud run (Tuesday): no stats (Mon/Thu only). Published S2 'One Weird Rule' ep 1 in Stick Story (new vertical alpine-village kit, karaoke captions y 1405, procedural polka music + bell/rumble/whistle/bleat/chomp cues).
 Dec 7 cloud Short run (Monday): stats via Zapier videos API (views/likes/comments only; stayed % not available from the cloud). Published S1 'Milo Tries' ep 1. Self-review below.
 Dec 6 cloud Short run: first series episode (S3 The Real Reason, ep 1); no stats (Sunday). Inside Out style used for the first time: fast 2D (~50 s render), karaoke yellow spoken word captions at y 1350 size 86, fade-in/out removed from main.js, new 'holiday' music bed + chirp/splat cues in mix.py.
@@ -59,7 +60,8 @@ Dec 5 cloud run: logged Dec 4 POV + Dec 5 porch-lights Shorts (no stats today; s
 | S1-1 | Milo Tries | 2026-12-07 | Milo Tries Buying One Banana 🍌 | https://www.youtube.com/shorts/LiQUTLgW-g0 | - | - |
 | S2-1 | One Weird Rule | 2026-12-08 (afternoon) | This Village Has One Weird Rule: Never Wear Yellow 🐐 | https://www.youtube.com/shorts/ZzZ_xThiufg | - | - |
 | (one-off) | creepy twist | 2026-12-08 (evening) | My Advent Calendar Grew An Extra Door 😨 | https://www.youtube.com/shorts/5Zwv7nBrezM | - | - |
-Rotation note: Dec 8 evening = ONE-OFF #8 clean creepy twist (Night File style, 2D, first time; https://www.youtube.com/shorts/5Zwv7nBrezM). Next run (Dec 9 afternoon): S3 The Real Reason (not Night File, not living room/calendar), then S1, S2, one-off ... Pattern target: S1, S2, one-off, S3, ...
+| S3-2 | The Real Reason | 2026-12-09 (afternoon) | The Real Reason We Say OK 🤔 | https://www.youtube.com/shorts/iMR23u2nJ9M | - | - |
+Rotation note: Dec 9 afternoon = S3-2 'The Real Reason We Say OK' (Paper Atlas, 1839 Boston newspapers, choice-cliff ending). Next run (Dec 9 EVENING): S1 Milo Tries ep 2 (not Paper Atlas, not newspapers/Boston/phone props, ending not a question cliff), then S2, one-off, S3 ... Pattern target: S1, S2, one-off, S3, ...
 SELF-REVIEW Dec 7 (Mon): too early to judge series (S3-1 one episode: 1,705 in ~1 day, already above the 1,655 last-12 median and above porch-lights 1,605 at 2 d; S1-1 just posted). One-offs since the reset: POV 2,164, porch 1,605, shopping 1,136 (avg 1,635). Decision: no rule change; keep 2-of-3 series rotation; re-check Thursday with 3-day numbers. Long-form episodes are weak (grocery store 79 views, hide-and-seek 53, old compilation 95) — noted for the Sunday task.
 
 ## READY-TO-PUBLISH QUEUE (finished, fully checked Shorts waiting in this Drive folder)
