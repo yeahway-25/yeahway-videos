@@ -1,0 +1,123 @@
+{
+ "title": "This Flight Has One Weird Rule: Never Clap",
+ "voice": "am_adam",
+ "speed": 1.12,
+ "lead": 0.1,
+ "outro": 0.7,
+ "gap": 0.45,
+ "music": "bounce+disco",
+ "sources": [
+  "Original made-up comedy story (fiction)."
+ ],
+ "lines": [
+  {
+   "text": "This guy clapped when the plane landed,"
+  },
+  {
+   "text": "and the whole plane screamed.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "A flight attendant dove across three rows to grab his hands.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Too late.",
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "See, on Flight Eighty-Eight, there's one rule:"
+  },
+  {
+   "text": "nobody claps.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Then the cockpit door slid open,"
+  },
+  {
+   "text": "and out stepped Captain Gary,"
+  },
+  {
+   "text": "in a sequin jacket, with a mic.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Thank you! You've been a beautiful crowd!",
+   "voice": "bm_george",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "The lights went purple,"
+  },
+  {
+   "text": "and a disco ball dropped out of the overhead bin.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "The lady next to him whispered,",
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "It's not a rule. It's a hostage situation.",
+   "voice": "af_bella",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "He sang eleven songs,"
+  },
+  {
+   "text": "did a costume change,"
+  },
+  {
+   "text": "and a magic trick with a seatbelt.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Ninety minutes, parked at the gate.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Finally, he bowed, and everyone grabbed their bags,",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "until a kid in row three yelled,",
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Encore!",
+   "voice": "af_bella",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Gary teared up.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "For you, buddy? The whole album.",
+   "voice": "bm_george",
+   "speed": 1.0,
+   "para": true
+  }
+ ],
+ "music_switch": 10.75
+}
