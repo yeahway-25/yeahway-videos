@@ -1,0 +1,128 @@
+{
+ "duration": 41.441,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "rumble",
+   "dur": 3.2,
+   "gain": 0.8
+  },
+  {
+   "t": 4.892,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 6.414,
+   "type": "chirp",
+   "gain": 0.35
+  },
+  {
+   "t": 9.179,
+   "type": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 11.237,
+   "type": "rumble",
+   "dur": 2,
+   "gain": 0.6
+  },
+  {
+   "t": 13.055,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 14.051,
+   "type": "pop",
+   "gain": 0.8
+  },
+  {
+   "t": 15.44,
+   "type": "plop",
+   "gain": 0.9
+  },
+  {
+   "t": 15.49,
+   "type": "gulp",
+   "gain": 0.5
+  },
+  {
+   "t": 18.051,
+   "type": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 19.963,
+   "type": "boing",
+   "gain": 0.5
+  },
+  {
+   "t": 20.942,
+   "type": "tock",
+   "gain": 0.6
+  },
+  {
+   "t": 23.33,
+   "type": "gulp",
+   "gain": 0.9
+  },
+  {
+   "t": 23.35,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 28.418,
+   "type": "rumble",
+   "dur": 3,
+   "gain": 0.9
+  },
+  {
+   "t": 28.878,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 29.128,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 30.328,
+   "type": "slam",
+   "gain": 0.7
+  },
+  {
+   "t": 31.403,
+   "type": "pop",
+   "gain": 0.9
+  },
+  {
+   "t": 33.411,
+   "type": "boing",
+   "gain": 0.9
+  },
+  {
+   "t": 35.709,
+   "type": "stamp",
+   "gain": 0.4
+  },
+  {
+   "t": 36.585,
+   "type": "ding",
+   "gain": 0.8
+  },
+  {
+   "t": 36.985,
+   "type": "sparkle",
+   "gain": 0.6
+  },
+  {
+   "t": 39.896,
+   "type": "tock",
+   "gain": 0.6
+  }
+ ]
+}
