@@ -150,11 +150,21 @@ export const rollAt = (z) => { const k = clamp((14 - z) / 0.1, 0, 1399); const i
 
 export function snowball(scene) {
   const g = new THREE.Group(); scene.add(g);
-  const tex = WD.canvasTex('ballsnow', 512, 256, (c, w, h) => { c.fillStyle = '#F2F7FC'; c.fillRect(0, 0, w, h);
+  const tex = WD.canvasTex('ballsnow', 512, 256, (c, w, h) => { c.fillStyle = '#EAF1FA'; c.fillRect(0, 0, w, h);
     for (let i = 0; i < 1400; i++) { c.fillStyle = i % 4 ? 'rgba(170,195,225,0.07)' : 'rgba(255,255,255,0.95)'; c.beginPath(); c.arc(rnd(i) * w, rnd(i * 3.3) * h, 2 + rnd(i * 7) * 7, 0, 7); c.fill(); }
-    for (let i = 0; i < 60; i++) { c.fillStyle = 'rgba(120,110,100,0.35)'; c.beginPath(); c.arc(rnd(i * 17) * w, rnd(i * 19) * h, 1.5 + rnd(i) * 2.5, 0, 7); c.fill(); } }, [2, 1]);
+    for (let i = 0; i < 60; i++) { c.fillStyle = 'rgba(120,110,100,0.35)'; c.beginPath(); c.arc(rnd(i * 17) * w, rnd(i * 19) * h, 1.5 + rnd(i) * 2.5, 0, 7); c.fill(); }
+    // rolled-up layers: wavy blue-grey bands, like a real rolled snowball
+    for (let b = 0; b < 9; b++) { const y0 = (b + 0.5) * h / 9; c.strokeStyle = b % 2 ? 'rgba(110,140,190,0.32)' : 'rgba(140,165,210,0.24)'; c.lineWidth = 3 + rnd(b) * 5; c.beginPath();
+      for (let x = 0; x <= w; x += 8) { const y = y0 + Math.sin(x * 0.03 + b) * 6 + Math.sin(x * 0.011 + b * 2) * 9; x ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); }
+    // things it picked up: leaves, twigs, a mitten, a sock
+    for (let i = 0; i < 26; i++) { const x = rnd(i * 41 + 3) * w, y = rnd(i * 43 + 5) * h; c.save(); c.translate(x, y); c.rotate(rnd(i * 7) * 6);
+      if (i % 3 === 0) { c.strokeStyle = '#5A3A22'; c.lineWidth = 3; c.beginPath(); c.moveTo(-14, 0); c.lineTo(14, 0); c.moveTo(4, 0); c.lineTo(10, -7); c.stroke(); }
+      else { c.fillStyle = ['#C9662E', '#D99A2B', '#8E3A26'][i % 3]; c.beginPath(); c.ellipse(0, 0, 8, 4, 0, 0, 7); c.fill(); }
+      c.restore(); }
+    [[0.2, 0.35, '#D8343F'], [0.7, 0.62, '#3C6FB6']].forEach(([u, v, col]) => { c.fillStyle = col; c.strokeStyle = '#1F1C33'; c.lineWidth = 3; c.beginPath(); c.roundRect(u * w - 12, v * h - 16, 24, 32, 10); c.fill(); c.stroke(); c.beginPath(); c.ellipse(u * w + 12, v * h, 7, 9, 0, 0, 7); c.fill(); c.stroke(); });
+  }, [2, 1]);
   const spin = new THREE.Group(); g.add(spin);
-  const skin = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 5), M({ map: tex, roughness: 1.0, color: '#FFFFFF', envMapIntensity: 0.6, emissive: '#8A9CC0', emissiveIntensity: 0.55 }));
+  const skin = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 5), M({ map: tex, roughness: 1.0, color: '#FFFFFF', envMapIntensity: 0.6, emissive: '#7F93BF', emissiveIntensity: 0.16 }));
   // lumpy: perturb the vertices a little
   { const p = skin.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const v = V3(p.getX(i), p.getY(i), p.getZ(i)); const n = 1 + (Math.sin(v.x * 7.1) * Math.sin(v.y * 6.3) * Math.sin(v.z * 5.7)) * 0.035; v.multiplyScalar(n); p.setXYZ(i, v.x, v.y, v.z); } skin.geometry.computeVertexNormals(); }
   skin.castShadow = skin.receiveShadow = true; spin.add(skin);

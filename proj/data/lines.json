@@ -1,5 +1,5 @@
 {
- "duration": 41.441,
+ "duration": 41.89,
  "voice": "am_adam",
  "speed": 1.12,
  "lines": [
@@ -23,117 +23,117 @@
   },
   {
    "i": 3,
-   "text": "Cute snowball, buddy.",
+   "text": "Aww, cute. Is it gonna eat me?",
    "start": 6.955,
-   "end": 7.994
+   "end": 8.443
   },
   {
    "i": 4,
    "text": "So Milo rolled harder.",
-   "start": 8.294,
-   "end": 9.565
+   "start": 8.743,
+   "end": 10.014
   },
   {
    "i": 5,
    "text": "And the hill said, thanks, I'll take it from here.",
-   "start": 9.815,
-   "end": 12.03
+   "start": 10.264,
+   "end": 12.479
   },
   {
    "i": 6,
    "text": "It ate a mailbox,",
-   "start": 12.43,
-   "end": 13.516
+   "start": 12.879,
+   "end": 13.965
   },
   {
    "i": 7,
    "text": "a garden gnome,",
-   "start": 13.516,
-   "end": 14.406
+   "start": 13.965,
+   "end": 14.855
   },
   {
    "i": 8,
    "text": "and a guy's whole hot tub,",
-   "start": 14.406,
-   "end": 15.59
+   "start": 14.855,
+   "end": 16.039
   },
   {
    "i": 9,
    "text": "with the guy still in it.",
-   "start": 15.9,
-   "end": 16.853
+   "start": 16.349,
+   "end": 17.302
   },
   {
    "i": 10,
    "text": "He's fine. He's waving.",
-   "start": 17.153,
-   "end": 18.398
+   "start": 17.602,
+   "end": 18.847
   },
   {
    "i": 11,
    "text": "A delivery guy dodged it.",
-   "start": 18.748,
-   "end": 20.135
+   "start": 19.197,
+   "end": 20.584
   },
   {
    "i": 12,
    "text": "The package didn't.",
-   "start": 20.255,
-   "end": 21.286
+   "start": 20.704,
+   "end": 21.735
   },
   {
    "i": 13,
    "text": "Then Brad's giant inflatable snowman.",
-   "start": 21.636,
-   "end": 23.803
+   "start": 22.085,
+   "end": 24.252
   },
   {
    "i": 14,
    "text": "And Brad, still holding the plug.",
-   "start": 24.003,
-   "end": 25.543
+   "start": 24.452,
+   "end": 25.992
   },
   {
    "i": 15,
    "text": "At the bottom, the snowman contest was picking a winner.",
-   "start": 25.943,
-   "end": 28.468
+   "start": 26.392,
+   "end": 28.917
   },
   {
    "i": 16,
    "text": "It stopped right at the judges' table.",
-   "start": 28.768,
-   "end": 30.621
+   "start": 29.217,
+   "end": 31.07
   },
   {
    "i": 17,
    "text": "Brad's head popped out the top,",
-   "start": 30.921,
-   "end": 32.201
+   "start": 31.37,
+   "end": 32.65
   },
   {
    "i": 18,
    "text": "and a kid added a carrot.",
-   "start": 32.451,
-   "end": 33.665
+   "start": 32.9,
+   "end": 34.114
   },
   {
    "i": 19,
    "text": "That face! So angry! So real!",
-   "start": 33.965,
-   "end": 35.886
+   "start": 34.414,
+   "end": 36.335
   },
   {
    "i": 20,
    "text": "First place: Milo.",
-   "start": 36.186,
-   "end": 37.331
+   "start": 36.635,
+   "end": 37.78
   },
   {
    "i": 21,
    "text": "Brad's still in there. He'll be out by April.",
-   "start": 37.731,
-   "end": 40.091
+   "start": 38.18,
+   "end": 40.54
   }
  ]
 }

@@ -1,7 +1,7 @@
 // MILO TRIES BUILDING A SNOWMAN — shot list. One snowy hill set; every shot poses everyone it needs (frames render
 // out of order), places the runaway snowball, moves the camera.
 import * as THREE from 'three';
-import { ctx, clamp, lerp, seg, eo, eio, eob } from './core/lib.js';
+import { ctx, clamp, lerp, seg, eo, eio, eob, rnd } from './core/lib.js';
 import { L, Le, Wd, T } from './core/timing.js';
 import { camera } from './core/engine.js';
 import * as WD from './core/world.js';
@@ -36,7 +36,7 @@ export function buildShots(E) {
   const LK = { day: { bloom: 0.16, aperture: 0.0009, maxblur: 0.007 }, close: { bloom: 0.16, aperture: 0.0016, maxblur: 0.009 } };
   const shoot = (scene, people, from, to, at, at2, k, look, focus) => {
     const f = look.fov || 46; if (cam.fov !== f) { cam.fov = f; cam.updateProjectionMatrix(); }
-    cam.position.copy(mix(from, to, k)); const tgt = at2 ? mix(at, at2, k) : at; cam.lookAt(tgt);
+    cam.position.copy(mix(from, to, k)); const tgt = at2 ? mix(at, at2, k) : at; cam.lookAt(tgt); if (look.roll) cam.rotateZ(look.roll);
     people.forEach((p) => p.face(cam));
     E.render(scene, cam, { ...look, focus: focus ?? cam.position.distanceTo(tgt) });
   };
@@ -83,32 +83,41 @@ export function buildShots(E) {
   };
   const groundY = (x, z) => hy(z) + (Math.abs(x) > 4.0 ? 0.12 : 0);
 
-  // ── 1 · HOOK: Milo sprints at us, the giant snowball right behind him ──
-  add({ id: 'S01', at: 0, note: 'FRAME 0: Milo sprinting at camera, giant snowball filling the frame behind him', draw(lt, d, t, blit) {
-    const zm = -50 - lt * 5.5, bz = zm + 2.9; FX(); world(bz, { x: 0.15 });
-    only(milo, tubGuy); milo.at(-0.15, hy(zm), zm).set({ legs: 'run', phase: t * 15, mood: 'shock', sweat: 1, armL: [150, 30], armR: [160, 20], lean: -6, bob: Math.abs(Math.sin(t * 15)) * 10, talk: 1, look: [0, -0.2] });
-    tubRide(); tubGuy.set({ legs: 'sit', mood: 'happy', armR: [150, 30], armL: [60, 70], holdL: PROPS.mug });
-    spray.spray(V3(0.15, hy(bz) + 0.1, bz + 1.0), t, 1.4, V3(0, 0, 1));
-    const k = lt / Math.max(d, 0.6);
-    shoot(scene, ALL(), V3(0.5, hy(zm - 2.05) + 0.55, zm - 2.05), V3(0.45, hy(zm - 1.85) + 0.6, zm - 1.85), V3(0.0, hy(zm) + 2.3, zm + 1.6), null, k, { ...LK.close, fov: 66 }, 2.6);
-    blit();
+  // ── 1 · HOOK: Milo sprints at us screaming, the giant junk-covered snowball (hot tub guy, Brad) right behind him ──
+  // 2D speed lines + snow chunks flying past the lens
+  const speedLines = (t, a = 1) => { ctx.save(); ctx.globalAlpha = a; for (let i = 0; i < 26; i++) { const ang = rnd(i) * 6.283, k = (t * 2.2 + rnd(i * 3)) % 1; const r0 = 620 + k * 500, r1 = r0 + 140 + rnd(i * 5) * 160;
+      ctx.strokeStyle = 'rgba(255,255,255,' + (0.55 * (1 - k)) + ')'; ctx.lineWidth = 4 + rnd(i * 7) * 6; ctx.beginPath(); ctx.moveTo(540 + Math.cos(ang) * r0, 900 + Math.sin(ang) * r0 * 1.3); ctx.lineTo(540 + Math.cos(ang) * r1, 900 + Math.sin(ang) * r1 * 1.3); ctx.stroke(); }
+    for (let i = 0; i < 9; i++) { const k = (t * 1.3 + rnd(i * 11)) % 1, ang = rnd(i * 13) * 6.283, rr = 200 + k * 900, sz = 18 + k * 70; const x = 540 + Math.cos(ang) * rr, y = 760 + Math.sin(ang) * rr * 1.1;
+      ctx.fillStyle = 'rgba(246,250,255,' + (0.95 * (1 - k * 0.6)) + ')'; ctx.strokeStyle = 'rgba(31,28,51,0.85)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.ellipse(x, y, sz, sz * 0.8, ang, 0, 6.283); ctx.fill(); ctx.stroke(); }
+    ctx.restore(); };
+  const bradSide = (t) => { const sp = B.surf(V3(-1, 0.1, 0), 1.0); brad.at(sp.x - 0.25, sp.y - 0.95, sp.z).set({ legs: 'jump', mood: 'shock', armR: [165, 0], holdR: PROPS.plug, armL: [120 + Math.sin(t * 14) * 25, 60], lean: -30 + Math.sin(t * 10) * 12, talk: 1 }); };
+  add({ id: 'S01', at: 0, note: 'FRAME 0: Milo huge, mid-sprint at camera, screaming; dutch tilt; the giant junk-covered snowball right behind with the hot-tub guy + Brad stuck on it', draw(lt, d, t, blit) {
+    const zm = -50 - lt * 5.5, bz = zm + 4.0; FX(); world(bz, { x: 0.35 });
+    only(milo, tubGuy, brad); milo.at(0.05, hy(zm), zm).set({ legs: 'sprint', phase: 1.3 + t * 15, mood: 'scream', sweat: 1, armL: [150 + Math.sin(t * 15) * 15, -50], armR: [140 - Math.sin(t * 15) * 15, 50], lean: -5 + Math.sin(t * 15) * 2, bob: Math.abs(Math.sin(t * 15)) * 10, talk: 1, look: [0, 0] });
+    { const c = B.group.position, R = B.r; const tp = c.clone().add(V3(-0.5, 0.55, -0.67).normalize().multiplyScalar(R * 0.98)); sTub.position.copy(tp); sTub.position.y -= 0.35; sTub.rotation.set(-0.55, 0.3, 0.3);
+      tubGuy.at(tp.x, tp.y + 0.2, tp.z - 0.35).set({ legs: 'sit', mood: 'laugh', armR: [150 + Math.sin(t * 12) * 14, 30], armL: [60, 70], holdL: PROPS.mug });
+      const bp = c.clone().add(V3(1.05, 0.55, -R * 0.84)); brad.at(bp.x, bp.y - 0.9, bp.z).set({ legs: 'jump', mood: 'scream', armR: [165, 0], holdR: PROPS.plug, armL: [120 + Math.sin(t * 14) * 25, 60], lean: -25 + Math.sin(t * 10) * 12, talk: 1 }); }
+    spray.spray(V3(0.35, hy(bz) + 0.1, bz + 1.0), t, 1.6, V3(0, 0, 1));
+    const k = lt / Math.max(d, 0.6), shake = Math.sin(t * 47) * 0.02;
+    shoot(scene, ALL(), V3(0.3 + shake, hy(zm - 1.45) + 0.6, zm - 1.45), V3(0.28, hy(zm - 1.32) + 0.62, zm - 1.32), V3(0.15, hy(zm) + 2.1, zm + 2.5), null, k, { ...LK.close, fov: 72, roll: 0.2 + shake * 2 }, 1.5);
+    blit(); speedLines(t);
   } });
   cue(0.02, 'rumble', { dur: 3.2, gain: 0.8 });
   function tubRide() { const p = sTub.position; tubGuy.at(p.x + 0.15, p.y + 0.15, p.z); return V3(p.x, p.y + 0.9, p.z); }
 
   add({ id: 'S02', at: 0.72, note: 'side tracking: Milo + snowball racing down the street, Brad flapping on its side', draw(lt, d, t, blit) {
     const zm = -54 - lt * 5.5, bz = zm + 2.7; FX(); world(bz, { x: 0.3 });
-    only(milo, tubGuy); milo.at(-0.4, hy(zm), zm).set({ legs: 'run', phase: t * 15, mood: 'shock', sweat: 1, armL: [120, 50], armR: [140, 30], lean: -8, look: [0.6, -0.2] });
-    tubRide(); tubGuy.set({ legs: 'sit', mood: 'happy', armR: [150 + Math.sin(t * 12) * 14, 30], armL: [60, 70], holdL: PROPS.mug });
+    only(milo, tubGuy); milo.at(-0.4, hy(zm), zm).set({ legs: 'sprint', phase: t * 15, mood: 'scream', sweat: 1, armL: [150, 50], armR: [140, -30], lean: -5, look: [0.6, -0.2], talk: 1 });
+    tubRide(); tubGuy.set({ legs: 'sit', mood: 'laugh', armR: [150 + Math.sin(t * 12) * 14, 30], armL: [60, 70], holdL: PROPS.mug });
     spray.spray(V3(0.3, hy(bz) + 0.1, bz + 1.0), t, 1.4);
-    shoot(scene, ALL(), V3(1.9, hy(zm - 2.3) + 1.35, zm - 2.3), V3(1.85, hy(zm - 2.5) + 1.4, zm - 2.5), V3(-0.35, hy(zm) + 1.45, zm + 0.6), null, lt / d, { ...LK.day, fov: 58 });
+    shoot(scene, ALL(), V3(-1.3, hy(zm - 2.5) + 1.2, zm - 2.5), V3(-1.15, hy(zm - 2.7) + 1.25, zm - 2.7), V3(-0.25, hy(zm) + 1.8, zm + 1.6), null, lt / d, { ...LK.day, fov: 60 });
     blit();
   } });
 
   add({ id: 'S03', at: Wd('now', 0) - 0.15, note: 'tight on Milo: looks back over his shoulder, then at us; push-in on "chasing him"', draw(lt, d, t, blit) {
     const zm = -58 - lt * 5.5, bz = zm + 2.6; FX(); world(bz, { x: 0.2 });
     only(milo); const back = t < Wd('chasing', 0) - 0.05;
-    milo.at(-0.05, hy(zm), zm).set({ legs: 'run', phase: t * 15, mood: back ? 'worried' : 'shock', sweat: 1, armL: [110, 40], armR: [120, 40], look: back ? [0.9, -0.6] : [0, 0.1], talk: back ? 0 : 0.7 });
+    milo.at(-0.05, hy(zm), zm).set({ legs: 'sprint', phase: t * 15, mood: 'scream', sweat: 1, armL: [150 + Math.sin(t * 15) * 15, 40], armR: [140, -30], look: back ? [0.9, -0.6] : [0, 0.1], talk: 1 });
     spray.spray(V3(0.2, hy(bz) + 0.1, bz + 1.0), t, 1.3);
     shoot(scene, ALL(), V3(-1.0, hy(zm - 1.8) + 0.4, zm - 1.8), V3(-0.9, hy(zm - 1.5) + 0.45, zm - 1.5), V3(-0.3, hy(zm) + 1.8, zm + 1.0), null, eio(clamp(lt / d)), { ...LK.close, fov: 64 }, 2.0);
     blit();
@@ -140,7 +149,7 @@ export function buildShots(E) {
   cue(Wd('laughed', 2), 'chirp', { gain: 0.35 });
   add({ id: 'S07', at: cut(3) - 0.05, note: 'close on Brad: "Cute snowball, buddy." smug', draw(lt, d, t, blit) {
     FX(); world(14, { show: false }); H.infl.wobble(t);
-    only(brad); brad.at(-6.5, hy(-28) + 0.13, -27.7).set({ mood: 'smug', talk: talk(t, t < Le(3)), armL: [95, 70], armR: [20, 10], blink: blink(t, 1) });
+    only(brad); brad.at(-6.5, hy(-28) + 0.13, -27.7).set({ mood: t < Wd('eat', 3) - 0.1 ? 'smug' : 'laugh', talk: talk(t, t < Le(3)), armL: [95, 70], armR: [40, 20], holdR: PROPS.plug, blink: blink(t, 1) });
     shoot(scene, ALL(), V3(-4.6, hy(-26.4) + 1.75, -26.3), V3(-5.0, hy(-26.7) + 1.72, -26.6), V3(-6.55, hy(-28) + 1.55, -27.75), null, eio(clamp(lt / d)), { ...LK.close, fov: 46 });
     blit();
   } });
@@ -170,9 +179,9 @@ export function buildShots(E) {
   } });
   add({ id: 'S11', at: Wd('take', 5) - 0.25, note: 'crane: the snowball barrels down the hill, growing; Milo tiny, running after it', draw(lt, d, t, blit) {
     const bz = -4.2 - lt * 3.2; FX(); world(bz);
-    only(milo); milo.at(-0.8, hy(1 - lt * 3), 1 - lt * 3).set({ legs: 'run', phase: t * 14, mood: 'shock', armL: [140, 20], armR: [140, 20] });
+    const mz = -1.2 - lt * 3; only(milo); milo.at(-0.6, hy(mz), mz).set({ legs: 'sprint', phase: t * 14, mood: 'scream', armL: [150, 20], armR: [110, -20], look: [0.7, -0.4], talk: 1 });
     spray.spray(V3(B.group.position.x, hy(bz) + 0.05, bz + 0.5), t, 0.6);
-    { const c = B.group.position; shoot(scene, ALL(), V3(c.x + 1.6, c.y + 1.6, c.z + 3.4), V3(c.x + 1.2, c.y + 1.3, c.z + 2.6), V3(c.x, c.y, c.z - 0.5), null, eio(clamp(lt / d)), { ...LK.day, fov: 54 }); }
+    { const c = B.group.position; shoot(scene, ALL(), V3(0.4, hy(mz + 2.6) + 1.3, mz + 2.6), V3(0.2, hy(mz + 2.2) + 1.25, mz + 2.2), V3(lerp(-0.6, c.x, 0.4), hy(mz - 2) + 1.0, mz - 3), null, eio(clamp(lt / d)), { ...LK.day, fov: 58 }); }
     blit();
   } });
   cue(Wd('take', 5), 'rumble', { dur: 2.0, gain: 0.6 });
@@ -203,7 +212,7 @@ export function buildShots(E) {
       only(tubGuy);
       if (t < hit) { tubGuy.at(tp.x, tp.y + 0.1, tp.z).set({ legs: 'sit', mood: t > hit - 0.6 ? 'shock' : 'happy', armR: [70, 80], holdR: PROPS.mug, armL: [40, 30], blink: blink(t) }); steam.steam(V3(tp.x, tp.y + 0.7, tp.z), t); }
       else { tubRide(); tubGuy.set({ legs: 'sit', mood: 'shock', armR: [150, 20], holdR: PROPS.mug, armL: [140, 20] }); burst.burst(V3(tp.x, tp.y + 0.6, tp.z), clamp((t - hit) / 0.5), 1.0, 1.0); }
-      shoot(scene, ALL(), V3(3.4, hy(-21.6) + 2.0, -21.6), V3(3.7, hy(-21.3) + 1.9, -21.2), V3(6.5, hy(-19) + 1.1, -18.6), null, eio(clamp(lt / d)), { ...LK.day, fov: 48 });
+      shoot(scene, ALL(), V3(1.4, hy(-24.6) + 2.6, -24.6), V3(1.8, hy(-24.1) + 2.5, -24.1), V3(6.2, hy(-19) + 1.1, -18.8), null, eio(clamp(lt / d)), { ...LK.day, fov: 52 });
       blit();
     } });
     cue(hit, 'plop', { gain: 0.9 }); cue(hit + 0.05, 'gulp', { gain: 0.5 }); }
@@ -246,11 +255,12 @@ export function buildShots(E) {
       blit();
     } });
     cue(st + 0.12, 'boing', { gain: 0.5 }); }
-  add({ id: 'S19', at: cut(12) - 0.08, note: 'the parcel stuck on the rolling snowball; push-in on it ("The package didn\'t.")', draw(lt, d, t, blit) {
-    const bz = -24.8 - lt * 1.6; FX(); world(bz, { roll: 2.4 + lt * 0.5 });
-    only(courier); courier.at(cxx + 1.6, hy(cz) + 0.12, cz).set({ legs: 'sit', mood: 'sad', armL: [40, 20], armR: [40, 20] });
-    const pp = new THREE.Vector3(); sPar.getWorldPosition(pp); const n = pp.clone().sub(B.group.position).normalize();
-    shoot(scene, ALL(), pp.clone().addScaledVector(n, 5.0).add(V3(1.6, 0.6, 0)), pp.clone().addScaledVector(n, 3.6).add(V3(1.2, 0.4, 0)), pp, null, eio(clamp(lt / d)), { ...LK.close, fov: 46 });
+  add({ id: 'S19', at: cut(12) - 0.08, note: 'courier sits in the snowbank, empty hands; behind him the snowball rolls away with his parcel stuck on it', draw(lt, d, t, blit) {
+    const bz = -25.2 - lt * 2.2; FX(); world(bz, { roll: 2.4 + lt * 0.5 }); H.vn.visible = false;
+    only(courier, tubGuy); tubRide(); tubGuy.set({ legs: 'sit', mood: 'happy', armR: [150, 30], armL: [60, 70], holdL: PROPS.mug });
+    const dn = t > Wd('didn', 12) - 0.1;
+    courier.at(cxx + 1.6, hy(cz) + 0.12, cz).set({ legs: 'sit', mood: dn ? 'sad' : 'shock', armL: [70, -40], armR: [70, 40], look: dn ? [0, 0.3] : [-0.6, -0.2], blink: blink(t) });
+    shoot(scene, ALL(), V3(cxx + 0.3, hy(cz + 2.6) + 1.25, cz + 2.6), V3(cxx + 0.35, hy(cz + 2.0) + 1.1, cz + 2.0), V3(cxx + 1.75, hy(cz) + 0.75, cz - 0.8), null, eio(clamp(lt / d)), { ...LK.close, fov: 52 });
     blit();
   } });
   cue(Wd('didn', 12), 'tock', { gain: 0.6 });
@@ -278,8 +288,8 @@ export function buildShots(E) {
     add({ id: 'S22', at: st, note: 'close: Brad, plug in hand, gets yanked off his feet by the cord', draw(lt, d, t, blit) {
       const bz = -29.6 - lt * 2.0; FX(); world(bz); H.cord.visible = false; H.infl.visible = false;
       only(brad); const k = clamp((t - yank + 0.25) / 0.5);
-      brad.at(-6.0 + k * 1.2, hy(bzB - 1.2) + 0.13 + Math.sin(k * Math.PI) * 0.5, bzB - 1.2 - k * 1.2).set({ legs: k > 0 ? 'jump' : 'stand', mood: 'shock', armR: [lerp(60, 120, k), 10], holdR: PROPS.plug, armL: [150, 20], lean: -40 * k, sweat: 1 });
-      shoot(scene, ALL(), V3(-3.9, hy(-32.6) + 1.6, -32.6), V3(-4.1, hy(-32.9) + 1.55, -32.9), V3(-5.8, hy(-30) + 1.2, -30.0), null, eio(clamp(lt / d)), { ...LK.close, fov: 50 });
+      brad.at(-7.7 + k * 1.6, hy(bzB - 1.2) + 0.13 + Math.sin(k * Math.PI) * 0.5, bzB - 1.2 - k * 1.2).set({ legs: k > 0 ? 'jump' : 'stand', mood: 'shock', armR: [lerp(60, 120, k), 10], holdR: PROPS.plug, armL: [150, 20], lean: -40 * k, sweat: 1 });
+      shoot(scene, ALL(), V3(-6.7, hy(-26.6) + 1.7, -26.6), V3(-6.65, hy(-27.0) + 1.65, -27.0), V3(-7.3, hy(-29.8) + 1.2, -30.1), null, eio(clamp(lt / d)), { ...LK.close, fov: 50 });
       blit();
     } }); }
   add({ id: 'S23', at: Wd('plug', 14) - 0.2, note: 'from behind: the snowball rolls away downhill with Brad flapping on its side', draw(lt, d, t, blit) {
@@ -345,7 +355,7 @@ export function buildShots(E) {
     only(brad, judge, judge2); seatJudges('shock', 'shock', { look: [0, -0.9] }, { look: [0, -0.9] });
     const rise = eob(clamp((t - popT + 0.1) / 0.3)); brad.group.visible = rise > 0; bradTop(brad, rise); brad.set({ mood: 'angry', blink: 0, armL: [0, 0], armR: [0, 0] });
     if (rise > 0 && rise < 1) burst.burst(V3(0, B.group.position.y + B.r, B.group.position.z), clamp((t - popT) / 0.5), 0.5, 0.6);
-    shoot(scene, ALL(), V3(0.9, CY + 2.9, TZ - 3.4), V3(0.6, CY + 3.1, TZ - 2.8), V3(0, CY + 3.9, STOPZ - 1.2), null, eio(clamp(lt / d)), { ...LK.day, fov: 50 });
+    { bradTop(brad, 1); const p = brad.group.position.clone(); bradTop(brad, rise); const hd = V3(p.x, p.y + 1.35, p.z); shoot(scene, ALL(), V3(hd.x + 0.6, hd.y - 0.9, hd.z - 3.6), V3(hd.x + 0.35, hd.y - 0.6, hd.z - 2.6), V3(hd.x, hd.y - 0.35, hd.z), null, eio(clamp(lt / d)), { ...LK.day, fov: 48 }); }
     blit();
   } });
   cue(popT + 0.05, 'pop', { gain: 0.9 });
@@ -357,7 +367,7 @@ export function buildShots(E) {
     const bp = stuck ? bradC : brad; bradTop(bp, 1); bp.set({ mood: stuck ? 'shock' : 'angry', armL: [0, 0], armR: [0, 0] });
     const kx = 1.4, kz = TZ - 1.6; kid.at(kx, CY, kz).set({ mood: stuck ? 'laugh' : 'sly', armR: t < thr ? [60, 90] : [165, 10], holdR: t < thr ? PROPS.carrot : null, armL: [40, 20] });
     if (t >= thr && t < hit) { carrot.visible = true; const q = clamp((t - thr) / (hit - thr)); const a = V3(kx, CY + 1.4, kz), b = V3(0, B.group.position.y + B.r * 0.86 + 0.25, B.group.position.z - B.r * 0.5 - 0.2); carrot.position.copy(a.lerp(b, q)); carrot.position.y += Math.sin(q * Math.PI) * 1.2; carrot.rotation.set(-Math.PI / 2 + q * 6, 0, 0); }
-    shoot(scene, ALL(), V3(2.4, CY + 1.5, TZ - 4.4), V3(2.2, CY + 1.7, TZ - 4.0), V3(0.5, CY + 2.9, STOPZ - 1.6), null, eio(clamp(lt / d)), { ...LK.day, fov: 54 });
+    { const hp = bp.group.position; const hd = V3(hp.x, hp.y + 1.3, hp.z); shoot(scene, ALL(), V3(2.9, CY + 2.0, TZ - 4.2), V3(2.4, CY + 2.5, TZ - 3.3), V3(hd.x + 0.6, hd.y - 1.3, hd.z - 1.6), null, eio(clamp(lt / d)), { ...LK.day, fov: 56 }); }
     blit();
   } });
   cue(carT + 0.05, 'boing', { gain: 0.9 });

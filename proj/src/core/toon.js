@@ -50,6 +50,10 @@ export function drawToon(g, look = {}, st = {}) {
       g.beginPath(); g.moveTo(sx, hipY); g.lineTo(kx2, ky2); g.lineTo(fx, fy); g.stroke();
       g.fillStyle = INK; g.beginPath(); g.ellipse(fx + side * 10, fy - 4, 20, 10, 0, 0, Math.PI * 2); g.fill(); return;
     }
+    else if (S.legs === 'sprint') {                      // cartoon sprint: one knee way up, the other leg flung out
+      const u = Math.max(0, Math.sin(S.phase) * side);
+      kx = sx + side * (34 + 46 * u); ky = hipY + 205 - 120 * u; fx = sx + side * (78 - 50 * u); fy = 1000 - 270 * u;
+    }
     else if (S.legs === 'walk' || S.legs === 'run') {
       const amp = S.legs === 'run' ? 1.0 : 0.55, a = Math.sin(S.phase + (side > 0 ? Math.PI : 0)) * amp;
       const lift = Math.max(0, -Math.cos(S.phase + (side > 0 ? Math.PI : 0))) * (S.legs === 'run' ? 70 : 34);
@@ -175,8 +179,8 @@ function eye(g, x, y, S, side, L) {
   }
   if (m === 'dizzy') { g.lineWidth = 6; g.beginPath(); for (let a = 0; a < 12; a += 0.3) { const rr = a * 1.6; g.lineTo(x + Math.cos(a * side) * rr, y + Math.sin(a * side) * rr); } g.stroke(); return; }
   if (m === 'angry' && false) return;
-  if (m === 'shock') {
-    g.fillStyle = '#FFFFFF'; g.lineWidth = 6; g.beginPath(); g.ellipse(x, y, 26, 30, 0, 0, 7); g.fill(); g.stroke();
+  if (m === 'shock' || m === 'scream') {
+    g.fillStyle = '#FFFFFF'; g.lineWidth = 6; g.beginPath(); g.ellipse(x, y, m === 'scream' ? 30 : 26, m === 'scream' ? 34 : 30, 0, 0, 7); g.fill(); g.stroke();
     g.fillStyle = INK; g.beginPath(); g.arc(x + lx * 8, y + ly * 8, 7, 0, 7); g.fill(); return;
   }
   if (bl > 0.6) { g.lineWidth = 8; g.beginPath(); g.moveTo(x - 14, y + 4); g.quadraticCurveTo(x, y + 10, x + 14, y + 4); g.stroke(); return; }
@@ -193,7 +197,7 @@ function eye(g, x, y, S, side, L) {
 function drawFace(g, L, S, hx, hy) {
   const m = S.mood, ex = 46, ey = hy + 4;
   // eyebrows
-  const brow = { neutral: [4, 0], smug: [-8, 10], happy: [8, 0], laugh: [10, 0], shock: [24, 0], worried: [10, -16], angry: [-10, 22],
+  const brow = { neutral: [4, 0], smug: [-8, 10], happy: [8, 0], laugh: [10, 0], shock: [24, 0], scream: [32, -12], worried: [10, -16], angry: [-10, 22],
     sad: [8, -18], sly: [-6, 12], proud: [6, 4], tired: [-2, 0], dizzy: [14, 0] }[m] || [4, 0];
   g.strokeStyle = INK; g.lineWidth = 12;
   [-1, 1].forEach((s) => {
@@ -216,6 +220,7 @@ function drawFace(g, L, S, hx, hy) {
     if (tongue && h > 12) { g.save(); g.clip(); g.fillStyle = '#E2697A'; g.beginPath(); g.ellipse(hx, my + h * 1.1, w * 0.7, h * 0.6, 0, 0, 7); g.fill(); g.restore(); }
   };
   if (m === 'shock') openMouth(16, 20 + t * 6);
+  else if (m === 'scream') openMouth(38, 34 + t * 8);
   else if (m === 'laugh') { g.beginPath(); g.moveTo(hx - 40, my - 6); g.quadraticCurveTo(hx, my - 2, hx + 40, my - 6); g.quadraticCurveTo(hx + 34, my + 52, hx, my + 52); g.quadraticCurveTo(hx - 34, my + 52, hx - 40, my - 6); g.closePath(); g.fillStyle = '#3A1A2A'; g.fill(); g.save(); g.clip(); g.fillStyle = '#E2697A'; g.beginPath(); g.ellipse(hx, my + 50, 24, 18, 0, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(hx - 40, my - 10, 80, 12); g.restore(); g.stroke(); }
   else if (t > 0.05) openMouth(14 + t * 10, 6 + t * 18);
   else if (m === 'happy' || m === 'proud') { g.beginPath(); g.moveTo(hx - 28, my); g.quadraticCurveTo(hx, my + 26, hx + 28, my); g.stroke(); }
