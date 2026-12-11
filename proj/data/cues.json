@@ -1,121 +1,121 @@
 {
- "duration": 41.979,
+ "duration": 41.81,
  "cues": [
   {
-   "t": 0.03,
+   "t": 0.05,
+   "type": "gasp",
+   "dur": 1,
+   "gain": 0.8
+  },
+  {
+   "t": 2.95,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 4.233,
    "type": "clap",
    "n": 4,
    "gain": 1
   },
   {
-   "t": 0.35,
+   "t": 6.606,
    "type": "gasp",
    "dur": 1.6,
    "gain": 0.9
   },
   {
-   "t": 1,
-   "type": "clap",
-   "n": 3,
-   "gain": 0.8
-  },
-  {
-   "t": 5.784,
-   "type": "thud",
-   "gain": 0.8
-  },
-  {
-   "t": 7.609,
+   "t": 7.441,
    "type": "chime",
    "gain": 0.9
   },
   {
-   "t": 9.639,
+   "t": 9.471,
    "type": "chime",
    "gain": 0.7
   },
   {
-   "t": 10.88,
+   "t": 10.712,
    "type": "slide",
    "gain": 0.9
   },
   {
-   "t": 12.06,
+   "t": 11.892,
    "type": "rumble",
    "dur": 1.8,
    "gain": 0.5
   },
   {
-   "t": 12.69,
+   "t": 12.522,
    "type": "sparkle",
    "gain": 0.8
   },
   {
-   "t": 18.855,
+   "t": 18.687,
    "type": "sparkle",
    "gain": 0.6
   },
   {
-   "t": 19.747,
+   "t": 19.579,
    "type": "pop",
    "gain": 0.9
   },
   {
-   "t": 20.435,
+   "t": 20.267,
    "type": "boing",
    "gain": 0.7
   },
   {
-   "t": 20.685,
+   "t": 20.517,
    "type": "sparkle",
    "gain": 0.8,
    "dur": 1.5
   },
   {
-   "t": 25.099,
+   "t": 24.93,
    "type": "heartbeat",
    "gain": 0.6
   },
   {
-   "t": 26.364,
+   "t": 26.195,
    "type": "ding",
    "gain": 0.5
   },
   {
-   "t": 27.844,
+   "t": 27.675,
    "type": "sparkle",
    "gain": 0.8
   },
   {
-   "t": 30.117,
+   "t": 29.948,
    "type": "pop",
    "gain": 0.9
   },
   {
-   "t": 30.247,
+   "t": 30.078,
    "type": "chirp",
    "dur": 0.9,
    "gain": 0.6
   },
   {
-   "t": 36.977,
+   "t": 36.809,
    "type": "gasp",
    "dur": 1.2,
    "gain": 0.7
   },
   {
-   "t": 37.77,
+   "t": 37.602,
    "type": "sparkle",
    "gain": 0.5
   },
   {
-   "t": 40.351,
+   "t": 40.183,
    "type": "gasp",
    "dur": 1.5,
    "gain": 0.6
   },
   {
-   "t": 41.029,
+   "t": 40.86,
    "type": "sparkle",
    "gain": 0.6
   }

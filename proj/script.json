@@ -11,20 +11,20 @@
  ],
  "lines": [
   {
-   "text": "This guy clapped when the plane landed,"
-  },
-  {
-   "text": "and the whole plane screamed.",
-   "para": true,
-   "gap": 0.25
-  },
-  {
-   "text": "A flight attendant dove across three rows to grab his hands.",
+   "text": "This flight attendant dove across three rows to stop one clap.",
    "para": true,
    "gap": 0.15
   },
   {
    "text": "Too late.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "He'd clapped the second we landed,"
+  },
+  {
+   "text": "and the whole plane screamed.",
    "para": true,
    "gap": 0.3
   },

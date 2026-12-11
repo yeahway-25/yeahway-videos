@@ -31,6 +31,7 @@ const SEATING = [[2, 'A', 0], [2, 'B', 1], [2, 'E', 2], [2, 'F', 3], [3, 'A', 4]
   [5, 'A', 2], [5, 'D', 3], [5, 'E', 4], [6, 'A', 5], [6, 'B', 6], [6, 'D', 7], [6, 'F', 8], [7, 'B', 9], [7, 'C', 0], [7, 'D', 1], [7, 'E', 2], [8, 'A', 3], [8, 'C', 4], [8, 'D', 5],
   [8, 'F', 6], [9, 'B', 7], [9, 'C', 8], [9, 'E', 9], [10, 'A', 0], [10, 'C', 1], [10, 'D', 2], [10, 'F', 3], [11, 'B', 4], [11, 'D', 5], [11, 'E', 6], [12, 'C', 7], [12, 'D', 8]];
 
+const FX0 = +(new URLSearchParams(location.search).get('fx') || 0.7), FY0 = +(new URLSearchParams(location.search).get('fy') || 1.5), FZ0 = +(new URLSearchParams(location.search).get('fz') || 0.55), FR0 = +(new URLSearchParams(location.search).get('fr') || 1.57), CX0 = +(new URLSearchParams(location.search).get('cx') || 0.1), CZ0 = +(new URLSearchParams(location.search).get('cz') || 1.9), FOV0 = +(new URLSearchParams(location.search).get('fov') || 54), FS0 = +(new URLSearchParams(location.search).get('fs') || 0.55), CLX = +(new URLSearchParams(location.search).get('clx') || 230), CLY = +(new URLSearchParams(location.search).get('cly') || 1000), SX0 = +(new URLSearchParams(location.search).get('sx') || 700), SY0 = +(new URLSearchParams(location.search).get('sy') || 760);
 export function buildShots(E) {
   const S = [], CUES = [], add = (o) => (S.push(o), o), cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
   const cut = (i) => (i === 0 ? 0 : L(i) - 0.1);
@@ -60,7 +61,7 @@ export function buildShots(E) {
     seatAt(clapper, 5, 'C'); seatAt(lady, 5, 'B'); seatAt(kid, 3, 'D'); seatAt(gramps, 6, 'C');
     pax.forEach((p) => seatAt(p, p.r, p.s));
     att.at(0, 0, R(8)); gary.at(0, 0, FRONT + 0.6); gary2.at(0, 0, FRONT + 0.6);
-    HEROES.forEach((p) => { p.group.visible = true; p.mesh.rotation.z = 0; p.mesh.position.set(0, 0, 0); });
+    HEROES.forEach((p) => { p.group.visible = true; p.group.scale.setScalar(1); p.mesh.rotation.z = 0; p.mesh.position.set(0, 0, 0); });
     gary.group.visible = false; gary2.group.visible = false;
     pax.forEach((p) => (p.group.visible = true));
     Object.values(C.seats).forEach((s) => (s.visible = true));
@@ -85,19 +86,40 @@ export function buildShots(E) {
     ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.roundRect(-w / 2 + 6, -46, w, 96, 48); ctx.fill(); ctx.fillStyle = col; ctx.strokeStyle = '#1F1C33'; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(-w / 2, -52, w, 96, 48); ctx.fill(); ctx.stroke();
     ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, -2); ctx.restore(); };
 
+  // ══ 0 · FRAME 0: the attendant mid-dive, flying flat across the seats at the clapper's hands ══
+  add({ id: 'A00', at: 0, note: 'FRAME 0: flight attendant flying horizontally, big, screaming, arms out at the clapping guy; passengers screaming', draw(lt, d, t, blit) {
+    home(); hideSeats('4C', '4B', '4A', '4D', '4E', '4F', '3C', '3B', '3A', '3D', '3E', '3F', '2C', '2D', '2E', '2F', '5D', '5E', '5F', '6D', '6E', '6F'); kid.group.visible = false; scream(t);
+    clapper.set({ mood: 'laugh', ...clapArms(t), blink: 0, look: [0.6, 0.1] });
+    lady.set({ mood: 'shock', scream: 1, armL: [165, 20], armR: [160, 20], look: [0.8, 0], sweat: 1, bob: Math.sin(t * 30) * 5 });
+    gramps.set({ mood: 'shock', scream: 1, armL: [160, 20], armR: [155, 20], sweat: 1, look: [0.3, 0.3] });
+    const k = clamp(lt / 0.75); att.group.scale.setScalar(FS0);
+    att.at(FX0 - k * 0.1, FY0, R(5) + FZ0).set({ mood: 'shock', scream: 1, armL: [178, 0], armR: [172, 8], legs: 'run', phase: t * 12, talk: 1, look: [-0.9, 0], sweat: 1 }); att.mesh.rotation.z = FR0;
+    shoot(ALL(), V3(CX0, 1.32, R(5) + CZ0), V3(CX0 - 0.03, 1.32, R(5) + CZ0 - 0.12), V3(-0.33, 1.18, R(5) + 0.2), null, k, { ...LK.close, fov: FOV0, roll: -0.12, flat: [att] }, CZ0);
+    blit();
+    // 2D speed streaks trailing behind her (to the right of her head, along her body)
+    const hp = att.group.position.clone(); hp.x -= 0.75; hp.y += 0.1; const sp = hp.clone().project(cam); const sx = SX0 - k * 40, sy = SY0;
+    ctx.save(); ctx.lineCap = 'round'; ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 12;
+    [[-230, 0.9], [-170, 1.1], [190, 0.8], [250, 1.0], [310, 0.7]].forEach(([dy, l], i) => { const x0 = sx + 60 + (i % 2) * 40 + ((t * 900 + i * 70) % 90); ctx.globalAlpha = 0.85; ctx.beginPath(); ctx.moveTo(x0, sy + dy); ctx.lineTo(x0 + 260 * l, sy + dy - 30 * l); ctx.stroke(); });
+    ctx.restore();
+    // comic 'CLAP!' burst by his hands
+    ctx.save(); ctx.translate(CLX, CLY); ctx.rotate(-0.18); const pz = 1 + 0.12 * Math.abs(Math.sin(t * 22)); ctx.scale(pz, pz);
+    ctx.font = '900 118px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 22; ctx.strokeStyle = '#1F1C33'; ctx.strokeText('CLAP!', 0, 0); ctx.fillStyle = '#FFE14A'; ctx.fillText('CLAP!', 0, 0); ctx.restore();
+  } });
+  cue(0.05, 'gasp', { dur: 1.0, gain: 0.8 });
+
   // ══ 1 · HOOK: he claps, the whole plane screams ══
-  add({ id: 'A01', at: 0, note: 'FRAME 0: the clapper big, mid-clap and laughing; lady + grandpa + the rows behind SCREAMING; flight attendant flying in over the seats', draw(lt, d, t, blit) {
+  add({ id: 'A01', at: cut(2), note: 'FRAME 0: the clapper big, mid-clap and laughing; lady + grandpa + the rows behind SCREAMING; flight attendant flying in over the seats', draw(lt, d, t, blit) {
     home(); hideSeats('4C', '4B', '4A', '4D', '4E', '5D', '5E'); scream(t);
     clapper.set({ mood: 'laugh', ...clapArms(t), blink: 0, bob: Math.abs(Math.sin(t * 22)) * 6, look: [0.2, 0.1] });
     lady.set({ mood: 'shock', scream: 1, armL: [165, 20], armR: [160, 20], look: [0.8, 0], sweat: 1, bob: Math.sin(t * 30) * 5 });
     gramps.set({ mood: 'shock', scream: 1, armL: [160, 20], armR: [155, 20], sweat: 1, look: [-0.3, 0.3] });
-    att.at(1.05 - lt * 0.6, 1.95, R(6.2) + lt * 0.3).set({ mood: 'angry', armL: [178, 0], armR: [170, 10], legs: 'jump', talk: 1, look: [-0.8, 0.2], sweat: 1 }); att.mesh.rotation.z = 1.42;
+    att.group.visible = false;
     shoot(ALL(), V3(0.12, 1.5, R(5) + 1.95), V3(0.08, 1.48, R(5) + 1.75), V3(-0.62, 1.42, R(5) - 0.3), null, lt / Math.max(d, 0.5), { ...LK.close, fov: 60, roll: -0.1 }, 1.8);
     blit();
   } });
-  cue(0.03, 'clap', { n: 4, gain: 1.0 }); cue(0.35, 'gasp', { dur: 1.6, gain: 0.9 });
+  cue(L(2) + 0.05, 'clap', { n: 4, gain: 1.0 }); cue(Wd('screamed', 3) - 0.1, 'gasp', { dur: 1.6, gain: 0.9 });
 
-  add({ id: 'A02', at: 0.78, note: 'wide from the front, down the aisle: the whole cabin turns and screams at one clapping guy', draw(lt, d, t, blit) {
+  add({ id: 'A02', at: Wd('landed', 2) - 0.1, note: 'wide from the front, down the aisle: the whole cabin turns and screams at one clapping guy', draw(lt, d, t, blit) {
     home(); scream(t, 1); att.group.visible = false;
     clapper.set({ mood: 'laugh', ...clapArms(t), look: [0, 0.2] });
     lady.set({ mood: 'shock', armL: [150, 30], armR: [160, 20], look: [0.8, 0], talk: 1 });
@@ -105,31 +127,31 @@ export function buildShots(E) {
     shoot(ALL(), V3(0.1, 2.75, R(3.2)), V3(0.0, 2.7, R(3.6)), V3(-0.5, 0.9, R(5.4)), null, eio(clamp(lt / d)), { ...LK.wide, fov: 60, roll: 0.08 });
     blit();
   } });
-  cue(1.0, 'clap', { n: 3, gain: 0.8 });
+  
 
-  add({ id: 'A03', at: Wd('whole', 1) - 0.05, note: 'close: the grandpa right behind him screaming, glasses flying up', draw(lt, d, t, blit) {
+  add({ id: 'A03', at: cut(3), note: 'close: the grandpa right behind him screaming, glasses flying up', draw(lt, d, t, blit) {
     home(); scream(t); hideSeats('5C', '5B'); clapper.group.visible = false; lady.group.visible = false; att.group.visible = false;
     gramps.set({ mood: 'shock', scream: 1, armL: [160, 30], armR: [165, 20], sweat: 1, bob: Math.sin(t * 30) * 6 });
     shoot(ALL(), V3(-0.2, 1.42, R(6) + 1.3), V3(-0.25, 1.4, R(6) + 1.05), V3(-0.55, 1.32, R(6)), null, eio(clamp(lt / d)), { ...LK.close, fov: 50, roll: 0.1 });
     blit();
   } });
-  add({ id: 'A04', at: Wd('screamed', 1) - 0.05, note: 'close: two passengers across the aisle shrieking, hugging each other', draw(lt, d, t, blit) {
+  add({ id: 'A04', at: Wd('screamed', 3) - 0.05, note: 'close: two passengers across the aisle shrieking, hugging each other', draw(lt, d, t, blit) {
     home(); scream(t); att.group.visible = false; hideSeats('5D', '5E');
     shoot(ALL(), V3(0.85, 1.35, R(6) + 1.35), V3(0.8, 1.36, R(6) + 1.1), V3(0.75, 1.28, R(6)), null, eio(clamp(lt / d)), { ...LK.close, fov: 54, roll: -0.08 });
     blit();
   } });
 
   // ══ 2 · the flight attendant dives across three rows ══
-  const diveA = L(2), diveB = Wd('grab', 2);
-  const attDive = (t) => { const k = clamp((t - diveA) / (diveB - diveA)); const z = lerp(R(9.2), R(5.3), eo(k)); const y = 1.55 + Math.sin(k * Math.PI) * 0.45; att.at(-0.1, y, z).set({ mood: 'angry', armL: [178, 0], armR: [178, 0], legs: 'jump', talk: 1, look: [-0.5, 0] }); return k; };
-  add({ id: 'A05', at: cut(2), note: 'side view low over the seat tops: the attendant flying horizontally over three rows, arms out', draw(lt, d, t, blit) {
-    home(); scream(t, 0.5); attDive(t); att.mesh.rotation.z = -1.42; clapper.group.visible = false; pax.forEach((p) => { if (p.s <= 'B' && p.r >= 5 && p.r <= 10) p.group.visible = false; }); lady.group.visible = false; gramps.group.visible = false;
+  const diveA = 0.55, diveB = Wd('clap', 0);
+  const attDive = (t) => { const k = clamp((t - diveA) / (diveB - diveA)); const z = lerp(R(9.2), R(5.3), eo(k)); const y = 1.3 + Math.sin(k * Math.PI) * 0.2; att.at(-0.1, y, z).set({ mood: 'angry', armL: [178, 0], armR: [178, 0], legs: 'jump', talk: 1, look: [-0.5, 0] }); return k; };
+  add({ id: 'A05', at: 0.72, note: 'side view low over the seat tops: the attendant flying horizontally over three rows, arms out', draw(lt, d, t, blit) {
+    home(); scream(t, 0.5); attDive(t); att.group.scale.setScalar(0.8); att.mesh.rotation.z = -1.42; clapper.group.visible = false; pax.forEach((p) => { if (p.r >= 4 && p.r <= 10) p.group.visible = false; }); lady.group.visible = false; gramps.group.visible = false;
     clapper.set({ mood: 'laugh', ...clapArms(t) }); lady.set({ mood: 'shock', look: [0.6, -0.5] }); gramps.set({ mood: 'shock', armL: [150, 20], armR: [150, 20], talk: 1 });
     const az = att.group.position.z;
-    shoot(ALL(), V3(-1.45, 1.72, az + 0.75), V3(-1.45, 1.72, az + 0.85), V3(0.6, 1.62, az + 0.85), null, clamp(lt / d), { ...LK.wide, fov: 66, flat: [att] });
+    shoot(ALL(), V3(-1.45, 1.55, az + 0.75), V3(-1.45, 1.55, az + 0.85), V3(0.6, 1.4, az + 0.85), null, clamp(lt / d), { ...LK.wide, fov: 66, flat: [att] });
     blit();
   } });
-  add({ id: 'A06', at: Wd('rows', 2) - 0.05, note: 'from the front: she lands across his row and grabs both his hands mid-clap', draw(lt, d, t, blit) {
+  add({ id: 'A06', at: Wd('stop', 0) - 0.1, note: 'from the front: she lands across his row and grabs both his hands mid-clap', draw(lt, d, t, blit) {
     home(); dread(t); hideSeats('4C', '4B');
     const k = attDive(t); att.mesh.rotation.z = 1.5; att.at(lerp(1.6, 0.9, eo(k)), lerp(1.9, 1.4, eo(k)), R(5) + 0.6);
     if (k >= 1) { att.mesh.rotation.z = 0; const q = eob(clamp((t - diveB) / 0.25)); att.at(lerp(0.4, 0.02, q), 0, R(5) + 0.45).set({ mood: 'angry', sweat: 1, armL: [lerp(150, 92, q), -10], armR: [40, 20], lean: lerp(-25, -12, q), look: [-0.8, 0], talk: 1 }); }
@@ -139,9 +161,9 @@ export function buildShots(E) {
     shoot(ALL(), V3(0.1, 1.5, R(5) + 2.0), V3(0.05, 1.45, R(5) + 1.7), V3(-0.45, 1.2, R(5)), null, eio(clamp(lt / d)), { ...LK.close, fov: 54 });
     blit();
   } });
-  cue(Wd('grab', 2) + 0.05, 'thud', { gain: 0.8 });
+  cue(Wd('clap', 0) + 0.05, 'thud', { gain: 0.8 });
 
-  add({ id: 'A07', at: cut(3), note: '"Too late." extreme close-up: his grin freezes into worry, push-in', draw(lt, d, t, blit) {
+  add({ id: 'A07', at: cut(1), note: '"Too late." extreme close-up: his grin freezes into worry, push-in', draw(lt, d, t, blit) {
     home(); dread(t); hideSeats('4C', '4B'); att.group.visible = false;
     clapper.set({ mood: lt > 0.25 ? 'worried' : 'happy', armL: [-30, 205], armR: [-30, 205], sweat: lt > 0.3 ? 1 : 0, look: [-0.5, 0] });
     const h = clapHead(); shoot(ALL(), V3(h.x + 0.25, h.y + 0.05, h.z + 1.35), V3(h.x + 0.12, h.y + 0.03, h.z + 0.95), h, null, eo(clamp(lt / d)), { ...LK.close, fov: 44 });
@@ -153,7 +175,7 @@ export function buildShots(E) {
     home(); glare(t); att.group.visible = false;
     C.setSign(true, punch ? Math.sin(t * 14) > -0.2 : true);
     const s = C.sign.position; const k = punch ? eob(clamp(lt / 0.35)) : eio(clamp(lt / d));
-    const from = punch ? V3(s.x + 0.3, s.y - 0.3, s.z + 1.3) : V3(s.x - 0.1, s.y - 0.55, s.z + 1.95), to = punch ? V3(s.x + 0.18, s.y - 0.1, s.z + 0.55) : V3(s.x, s.y - 0.45, s.z + 1.6);
+    const from = punch ? V3(s.x + 0.3, s.y - 0.3, s.z + 1.3) : V3(s.x - 0.1, s.y - 0.3, s.z + 1.5), to = punch ? V3(s.x + 0.18, s.y - 0.1, s.z + 0.55) : V3(s.x, s.y - 0.25, s.z + 1.1);
     shoot(ALL(), from, to, V3(punch ? s.x + 0.2 : s.x, s.y, s.z), null, k, { ...LK.close, fov: 46 }, from.distanceTo(s));
     blit();
   } });
@@ -172,8 +194,8 @@ export function buildShots(E) {
   const doorA = L(6) + 0.15, doorB = Le(6) - 0.1;
   const doorOpen = (t) => { const k = eio(clamp((t - doorA) / (doorB - doorA))); C.door.position.x = k * 0.9; fog.fog(V3(0, 0.6, FRONT - 0.2), t, 0.9, k * 0.6); C.cpGlow.material.color.set('#9B5CFF'); return k; };
   add({ id: 'A11', at: cut(6), note: 'low from row 2: the cockpit door slides open, purple light and fog pour out', draw(lt, d, t, blit) {
-    home(); dread(t); const k = doorOpen(t); showLight(t, k * 0.5, FRONT - 0.4); gary.group.visible = k > 0.5; gary.at(0, 0, FRONT - 0.1); gary.tint('#3A2E5A'); gary.set({ mood: 'smug', armL: [120, 30], armR: [130, 30] }); att.at(-0.62, 0, FRONT - 0.55).set({ mood: k > 0.3 ? 'shock' : 'worried', sweat: 1, armL: [150, 120], armR: [150, 120], look: [0.6, 0], blink: 0 });
-    C.spot.intensity = 0; C.setMood(k * 0.35, t, FRONT);
+    home(); dread(t); const k = doorOpen(t); showLight(t, k * 0.5, FRONT - 0.4); gary.group.visible = k > 0.15; gary.at(0, 0, FRONT - 0.1); gary.set({ mood: 'laugh', armL: [150, 30], armR: [155, 30], holdR: PROPS.mic, blink: 0 }); att.at(-0.62, 0, FRONT - 0.55).set({ mood: k > 0.3 ? 'shock' : 'worried', sweat: 1, armL: [150, 120], armR: [150, 120], look: [0.6, 0], blink: 0 });
+    C.spot.intensity = 6 * k; C.spot.position.set(0, 2.85, FRONT - 3); C.spot.target.position.set(0, 1.0, FRONT - 0.1); C.setMood(k * 0.6, t, FRONT);
     shoot(ALL(), V3(0.3, 1.0, R(2.6)), V3(0.22, 1.0, R(2.1)), V3(-0.05, 1.35, FRONT), null, eio(clamp(lt / d)), { ...LK.show, fov: 60, roll: -0.06 });
     blit();
   } });
@@ -191,10 +213,10 @@ export function buildShots(E) {
   } });
   cue(L(7) + 0.1, 'sparkle', { gain: 0.8 });
   add({ id: 'A13', at: Wd('sequin', 8) - 0.15, note: 'close on the gold sequin jacket glittering, tilt up to his face', draw(lt, d, t, blit) {
-    home(); dread(t); att.group.visible = false; C.door.position.x = 0.9; fog.fog(V3(0, 0.5, FRONT - 0.3), t, 1.0, 0.7);
+    home(); dread(t); att.group.visible = false; C.door.position.x = 0.9; fog.fog(V3(0, 0.5, FRONT - 0.3), t, 1.0, 0.15);
     gary.group.visible = true; gary.at(0, 0, FRONT - 0.7); gary.restyle({ sparkle: Math.floor(t * 10) }); showLight(t, 0.6, FRONT - 0.7);
     gary.set({ mood: 'smug', armL: [120, 30], armR: [130, 30], blink: 0, s: Math.floor(t * 10) });
-    shoot(ALL(), V3(0.05, 0.95, FRONT - 1.75), V3(0.05, 1.3, FRONT - 1.6), V3(0, 0.95, FRONT - 0.7), V3(0, 1.45, FRONT - 0.7), eio(clamp(lt / d)), { ...LK.show, fov: 46 });
+    shoot(ALL(), V3(0.05, 1.2, FRONT - 2.1), V3(0.05, 1.35, FRONT - 1.8), V3(0, 1.15, FRONT - 0.7), V3(0, 1.4, FRONT - 0.7), eio(clamp(lt / d)), { ...LK.show, fov: 46 });
     blit();
   } });
   add({ id: 'A14', at: Wd('mic', 8) - 0.35, note: 'he whips up a microphone and winks', draw(lt, d, t, blit) {
@@ -313,6 +335,7 @@ export function buildShots(E) {
     gary2.group.visible = true; gary2.at(0, 0, R(7)); gary2.set({ mood: 'laugh', talk: talk(t), armR: [150, 30], holdR: PROPS.mic, armL: [150, 10] });
     shoot(ALL(), V3(0.2, 2.4, R(1) + 0.5), V3(0.15, 2.3, R(1) - 0.1), V3(0, 1.1, R(6)), null, eio(clamp(lt / d)), { ...LK.show, fov: 56 });
     blit();
+    ctx.fillStyle = '#1F1C33'; ctx.fillRect(0, 0, 1080, 330); pill('DOORS OPEN: AFTER ENCORE', 200, '#FF5A5F', '#FFFFFF', lt < 0.12 ? eob(lt / 0.12) : 1);
   } });
 
   // ══ 10 · the bow, the bags… and "Encore!" ══
