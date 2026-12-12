@@ -13,3 +13,9 @@ These apply to every Short and are checked in the QUALITY GATE review.
 4. Real texture and light: textured surfaces (no flat fills), a key light with real shadows and some atmosphere (haze/depth), saturated but not neon.
 5. Story: a TRUE story or fact nobody has made a Short about yet (check YouTube/WebSearch saturation), told with a twist that lands on something everyone knows today (his example: salted cows -> "watered stock"). This is exactly our S3 formula ("The Real Reason We Say OK" = our best first day since pools).
 6. Speed: build each scene once, save it, and re-render only what changed; never rebuild a whole scene for one small fix.
+
+## FORMAT + STREAK RULES (added Dec 12, from a study of 3,098 AI cartoon Shorts across 47 channels, "Why Your Shorts Get Stuck at 1K Views")
+- Which channel/format posted it explained ~77% of the view differences; posting time, day, length (35-60 s did slightly worse than normal), hashtags (+5%) and posting 1 vs 3 a day barely mattered. Winning formats are understood in one second and repeated with a new idea every time — their examples include "a town with one strange rule" and "the hidden story behind something you use every day", i.e. our S2 and S3.
+- The 1,000-view wall (where our Dec Shorts sit) = the first test audience swipes. SOUND-OFF TEST: look at frame 0 with no audio — can a stranger tell what's happening AND why it's strange before a word is said? If not, put the craziest moment there.
+- Hits come in streaks: after a Short does >= 3x the channel's median of the last 20 Shorts, the next shorts in that FORMAT are about twice as likely to hit. So when a series episode hits 3x, give that series the next slots (still a brand-new story/twist each time, never the same story engine or title words — the five Grandma-pool copies proved copying the story fails). After a run of flops, change the idea, not the posting time.
+- Make the Short exactly as long as the story needs, not padded to a target.
