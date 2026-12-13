@@ -1,0 +1,90 @@
+{
+ "duration": 44.685,
+ "cues": [
+  {
+   "t": 0,
+   "type": "spray",
+   "dur": 2.2,
+   "gain": 0.6
+  },
+  {
+   "t": 0.3,
+   "type": "sparkle",
+   "gain": 0.5
+  },
+  {
+   "t": 6.435,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 7.411,
+   "type": "pop",
+   "gain": 0.45
+  },
+  {
+   "t": 7.833,
+   "type": "sparkle",
+   "gain": 0.55
+  },
+  {
+   "t": 9.863,
+   "type": "spray",
+   "dur": 1.6,
+   "gain": 0.5
+  },
+  {
+   "t": 14.691,
+   "type": "spray",
+   "dur": 1.9,
+   "gain": 0.35
+  },
+  {
+   "t": 17.035,
+   "type": "squeak",
+   "gain": 0.7
+  },
+  {
+   "t": 22.782,
+   "type": "squeak",
+   "gain": 0.6
+  },
+  {
+   "t": 23.032,
+   "type": "spray",
+   "dur": 1,
+   "gain": 0.6
+  },
+  {
+   "t": 26.55,
+   "type": "clunk",
+   "gain": 0.8
+  },
+  {
+   "t": 26.935,
+   "type": "clunk",
+   "gain": 0.6
+  },
+  {
+   "t": 27.825,
+   "type": "crack",
+   "gain": 0.8
+  },
+  {
+   "t": 28.729,
+   "type": "sparkle",
+   "gain": 0.6
+  },
+  {
+   "t": 37.429,
+   "type": "crack",
+   "gain": 0.35
+  },
+  {
+   "t": 41.572,
+   "type": "spray",
+   "dur": 3,
+   "gain": 0.5
+  }
+ ]
+}

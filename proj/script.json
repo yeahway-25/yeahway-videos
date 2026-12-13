@@ -1,0 +1,161 @@
+{
+ "title": "Why Did Grandpa Turn His Orange Trees Into Ice?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.08,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "UF/IFAS EDIS CH182 'Irrigation for cold protection': heat released when water freezes keeps the plant at or near 32F while water is continuously applied; if irrigation stops, evaporative cooling can drop the trunk below air temperature; oranges usually damaged at 28F or lower for 4+ hours. https://ask.ifas.ufl.edu/publication/CH182",
+  "UW-Madison SSEC 'How do citrus farmers battle the cold?': spraying water releases latent heat of fusion that keeps the fruit from freezing. https://wxguys.ssec.wisc.edu/?p=501",
+  "Birds Outside My Window (Feb 2026): Florida growers mist trees continuously; water must be applied continuously or the method fails. https://www.birdsoutsidemywindow.org/2026/02/15/using-ice-to-protect-plants-from-freezing/",
+  "Story and characters are fiction."
+ ],
+ "lines": [
+  {
+   "text": "Grandpa turned his orange trees into ice.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "On purpose...",
+   "speed": 1.02
+  },
+  {
+   "text": "but why?",
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "Last night's forecast?",
+   "speed": 1.14
+  },
+  {
+   "text": "twenty-five degrees.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Kyle next door? Blankets.",
+   "speed": 1.2
+  },
+  {
+   "text": "Heater. Fairy lights.",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Grandpa? Grabbed a hose...",
+   "speed": 1.1
+  },
+  {
+   "text": "and sprayed his trees all night.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Kyle's livestreaming:",
+   "speed": 1.16
+  },
+  {
+   "text": "\"Grandpa's making orange popsicles!\"",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "At three a.m., Kyle sneaks over...",
+   "speed": 1.08
+  },
+  {
+   "text": "and shuts grandpa's hose OFF.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "\"You're welcome.\"",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Grandpa wakes up like someone stole his truck.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Slippers. Full sprint.",
+   "speed": 1.26
+  },
+  {
+   "text": "Water back on.",
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Morning. Kyle pulls off the blankets...",
+   "speed": 1.14
+  },
+  {
+   "text": "his oranges? Frozen rocks.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Grandpa cracks the ice...",
+   "speed": 1.02
+  },
+  {
+   "text": "perfect.",
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "See, when water freezes,",
+   "speed": 1.14
+  },
+  {
+   "text": "it gives off heat.",
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Keep spraying? The fruit stays at thirty-two.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Oranges don't get hurt till about twenty-eight.",
+   "para": true,
+   "gap": 0.2,
+   "speed": 1.12
+  },
+  {
+   "text": "But stop spraying?",
+   "speed": 1.08
+  },
+  {
+   "text": "The wet tree gets colder than the air.",
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "He froze them...",
+   "speed": 0.98
+  },
+  {
+   "text": "so they wouldn't freeze.",
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "What weird trick did YOUR grandparents swear by?",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}
