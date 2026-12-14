@@ -1,0 +1,134 @@
+{
+ "title": "Why Did She Pour Hot Water On The Hockey Rink?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.08,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "HowStuffWorks 'How Zambonis Work': the resurfacer lays down warm water at about 140-145F (60-63C) that a towel spreads as it freezes. https://science.howstuffworks.com/zamboni2.htm",
+  "Wikipedia 'Ice resurfacer': hot water is used because it slightly melts the ice below it, forming a better bond as it freezes; heating releases dissolved gases so the ice freezes clearer (the 'hot water freezes faster' Mpemba idea is unproven and NOT claimed). https://en.wikipedia.org/wiki/Ice_resurfacer",
+  "Story and characters are fiction."
+ ],
+ "lines": [
+  {
+   "text": "Nia's pouring steaming hot water",
+   "speed": 1.12
+  },
+  {
+   "text": "all over a hockey rink...",
+   "speed": 1.1
+  },
+  {
+   "text": "but why?",
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "The ice machine's broken. Big game's tomorrow!",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Coach Rick loses it.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"You're MELTING my ice!\"",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "So Rick grabs the cold hose",
+   "speed": 1.1
+  },
+  {
+   "text": "and floods the other half himself.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "\"Cold water. Like a normal person.\"",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "Game day.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Puck drops...",
+   "speed": 1.08
+  },
+  {
+   "text": "and on Rick's side,"
+  },
+  {
+   "text": "the puck hops like popcorn.",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "His captain trips.",
+   "speed": 1.2
+  },
+  {
+   "text": "Then the goalie."
+  },
+  {
+   "text": "Then Rick.",
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Nia's half? Smooth as glass.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.5
+  },
+  {
+   "text": "See, hot water melts the scratched-up top,",
+   "speed": 1.0
+  },
+  {
+   "text": "so it fuses into one smooth sheet.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Cold water just freezes bumpy and cloudy.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "That's why real Zambonis spray water",
+   "speed": 1.0
+  },
+  {
+   "text": "hotter than your shower.",
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "Rick? Total hot-water guy now.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Did YOU know rinks use hot water?",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.5
+  }
+ ]
+}
