@@ -1,0 +1,176 @@
+{
+ "title": "The Real Reason Fire Hydrants Exist",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.08,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Fire Museum (FFAM) 'The Saga of the Fire Hydrant': wooden water mains; firefighters dug down, bored a hole with a hand auger, then plugged it with a round tapered wooden plug (Fire Plug); NFPA 'plug' = hydrant, from removing a wooden plug from the main; Philadelphia 1801 had 37 fireplugs. https://www.ffam.org/the-saga-of-the-fire-hydrant/",
+  "Hackaday 'Tech In Plain Sight: Fire Hydrants' (2022): wooden mains were dug up and cut during a fire, then repaired with a plug; plugs were recorded so crews could pull the plug at the next fire; this led to permanent plugs and then hydrants. https://hackaday.com/2022/07/19/tech-in-plain-sight-fire-hydrants",
+  "FireRescue1 fire hydrant history: wooden pipes under London and New York had holes drilled to fight fires, then were plugged with wooden plugs.",
+  "Characters and scenes are illustrations."
+ ],
+ "lines": [
+  {
+   "text": "He's drilling a log under the road",
+   "speed": 1.2
+  },
+  {
+   "text": "while that house burns...",
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "and the reason is genius.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Jay's freaking out.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "\"Bro! The HOUSE!\"",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "But look at that log.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "A whole tree trunk.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Two hundred years ago,",
+   "speed": 1.1
+  },
+  {
+   "text": "city pipes were hollow logs.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "The city's water mains? Trees.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "So he drills the log...",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Water gushes up.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Bucket, bucket, bucket...",
+   "speed": 1.24,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "fire's out.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "But now the city's water pipe",
+   "speed": 1.08
+  },
+  {
+   "text": "has a hole in it.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "So he hammers in a wooden plug.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Bonk.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "Next fire on this street?",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Nobody drills.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "You just find the plug...",
+   "speed": 1.04
+  },
+  {
+   "text": "and yank it.",
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "The fire... plug.",
+   "speed": 0.96,
+   "para": true,
+   "gap": 0.5
+  },
+  {
+   "text": "Later the plug grew a post,",
+   "speed": 1.12
+  },
+  {
+   "text": "so nobody had to dig.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Yep. That thing on your corner.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Lots of firefighters still call it a plug.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "So be honest...",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "hydrant, or fire plug?",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.5
+  }
+ ]
+}

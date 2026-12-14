@@ -1,0 +1,109 @@
+{
+ "duration": 40.361,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "spray",
+   "dur": 0.7,
+   "gain": 0.45
+  },
+  {
+   "t": 1.566,
+   "type": "gasp",
+   "gain": 0.5
+  },
+  {
+   "t": 5.502,
+   "type": "boing",
+   "gain": 0.35
+  },
+  {
+   "t": 7.988,
+   "type": "pop",
+   "gain": 0.5
+  },
+  {
+   "t": 9.255,
+   "type": "tock",
+   "gain": 0.5
+  },
+  {
+   "t": 14.039,
+   "type": "squeak",
+   "gain": 0.35
+  },
+  {
+   "t": 15.165,
+   "type": "spray",
+   "dur": 1.2,
+   "gain": 0.7
+  },
+  {
+   "t": 16.541,
+   "type": "plop",
+   "gain": 0.5
+  },
+  {
+   "t": 16.891,
+   "type": "plop",
+   "gain": 0.5
+  },
+  {
+   "t": 17.241,
+   "type": "plop",
+   "gain": 0.5
+  },
+  {
+   "t": 17.722,
+   "type": "ding",
+   "gain": 0.45
+  },
+  {
+   "t": 20.095,
+   "type": "bubbles",
+   "dur": 1,
+   "gain": 0.35
+  },
+  {
+   "t": 22.933,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 24.065,
+   "type": "gasp",
+   "gain": 0.4
+  },
+  {
+   "t": 27.505,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 27.585,
+   "type": "spray",
+   "dur": 1,
+   "gain": 0.6
+  },
+  {
+   "t": 29.432,
+   "type": "ding",
+   "gain": 0.6
+  },
+  {
+   "t": 30.447,
+   "type": "sparkle",
+   "gain": 0.45
+  },
+  {
+   "t": 32.991,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 38.391,
+   "type": "ding",
+   "gain": 0.5
+  }
+ ]
+}
