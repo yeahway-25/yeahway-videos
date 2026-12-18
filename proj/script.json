@@ -1,0 +1,167 @@
+{
+ "title": "Why Did He Paint His Dog Like A Tiger?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.6,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "The Week (ANI), 3 Dec 2019 'Crouching tiger, hidden dog': farmer in Thirthahalli taluk, Shivamogga, Karnataka paints his dog Bulbul with tiger stripes using hair dye; dye lasts over a month; earlier a tiger-like scarecrow scared the monkeys but its paint faded; walks the dog to the fields morning and evening; monkeys run away; the village copies the trick; monkey raids worst in winter.",
+  "Fox News (ANI), Dec 2019: coffee grower in Thirthahalli, Karnataka; stuffed tiger toys worked until their colour faded; dog Bulbul painted with hair dye; twice a day; other farmers in the village now paint their dogs.",
+  "Characters and scenes are illustrations; lunch/hat gags are illustrative."
+ ],
+ "lines": [
+  {
+   "text": "This guy's painting his DOG...",
+   "speed": 1.12
+  },
+  {
+   "text": "like a TIGER.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And the reason? Honestly genius.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "He grows coffee on a hill in India,",
+   "speed": 1.1
+  },
+  {
+   "text": "and every winter... the monkeys show up.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Dozens of them, eating everything.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "One steals his lunch.",
+   "speed": 1.18
+  },
+  {
+   "text": "One steals his hat.",
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "He yells. They don't care.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "But monkeys are scared of ONE thing...",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Tigers. Obviously.",
+   "speed": 0.96,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "So he props up a stuffed tiger,",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and it works.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "The monkeys bolt.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Then the sun fades it,",
+   "speed": 1.1
+  },
+  {
+   "text": "and they're right back.",
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "So he looks at his dog.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Bulbul.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Big, sweet... extremely not a tiger.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "A little hair dye later...",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "TIGER.",
+   "speed": 0.96,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Every morning and evening,",
+   "speed": 1.12
+  },
+  {
+   "text": "they walk the fields.",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "The monkeys see stripes...",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and they're gone.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "Now the whole village is painting their dogs.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "So be honest...",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "could YOUR dog pull off the tiger look?",
+   "speed": 1.0
+  }
+ ]
+}

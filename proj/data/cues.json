@@ -1,0 +1,41 @@
+{
+ "duration": 42.295,
+ "cues": [
+  {
+   "t": 0.05,
+   "type": "squish",
+   "gain": 0.6
+  },
+  {
+   "t": 6.878,
+   "type": "rustle",
+   "gain": 0.6,
+   "dur": 0.8
+  },
+  {
+   "t": 12.455,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 16.671,
+   "type": "shriek",
+   "gain": 0.7
+  },
+  {
+   "t": 29.016,
+   "type": "squish",
+   "gain": 0.5
+  },
+  {
+   "t": 30.041,
+   "type": "roar",
+   "gain": 0.8
+  },
+  {
+   "t": 37.33,
+   "type": "squish",
+   "gain": 0.4
+  }
+ ]
+}
