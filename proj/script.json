@@ -1,0 +1,163 @@
+{
+ "title": "The Real Reason Snow Globes Exist",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.05,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Smithsonian Magazine, 'How an Experiment to Amplify Light in Hospital Operating Rooms Led to the Accidental Invention of the Snow Globe' (Dec 2024): Vienna 1900, Erwin Perzy I built and repaired surgical instruments, asked for an inexpensive way to amplify light in operating rooms; used a water-filled glass globe (as shoemakers used as a magnifier) near an Edison bulb; added reflective particles that floated and sank like snow; put a tiny pewter Mariazell Basilica inside; applied for a patent for a 'glass ball with snow effect'; the family company makes ~300,000 a year; snow formula is a family secret.",
+  "Wikipedia 'Snow globe': Perzy, a producer of surgical instruments, tried to make a brighter light for surgical lamps by adding reflective particles to a water-filled Schusterkugel (shoemaker's ball used to focus light); the falling particles reminded him of snow; first globe showed Mariazell basilica; snow material is a family secret. Earlier snowy paperweights existed (1878 Paris), so the script never says 'first ever'.",
+  "Characters (Jay, surgeon, nurse, shoppers) and gags are illustrations; the inventor is unnamed in the narration."
+ ],
+ "lines": [
+  {
+   "text": "This snow globe started as a SURGERY lamp.",
+   "speed": 1.1
+  },
+  {
+   "text": "Wait... why?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Nineteen hundred: surgeons need more light...",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "like, a LOT more.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "So they go to the guy who fixes their tools:",
+   "speed": 1.17
+  },
+  {
+   "text": "\"Make it brighter. And cheap.\"",
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Shoemakers have this old trick.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "A glass ball full of water,",
+   "speed": 1.15
+  },
+  {
+   "text": "in front of a flame...",
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "boom. Focused light.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "So he hangs one in front of a bulb.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Then he thinks... shiny flakes!",
+   "speed": 1.06
+  },
+  {
+   "text": "Bounce the light around!",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "He gives it a shake...",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and the flakes float down... slow...",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Like SNOW.",
+   "speed": 0.96,
+   "para": true,
+   "gap": 0.36
+  },
+  {
+   "text": "The surgeon? \"It's snowing on my patient.\"",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Lamp? Total flop.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "But he can't stop shaking it.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "He drops a tiny church inside,",
+   "speed": 1.18
+  },
+  {
+   "text": "and applies for a patent: \"glass ball with snow effect.\"",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "And people go NUTS.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "His family still makes them...",
+   "speed": 1.1
+  },
+  {
+   "text": "three hundred thousand a year.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And the snow recipe?",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Still a family SECRET.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.36
+  },
+  {
+   "text": "So be honest...",
+   "speed": 1.06
+  },
+  {
+   "text": "what goes inside YOUR snow globe?",
+   "para": true
+  }
+ ]
+}

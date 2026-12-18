@@ -1,0 +1,157 @@
+{
+ "duration": 44.933,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "gasp",
+   "gain": 0.8
+  },
+  {
+   "t": 0.05,
+   "type": "sparkle",
+   "dur": 1.2,
+   "gain": 0.6
+  },
+  {
+   "t": 1.521,
+   "type": "zip",
+   "gain": 0.6
+  },
+  {
+   "t": 5.194,
+   "type": "tock",
+   "gain": 0.5
+  },
+  {
+   "t": 7.347,
+   "type": "tock",
+   "gain": 0.4
+  },
+  {
+   "t": 7.647,
+   "type": "tock",
+   "gain": 0.4
+  },
+  {
+   "t": 10.244,
+   "type": "stamp",
+   "gain": 0.7
+  },
+  {
+   "t": 10.993,
+   "type": "tock",
+   "gain": 0.5
+  },
+  {
+   "t": 11.343,
+   "type": "tock",
+   "gain": 0.5
+  },
+  {
+   "t": 12.57,
+   "type": "bubbles",
+   "dur": 0.9,
+   "gain": 0.4
+  },
+  {
+   "t": 13.774,
+   "type": "sizzle",
+   "dur": 0.5,
+   "gain": 0.4
+  },
+  {
+   "t": 14.856,
+   "type": "ding",
+   "gain": 0.7
+  },
+  {
+   "t": 17.71,
+   "type": "clunk",
+   "gain": 0.6
+  },
+  {
+   "t": 18.296,
+   "type": "ding",
+   "gain": 0.5
+  },
+  {
+   "t": 18.844,
+   "type": "sparkle",
+   "dur": 0.9,
+   "gain": 0.7
+  },
+  {
+   "t": 20.791,
+   "type": "rustle",
+   "dur": 0.9,
+   "gain": 0.6
+  },
+  {
+   "t": 23.944,
+   "type": "chime",
+   "gain": 0.6
+  },
+  {
+   "t": 25.944,
+   "type": "boing",
+   "gain": 0.35
+  },
+  {
+   "t": 27.727,
+   "type": "stamp",
+   "gain": 0.8
+  },
+  {
+   "t": 28.718,
+   "type": "rustle",
+   "dur": 0.6,
+   "gain": 0.5
+  },
+  {
+   "t": 29.418,
+   "type": "rustle",
+   "dur": 0.6,
+   "gain": 0.5
+  },
+  {
+   "t": 31.157,
+   "type": "plop",
+   "gain": 0.6
+  },
+  {
+   "t": 33.838,
+   "type": "stamp",
+   "gain": 0.7
+  },
+  {
+   "t": 34.742,
+   "type": "gasp",
+   "gain": 0.6
+  },
+  {
+   "t": 34.992,
+   "type": "plop",
+   "gain": 0.5
+  },
+  {
+   "t": 35.292,
+   "type": "plop",
+   "gain": 0.5
+  },
+  {
+   "t": 37.792,
+   "type": "ding",
+   "gain": 0.6
+  },
+  {
+   "t": 41.4,
+   "type": "stamp",
+   "gain": 0.8
+  },
+  {
+   "t": 43.887,
+   "type": "pop",
+   "gain": 0.6
+  }
+ ]
+}

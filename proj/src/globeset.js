@@ -1,0 +1,146 @@
+// Sets for "The Real Reason Snow Globes Exist" (Tall Tale 3D):
+// OR = 1900 operating room (mint tiles, red/white floor, table, hanging lamp with a water globe + bulb + beam),
+// MARKET = Vienna Christmas market in daylight (stripy stalls, bulbs, firs, cobbles, cobbler stall, globe stall),
+// HOME = Jay's modern living room (Christmas tree, couch, shelf wall of snow globes).
+import * as THREE from 'three';
+import * as WD from './core/world.js';
+export const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const M = (o) => WD.mat(o);
+export const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const box = (w, h, d, m, x = 0, y = 0, z = 0, parent) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; if (parent) parent.add(b); return b; };
+const cyl = (r1, r2, h, m, x, y, z, parent, seg = 24) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, seg), m); c.position.set(x, y, z); c.castShadow = c.receiveShadow = true; if (parent) parent.add(c); return c; };
+const sph = (r, m, x, y, z, parent, a = 20, b = 14) => { const s = new THREE.Mesh(new THREE.SphereGeometry(r, a, b), m); s.position.set(x, y, z); s.castShadow = true; if (parent) parent.add(s); return s; };
+const key = (scene, p, t, i, b) => { const k = new THREE.DirectionalLight('#FFF1D8', i); k.position.set(...p); k.target.position.set(...t); k.castShadow = true; k.shadow.mapSize.set(2048, 2048); Object.assign(k.shadow.camera, { left: -b, right: b, top: b, bottom: -b, near: 0.5, far: 30 }); k.shadow.bias = -0.0006; k.shadow.normalBias = 0.02; k.shadow.radius = 5; k.shadow.camera.updateProjectionMatrix(); scene.add(k, k.target); return k; };
+const tiles = (a, b, grout, n, rep) => WD.canvasTex('tile' + a + b + n + rep, 512, 512, (g, w, h) => { g.fillStyle = grout; g.fillRect(0, 0, w, h); const s = w / n; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { g.fillStyle = (x + y) % 2 ? a : b; g.beginPath(); g.roundRect(x * s + 4, y * s + 4, s - 8, s - 8, 8); g.fill(); g.fillStyle = 'rgba(255,255,255,0.22)'; g.beginPath(); g.roundRect(x * s + 12, y * s + 10, s - 24, 9, 4); g.fill(); g.fillStyle = 'rgba(0,0,0,0.10)'; g.fillRect(x * s + 6, y * s + s - 16, s - 12, 9); } }, rep);
+const cobbles = () => WD.canvasTex('cobble', 512, 512, (g, w, h) => { g.fillStyle = '#6E6670'; g.fillRect(0, 0, w, h); for (let y = 0; y < 12; y++) for (let x = 0; x < 10; x++) { const c = ['#B8A89A', '#A89888', '#C9B9A8', '#9C8E84'][(x * 3 + y * 5) % 4]; g.fillStyle = c; g.beginPath(); g.ellipse(x * 51.2 + (y % 2) * 25 + 25, y * 42.7 + 21, 22, 17, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.18)'; g.beginPath(); g.ellipse(x * 51.2 + (y % 2) * 25 + 20, y * 42.7 + 15, 10, 5, 0, 0, 7); g.fill(); } }, [6, 6]);
+const stripes = (a, b, n = 8) => WD.canvasTex('str' + a + b, 256, 256, (g, w, h) => { for (let i = 0; i < n; i++) { g.fillStyle = i % 2 ? a : b; g.fillRect(i * w / n, 0, w / n, h); } g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(0, h - 26, w, 26); });
+
+// ── the hero: a snow globe (glass + water + snow + optional church), origin = bottom of the base ──
+const churchTex = () => WD.canvasTex('churchf', 256, 256, (g, w, h) => { g.fillStyle = '#FFF6E2'; g.fillRect(0, 0, w, h); g.fillStyle = '#2A4E8A'; [[60, 60], [170, 60]].forEach(([x, y]) => { g.beginPath(); g.roundRect(x, y, 30, 50, [15, 15, 0, 0]); g.fill(); }); g.fillStyle = '#8A4A22'; g.beginPath(); g.roundRect(105, 140, 46, 116, [23, 23, 0, 0]); g.fill(); g.fillStyle = '#FFD23E'; g.beginPath(); g.arc(128, 70, 18, 0, 7); g.fill(); });
+export function church(s = 1) { const g = new THREE.Group(), wm = M({ map: churchTex(), roughness: 0.6 }), wl = M({ color: '#FFF6E2', roughness: 0.6 }), rf = M({ color: '#2FA36B', roughness: 0.5, metalness: 0.2 }), red = M({ color: '#E8243C', roughness: 0.5 });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.36, 0.42), [wl, wl, wl, wl, wm, wl]); body.position.y = 0.18; body.castShadow = true; g.add(body); const r = new THREE.Mesh(new THREE.ConeGeometry(0.36, 0.2, 4), red); r.rotation.y = Math.PI / 4; r.position.y = 0.46; r.scale.set(1, 1, 0.85); g.add(r);
+  [-0.17, 0.17].forEach((x) => { box(0.15, 0.62, 0.15, wl, x, 0.31, 0.2, g); const sp = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.3, 8), rf); sp.position.set(x, 0.77, 0.2); g.add(sp); sph(0.035, M({ color: '#FFD23E', metalness: 0.6, roughness: 0.3 }), x, 0.94, 0.2, g, 8, 6); });
+  g.scale.setScalar(s); return g; }
+export function globe({ R = 0.5, base = '#E8243C', trim = '#FFD23E', N = 170, inside = 'church', pile = true, bare = false } = {}) {
+  const g = new THREE.Group(), cy = bare ? 0 : R * 0.62 + R * 0.92;
+  if (!bare) { const bm = M({ color: base, roughness: 0.35 }), tm = M({ color: trim, roughness: 0.3, metalness: 0.5 });
+  cyl(R * 0.82, R * 0.95, R * 0.5, bm, 0, R * 0.25, 0, g, 40); cyl(R * 0.84, R * 0.84, R * 0.1, tm, 0, R * 0.52, 0, g, 40); cyl(R * 0.97, R * 0.97, R * 0.07, tm, 0, R * 0.04, 0, g, 40);
+  const lab = new THREE.Mesh(new THREE.PlaneGeometry(R * 0.9, R * 0.22), new THREE.MeshBasicMaterial({ map: WD.canvasTex('glab' + base, 256, 64, (c) => { c.fillStyle = trim; c.fillRect(0, 0, 256, 64); c.fillStyle = '#1F1C33'; c.font = '900 40px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('WIEN', 128, 34); }), toneMapped: false })); lab.position.set(0, R * 0.27, R * 0.93); g.add(lab); }
+  const water = new THREE.Mesh(new THREE.SphereGeometry(R * 0.97, 40, 28), M({ color: '#4FB8FF', emissive: '#1E78D0', emissiveIntensity: 0.25, transparent: true, opacity: 0.3, roughness: 0.05, depthWrite: false })); water.position.y = cy; g.add(water); g.water = water;
+  const glass = new THREE.Mesh(new THREE.SphereGeometry(R, 48, 32), new THREE.MeshStandardMaterial({ color: '#E8F7FF', transparent: true, opacity: 0.22, roughness: 0.02, metalness: 0.1, envMapIntensity: 2.2, depthWrite: false })); glass.position.y = cy; glass.renderOrder = 3; g.add(glass);
+  const hl = new THREE.Mesh(new THREE.SphereGeometry(R * 1.005, 32, 20, 3.6, 0.7, 0.55, 0.6), new THREE.MeshBasicMaterial({ color: '#FFFFFF', transparent: true, opacity: 0.55, depthWrite: false })); hl.position.y = cy; hl.renderOrder = 4; g.add(hl);
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(R * 0.995, R * 0.02, 6, 64), new THREE.MeshBasicMaterial({ color: '#FFFFFF', transparent: true, opacity: 0.75 })); rim.position.y = cy; g.add(rim); g.rim = rim;
+  if (pile) { const p = new THREE.Mesh(new THREE.SphereGeometry(R * 0.82, 32, 12, 0, 6.3, 0, 0.9), M({ color: '#FFFFFF', roughness: 0.9 })); p.scale.y = 0.35; p.position.y = R * 0.52; p.receiveShadow = true; g.add(p); }
+  let ins = null; if (inside === 'church') { ins = church(R * 0.95); ins.position.y = R * 0.56; g.add(ins); } else if (inside === 'q') { ins = new THREE.Group(); const t = new THREE.Mesh(new THREE.PlaneGeometry(R * 1.1, R * 1.1), new THREE.MeshBasicMaterial({ map: WD.canvasTex('qmark', 256, 256, (c) => { c.clearRect(0, 0, 256, 256); c.font = '900 230px Inter'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineWidth = 22; c.strokeStyle = '#1F1C33'; c.strokeText('?', 128, 136); c.fillStyle = '#FFE14A'; c.fillText('?', 128, 136); }), transparent: true, toneMapped: false })); t.position.y = R * 0.55 + R * 0.5; ins.add(t); cyl(R * 0.25, R * 0.3, R * 0.12, M({ color: '#FFD23E', metalness: 0.4, roughness: 0.3 }), 0, R * 0.6, 0, ins); g.add(ins); }
+  g.inside = ins;
+  // snow: instanced flakes inside the sphere
+  const im = new THREE.InstancedMesh(new THREE.SphereGeometry(R * 0.028, 6, 4), new THREE.MeshStandardMaterial({ color: '#FFFFFF', roughness: 0.4, emissive: '#FFFFFF', emissiveIntensity: 0.35 }), N), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), sc = new THREE.Vector3(), ps = new THREE.Vector3();
+  for (let i = 0; i < N; i++) im.setColorAt(i, new THREE.Color(i % 7 === 0 ? '#FFE27A' : i % 11 === 0 ? '#BFE8FF' : '#FFFFFF')); im.frustumCulled = false; g.add(im);
+  /** snow(t, k): k = how stirred up (1 = whirling blizzard, 0 = settled); fall slows when calm */
+  g.snow = (t, k = 0.5) => { for (let i = 0; i < N; i++) { const a = rnd(i) * 6.283 + t * (0.3 + 2.2 * k) * (rnd(i * 3) > 0.5 ? 1 : -1), r = Math.sqrt(rnd(i * 5)) * R * 0.86; const ph = (rnd(i * 7) + t * (0.08 + 0.12 * (1 - k))) % 1; let y = cy + R * 0.86 - ph * R * 1.55 * (1 - 0.6 * k) + k * Math.sin(t * 5 + i) * R * 0.5; const lim = Math.sqrt(Math.max(0, (R * 0.9) ** 2 - r * r)); y = Math.max(cy - lim * 0.8 + R * 0.05, Math.min(cy + lim * 0.9, y)); ps.set(Math.cos(a) * r, y, Math.sin(a) * r); const s = 0.7 + rnd(i * 9) * 0.9; sc.set(s, s * 0.45, s); q.setFromEuler(new THREE.Euler(t * rnd(i) * 3, t, 0)); m4.compose(ps, q, sc); im.setMatrixAt(i, m4); } im.instanceMatrix.needsUpdate = true; };
+  g.snow(0, 0.4); g.cy = cy; g.R = R; return g;
+}
+
+// ── 1 · OPERATING ROOM, 1900 ──
+export function oproom(E) {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#2B8C7E'); scene.environment = E.envMap; scene.environmentIntensity = 0.45;
+  const wall = M({ map: tiles('#4CC9B0', '#7ADCC8', '#E4FFF8', 8, [2.4, 1.7]), roughness: 0.35 });
+  box(6.4, 4.4, 0.2, wall, 0, 2.2, -3.6, scene); [-1, 1].forEach((k) => box(0.2, 4.4, 6, wall, k * 3.15, 2.2, -0.7, scene)); box(6.4, 0.18, 0.12, M({ color: '#E8243C' }), 0, 1.3, -3.46, scene);
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(7, 7), M({ map: tiles('#E8243C', '#FFF3E8', '#FFFFFF', 4, [3, 3]), roughness: 0.4 })); fl.rotation.x = -Math.PI / 2; fl.position.z = -0.7; fl.receiveShadow = true; scene.add(fl);
+  key(scene, [2.4, 5.6, 4.2], [0, 0.9, -1.4], 2.5, 4.5); scene.add(new THREE.HemisphereLight('#FFF6E8', '#3A9A8A', 0.95));
+  // window
+  const win = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 1.6), new THREE.MeshBasicMaterial({ map: WD.canvasTex('orwin', 256, 320, (g) => { const q = g.createLinearGradient(0, 0, 0, 320); q.addColorStop(0, '#3D9BF0'); q.addColorStop(1, '#CFF0FF'); g.fillStyle = q; g.fillRect(0, 0, 256, 320); g.fillStyle = '#E9D2B0'; [[10, 170, 70, 150], [90, 120, 80, 200], [180, 190, 70, 130]].forEach(([x, y, w, h]) => g.fillRect(x, y, w, h)); g.fillStyle = '#C8442E'; [[10, 160, 70], [90, 110, 80], [180, 180, 70]].forEach(([x, y, w]) => { g.beginPath(); g.moveTo(x - 6, y + 12); g.lineTo(x + w / 2, y - 26); g.lineTo(x + w + 6, y + 12); g.fill(); }); g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(70, 50, 24, 0, 7); g.arc(100, 58, 18, 0, 7); g.fill(); }), toneMapped: false })); win.position.set(-1.9, 2.4, -3.48); scene.add(win); [[0, 0.82, 1.45, 0.12], [0, -0.82, 1.45, 0.12], [0.7, 0, 0.12, 1.7], [-0.7, 0, 0.12, 1.7], [0, 0, 0.07, 1.6], [0, 0.1, 1.4, 0.06]].forEach(([a, b, c, d]) => box(c, d, 0.12, M({ color: '#FFFFFF' }), -1.9 + a, 2.4 + b, -3.44, scene));
+  // cabinet with colourful bottles
+  const cab = new THREE.Group(); scene.add(cab); cab.position.set(2.2, 0, -3.2); box(1.3, 2.2, 0.5, M({ color: '#FFFFFF', roughness: 0.4 }), 0, 1.1, 0, cab); [0.9, 1.5].forEach((y) => { box(1.15, 0.05, 0.4, M({ color: '#DDE6EA' }), 0, y, 0.1, cab); for (let i = 0; i < 5; i++) cyl(0.07, 0.07, 0.3, M({ color: ['#E8243C', '#2466D8', '#FFD23E', '#2FA34E', '#8C4FC9'][(i + y * 3 | 0) % 5], roughness: 0.15, transparent: true, opacity: 0.85 }), -0.44 + i * 0.22, y + 0.17, 0.12, cab, 12); }); box(1.2, 0.2, 0.06, M({ color: '#E8243C' }), 0, 2.0, 0.26, cab);
+  const cross = new THREE.Group(); box(0.5, 0.15, 0.05, M({ color: '#E8243C' }), 0, 0, 0, cross); box(0.15, 0.5, 0.05, M({ color: '#E8243C' }), 0, 0, 0, cross); cross.position.set(1.6, 3.4, -3.45); scene.add(cross);
+  // operating table
+  const tab = new THREE.Group(); scene.add(tab); tab.position.set(0, 0, -1.1); const chrome = M({ color: '#C9D2DC', metalness: 0.7, roughness: 0.25 });
+  box(2.2, 0.16, 0.85, M({ color: '#FFFFFF', roughness: 0.3 }), 0, 0.92, 0, tab); box(2.24, 0.06, 0.89, M({ color: '#2466D8' }), 0, 0.84, 0, tab); [[-0.95, -0.35], [0.95, -0.35], [-0.95, 0.35], [0.95, 0.35]].forEach(([x, z]) => cyl(0.04, 0.04, 0.84, chrome, x, 0.42, z, tab, 10)); 
+  // instrument tray
+  const tray = new THREE.Group(); scene.add(tray); tray.position.set(1.5, 0, -0.6); cyl(0.03, 0.03, 1.0, chrome, 0, 0.5, 0, tray, 8); box(0.7, 0.04, 0.45, chrome, 0, 1.02, 0, tray); for (let i = 0; i < 5; i++) box(0.04, 0.015, 0.32, M({ color: '#EEF2F6', metalness: 0.8, roughness: 0.2 }), -0.24 + i * 0.12, 1.05, 0, tray);
+  // side bench for the tool guy
+  const bench = new THREE.Group(); scene.add(bench); bench.position.set(-2.1, 0, -1.6); box(1.3, 0.08, 0.7, M({ map: WD.T.planks('#C8813E', [1, 0.5]) }), 0, 0.95, 0, bench); [[-0.55, -0.28], [0.55, -0.28], [-0.55, 0.28], [0.55, 0.28]].forEach(([x, z]) => box(0.07, 0.95, 0.07, M({ color: '#8E4A18' }), x, 0.47, z, bench)); box(0.3, 0.2, 0.25, M({ color: '#E8243C' }), 0.35, 1.09, -0.1, bench); for (let i = 0; i < 4; i++) box(0.03, 0.02, 0.28, chrome, -0.4 + i * 0.1, 1.0, 0.1, bench);
+  // tin of shiny flakes (on the bench)
+  const tin = new THREE.Group(); cyl(0.13, 0.13, 0.22, M({ color: '#8C4FC9', roughness: 0.3, metalness: 0.3 }), 0, 0.11, 0, tin, 24); cyl(0.135, 0.135, 0.04, M({ color: '#FFD23E', metalness: 0.6, roughness: 0.2 }), 0, 0.22, 0, tin, 24); tin.position.set(-1.8, 0.99, -1.45); scene.add(tin);
+  // hanging lamp: ceiling rod + bracket + bulb (+ globe in front of it)
+  const lamp = new THREE.Group(); scene.add(lamp); lamp.position.set(0, 0, -1.1); const rod = cyl(0.025, 0.025, 1.6, M({ color: '#2A2638', metalness: 0.5, roughness: 0.4 }), 0, 3.6, 0, lamp, 8);
+  const LY = 2.8, shade = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.42, 0.32, 32, 1, true), M({ color: '#2FA36B', side: THREE.DoubleSide, roughness: 0.4, metalness: 0.2 })); shade.position.y = LY + 0.62; lamp.add(shade); rod.position.y = LY + 1.55;
+  const bulb = sph(0.075, new THREE.MeshStandardMaterial({ color: '#FFE9A8', emissive: '#FFD35A', emissiveIntensity: 1.2 }), 0, LY + 0.5, 0, lamp, 16, 12); const pl = new THREE.PointLight('#FFE2A0', 4, 5, 2); pl.position.set(0, LY - 0.1, 0.3); lamp.add(pl);
+  const lg = globe({ R: 0.42, base: '#E8243C', trim: '#FFD23E', inside: null, pile: true, N: 190 }); lg.position.set(0, LY - lg.cy, 0); lamp.add(lg); lg.water.material = lg.water.material.clone(); lg.water.material.opacity = 0.5; lg.water.material.emissiveIntensity = 0.7; const ring = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.03, 8, 24), M({ color: '#FFD23E', metalness: 0.6, roughness: 0.3 })); ring.rotation.x = Math.PI / 2; ring.position.y = LY + 0.34; lamp.add(ring);
+  // beam + flecks
+  const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.95, 1.6, 40, 1, true), new THREE.MeshBasicMaterial({ color: '#FFF0B0', transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, toneMapped: false })); beam.position.y = LY - 1.22; beam.scale.set(1, 0.875, 1); lamp.add(beam);
+  const fN = 110, fl2 = new THREE.InstancedMesh(new THREE.SphereGeometry(0.03, 6, 4), new THREE.MeshBasicMaterial({ color: '#FFFFFF', toneMapped: false }), fN), m4 = new THREE.Matrix4(); fl2.frustumCulled = false; lamp.add(fl2);
+  const pool = new THREE.Mesh(new THREE.CircleGeometry(0.85, 32), new THREE.MeshBasicMaterial({ color: '#FFF4C0', transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false })); pool.rotation.x = -Math.PI / 2; pool.position.y = 1.005; lamp.add(pool);
+  const bg = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 3.2), new THREE.MeshBasicMaterial({ map: WD.canvasTex('herobg', 512, 512, (g) => { const q = g.createRadialGradient(256, 256, 30, 256, 256, 300); q.addColorStop(0, '#4A86F0'); q.addColorStop(1, '#16307A'); g.fillStyle = q; g.fillRect(0, 0, 512, 512); g.fillStyle = 'rgba(255,255,255,0.10)'; for (let i = 0; i < 40; i++) { g.beginPath(); g.arc(rnd(i) * 512, rnd(i * 3) * 512, 3 + rnd(i * 7) * 9, 0, 7); g.fill(); } }), toneMapped: false })); scene.add(bg);
+  const stool = new THREE.Group(); cyl(0.3, 0.3, 0.07, M({ color: '#E8243C' }), 0, 0.44, 0, stool, 24); [[-0.2, -0.2], [0.2, -0.2], [-0.2, 0.2], [0.2, 0.2]].forEach(([x, z]) => box(0.05, 0.44, 0.05, M({ color: '#2A2638' }), x, 0.22, z, stool)); scene.add(stool);
+  const drift = new THREE.Group(); for (let i = 0; i < 11; i++) { const b = sph(0.09 + rnd(i) * 0.07, M({ color: '#FFFFFF', roughness: 0.9, emissive: '#DDEEFF', emissiveIntensity: 0.15 }), -0.95 + i * 0.19, 1.02, -0.66 + (rnd(i * 3) - 0.5) * 0.1, drift, 10, 8); b.scale.y = 0.45; } scene.add(drift);
+  return { scene, tab, tray, bench, tin, lamp, lg, bulb, pl, beam, pool, ring, bg, stool, drift,
+    reset() { tab.visible = true; lg.visible = ring.visible = false; bg.visible = false; stool.visible = false; drift.visible = false; beam.visible = false; fl2.visible = false; pool.visible = false; bulb.material.emissiveIntensity = 1.2; pl.intensity = 4; lamp.rotation.set(0, 0, 0); lamp.position.set(0, 0, -1.1); tin.visible = true; },
+    /** light: 0 = dim tiny bulb, 1 = blazing; withGlobe; flecks = snow in the beam */
+    light(t, k = 0, withGlobe = false, flecks = 0, stir = 0.5) { bulb.material.emissiveIntensity = 0.8 + 3 * k; pl.intensity = 2 + 10 * k; lg.visible = ring.visible = withGlobe; if (withGlobe) lg.snow(t, stir); beam.visible = pool.visible = k > 0.05; beam.material.opacity = 0.06 + 0.16 * k; pool.material.opacity = 0.12 + 0.3 * k;
+      fl2.visible = flecks > 0; if (flecks > 0) { for (let i = 0; i < fN; i++) { const ph = (rnd(i) + t * (0.25 + rnd(i * 3) * 0.2)) % 1, a = rnd(i * 5) * 6.283 + t * 0.6, r = (0.2 + 0.7 * ph) * Math.sqrt(rnd(i * 7)); m4.makeTranslation(Math.cos(a) * r, LY - 0.3 - ph * 1.45, Math.sin(a) * r); fl2.setMatrixAt(i, m4); } fl2.instanceMatrix.needsUpdate = true; fl2.count = Math.round(fN * flecks); } } };
+}
+
+// ── 2 · VIENNA CHRISTMAS MARKET, daylight ──
+function stall(name, col, a, b, w = 2.4) { const g = new THREE.Group(), wd = M({ map: WD.T.planks(col, [1.5, 1]) });
+  box(w, 1.0, 0.8, wd, 0, 0.5, 0, g); box(w + 0.1, 0.08, 0.9, M({ color: '#FFF4DE' }), 0, 1.04, 0.02, g); [-1, 1].forEach((k) => box(0.12, 2.5, 0.12, M({ color: '#7A3E24' }), k * (w / 2 - 0.06), 1.25, -1.1, g)); box(w, 2.3, 0.1, M({ map: WD.T.planks('#8E4A18', [1.5, 1]) }), 0, 1.25, -1.25, g); box(w, 0.08, 1.6, M({ map: WD.T.planks('#8E4A18', [1.5, 1]) }), 0, 2.42, -0.45, g);
+  const aw = new THREE.Mesh(new THREE.BoxGeometry(w + 0.4, 0.06, 1.4), M({ map: stripes(a, b), roughness: 0.6 })); aw.position.set(0, 2.55, 0.25); aw.rotation.x = 0.32; aw.castShadow = true; g.add(aw);
+  const snow = box(w + 0.45, 0.08, 1.4, M({ color: '#FFFFFF', roughness: 0.9 }), 0, 2.6, 0.24, g); snow.rotation.x = 0.32; snow.scale.set(1, 1, 0.55); snow.position.z = 0.05; snow.position.y = 2.66;
+  for (let i = 0; i < 9; i++) sph(0.045, new THREE.MeshStandardMaterial({ color: ['#FFD23E', '#FF5A5F', '#7AE0FF'][i % 3], emissive: ['#FFB800', '#FF3040', '#30C0FF'][i % 3], emissiveIntensity: 0.9 }), -w / 2 - 0.1 + i * (w + 0.2) / 8, 2.28 - Math.sin(i / 8 * Math.PI) * 0.12, 0.92, g, 8, 6);
+  if (name) { const s = WD.signBoard(name, { w: Math.min(w * 0.9, 0.34 * name.length + 0.3), h: 0.42, bg: '#16326E', fg: '#FFE14A', font: 'Inter' }); s.position.set(0, 2.1, -1.18); g.add(s); }
+  return g; }
+function fir(s = 1) { const g = new THREE.Group(); cyl(0.08 * s, 0.1 * s, 0.6 * s, M({ color: '#7A5234' }), 0, 0.3 * s, 0, g, 8); [[0.9, 1.0, 0.7], [0.7, 0.9, 1.25], [0.48, 0.75, 1.75]].forEach(([r, h, y], i) => { const c = new THREE.Mesh(new THREE.ConeGeometry(r * s, h * s, 12), M({ color: ['#1E7A44', '#24914F', '#2FA35C'][i], roughness: 0.8 })); c.position.y = y * s; c.castShadow = true; g.add(c); }); return g; }
+export function market(E) {
+  const scene = new THREE.Scene(); WD.sky(scene, { top: '#3A8AE8', horizon: '#CDEBFA' }); WD.clouds(scene, [[-30, 24, -90, 14], [25, 30, -100, 18], [60, 18, -80, 11]]);
+  const sun = WD.sunlight(scene, E, { pos: [5, 9, 7], target: [0, 0.8, -1], box: 7, hemi: 1.2 }); sun.key.shadow.mapSize.set(2048, 2048);
+  const gr = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), M({ map: cobbles(), roughness: 0.85 })); gr.rotation.x = -Math.PI / 2; gr.receiveShadow = true; scene.add(gr);
+  // backdrop houses (Vienna pastel facades)
+  [['#F2B632', -9], ['#E86A5A', -4.5], ['#8FC6E8', 0], ['#F4EFE4', 4.5], ['#B98AE0', 9]].forEach(([c, x], i) => { const h = 7 + (i % 2), f = new THREE.Mesh(new THREE.BoxGeometry(4.4, h, 0.3), M({ map: WD.facade('', { wall: c, kind: 'siding', trim: '#FFFFFF', w: 4.4, h, seed: i + 3 }) })); f.position.set(x, h / 2, -9); f.receiveShadow = true; scene.add(f); });
+  // stalls
+  const cob = stall('SHOES', '#E8243C', '#E8243C', '#FFFFFF', 2.4); cob.position.set(-0.2, 0, -2.4); scene.add(cob);
+  const gst = stall('SNOW GLOBES', '#2466D8', '#2FA34E', '#FFFFFF', 3.4); gst.position.set(0, 0, -2.4); scene.add(gst);
+  const side1 = stall('', '#FF8A1C', '#FF8A1C', '#FFF4DE', 2.2); side1.position.set(-3.6, 0, -2.9); side1.rotation.y = 0.35; scene.add(side1);
+  const side2 = stall('', '#8C4FC9', '#E8243C', '#FFE14A', 2.2); side2.position.set(3.6, 0, -2.9); side2.rotation.y = -0.35; scene.add(side2);
+  [[-5.5, -4.5, 1.3], [5.6, -4.8, 1.4], [-2.6, -6, 1.1], [2.8, -6.2, 1.2]].forEach(([x, z, s]) => { const f = fir(s); f.position.set(x, 0, z); scene.add(f); });
+  // cobbler bits: boot, stand with water ball, candle
+  const boot = new THREE.Group(); box(0.18, 0.34, 0.2, M({ color: '#8A4A22', roughness: 0.6 }), 0, 0.17, 0, boot); box(0.18, 0.12, 0.4, M({ color: '#8A4A22', roughness: 0.6 }), 0, 0.06, 0.12, boot); box(0.2, 0.03, 0.42, M({ color: '#2A1810' }), 0, 0.0, 0.12, boot); boot.position.set(-0.55, 1.08, -2.15); cob.add(boot); boot.position.set(-0.35, 1.08, 0.1);
+  const ball = globe({ R: 0.22, base: '#7A3E24', trim: '#C9A13B', inside: null, pile: false, N: 1 }); ball.position.set(0.35, 1.08, 0.0); cob.add(ball);
+  const candle = new THREE.Group(); cyl(0.05, 0.05, 0.22, M({ color: '#FFF4DE' }), 0, 0.11, 0, candle, 12); const flame = sph(0.04, new THREE.MeshBasicMaterial({ color: '#FFB020', toneMapped: false }), 0, 0.27, 0, candle, 10, 8); flame.scale.y = 1.8; candle.position.set(0.75, 1.08, -0.15); cob.add(candle);
+  const fbeam = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.09, 0.8, 20, 1, true), new THREE.MeshBasicMaterial({ color: '#FFE070', transparent: true, opacity: 0.45, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, toneMapped: false })); fbeam.rotation.z = -Math.PI / 2; fbeam.position.set(0.0, 1.37, 0.06); fbeam.rotation.z = Math.PI / 2 + 0.25; cob.add(fbeam);
+  const spot = new THREE.Mesh(new THREE.CircleGeometry(0.12, 24), new THREE.MeshBasicMaterial({ color: '#FFF7B0', transparent: true, opacity: 0.9, toneMapped: false })); spot.position.set(-0.26, 1.3, 0.2); cob.add(spot);
+  // globe stall: shelves full of globes
+  const shelfG = []; [1.35, 1.85].forEach((y, r) => { box(3.0, 0.05, 0.3, M({ map: WD.T.planks('#C8813E', [1, 0.3]) }), 0, y, -1.05, gst); for (let i = 0; i < 7; i++) { const s = globe({ R: 0.13, base: ['#E8243C', '#2466D8', '#2FA34E', '#FFD23E', '#8C4FC9', '#FF8A1C', '#19B5C9'][(i + r * 3) % 7], inside: (i + r) % 2 ? 'church' : null, N: 24 }); s.position.set(-1.3 + i * 0.43, y + 0.03, -1.05); gst.add(s); shelfG.push(s); } });
+  const front = []; for (let i = 0; i < 5; i++) { const s = globe({ R: 0.17, base: ['#E8243C', '#FFD23E', '#2466D8', '#2FA34E', '#8C4FC9'][i], inside: 'church', N: 30 }); s.position.set(-1.2 + i * 0.6, 1.08, 0.12); gst.add(s); front.push(s); }
+  const toss = []; for (let i = 0; i < 10; i++) { const s = globe({ R: 0.14, base: ['#E8243C', '#FFD23E', '#2466D8', '#2FA34E', '#8C4FC9'][i % 5], inside: 'church', N: 16 }); scene.add(s); toss.push(s); }
+  return { scene, sun, cob, gst, side1, side2, ball, candle, flame, fbeam, spot, boot, shelfG, front, toss,
+    reset() { cob.visible = gst.visible = false; toss.forEach((s) => (s.visible = false)); fbeam.visible = spot.visible = false; flame.visible = false; },
+    snowAll(t, k = 0.4) { shelfG.concat(front).forEach((s, i) => s.snow(t + i, k)); },
+    toss(t) { toss.forEach((s, i) => { s.visible = true; const k = (t * 1.1 + i / 10) % 1; s.position.set((rnd(i) - 0.5) * 3.6, 1.0 + 3.0 * k - 3.6 * k * k, -1.3 + rnd(i * 5) * 1.2); s.rotation.set(k * 5 * rnd(i), k * 4, k * 6 * (rnd(i * 3) - 0.5)); s.snow(t, 1); }); } };
+}
+
+// ── 3 · JAY'S LIVING ROOM, today ──
+export function home(E) {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#E86A5A'); scene.environment = E.envMap; scene.environmentIntensity = 0.4;
+  const wall = M({ map: WD.T.wallpaper('#E8574A', '#F06A5C', [3, 2]), roughness: 0.8 }); box(7, 4.2, 0.2, wall, 0, 2.1, -3.4, scene); [-1, 1].forEach((k) => box(0.2, 4.2, 6, M({ color: '#F4A23A', roughness: 0.8 }), k * 3.4, 2.1, -0.6, scene));
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), M({ map: WD.T.planks('#C88A50', [3, 3]), roughness: 0.7 })); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; scene.add(fl);
+  const rug = new THREE.Mesh(new THREE.CircleGeometry(1.4, 40), M({ map: stripes('#2466D8', '#FFD23E', 10), roughness: 0.9 })); rug.rotation.x = -Math.PI / 2; rug.position.set(0, 0.01, -1.0); rug.receiveShadow = true; scene.add(rug);
+  key(scene, [-2.5, 5.5, 4], [0, 1, -1.8], 2.4, 5); scene.add(new THREE.HemisphereLight('#FFF4E0', '#B0603A', 0.95));
+  // couch
+  const couch = new THREE.Group(); scene.add(couch); couch.position.set(-1.7, 0, -2.75); const cm = M({ color: '#19A88A', roughness: 0.7 }); box(2.2, 0.45, 0.9, cm, 0, 0.32, 0, couch); box(2.2, 0.75, 0.25, cm, 0, 0.75, -0.35, couch); [-1, 1].forEach((k) => box(0.22, 0.6, 0.9, cm, k * 1.0, 0.45, 0, couch)); [[-0.5, '#FFD23E'], [0.45, '#FF5A8A']].forEach(([x, c]) => { const p = box(0.5, 0.42, 0.16, M({ color: c }), x, 0.78, -0.15, couch); p.rotation.z = x * 0.3; });
+  // Christmas tree
+  const tree = new THREE.Group(); scene.add(tree); tree.position.set(2.1, 0, -2.6); box(0.5, 0.35, 0.5, M({ color: '#E8243C' }), 0, 0.17, 0, tree); [[0.95, 1.1, 0.85], [0.75, 1.0, 1.5], [0.52, 0.85, 2.1], [0.3, 0.6, 2.55]].forEach(([r, h, y]) => { const c = new THREE.Mesh(new THREE.ConeGeometry(r, h, 14), M({ color: '#1E8A4A', roughness: 0.8 })); c.position.y = y; c.castShadow = true; tree.add(c); });
+  for (let i = 0; i < 26; i++) { const y = 0.6 + rnd(i) * 2.0, r = (2.75 - y) * 0.42 + 0.05, a = rnd(i * 3) * 6.283; sph(0.07, new THREE.MeshStandardMaterial({ color: ['#FFD23E', '#E8243C', '#2466D8', '#FF8AD8', '#FFFFFF'][i % 5], emissive: ['#FFB800', '#FF2030', '#3060FF', '#FF40C0', '#FFFFFF'][i % 5], emissiveIntensity: 0.5, roughness: 0.2, metalness: 0.3 }), Math.cos(a) * r, y, Math.sin(a) * r, tree, 10, 8); }
+  const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.16), new THREE.MeshStandardMaterial({ color: '#FFE14A', emissive: '#FFC800', emissiveIntensity: 1.2 })); star.position.y = 2.92; tree.add(star);
+  // shelf wall full of globes
+  const shelf = new THREE.Group(); scene.add(shelf); shelf.position.set(-0.6, 0, -3.25); const sg = [];
+  [1.25, 1.8, 2.35, 2.9].forEach((y, r) => { box(3.2, 0.06, 0.32, M({ color: '#FFFFFF' }), 0, y, 0.06, shelf); for (let i = 0; i < 8; i++) { const s = globe({ R: 0.12, base: ['#E8243C', '#2466D8', '#2FA34E', '#FFD23E', '#8C4FC9', '#FF8A1C', '#19B5C9', '#FF5A8A'][(i + r * 3) % 8], inside: (i + r) % 3 ? 'church' : null, N: 20 }); s.position.set(-1.4 + i * 0.4, y + 0.03, 0.06); shelf.add(s); sg.push(s); } });
+  // side table with Jay's globe + a lamp
+  const st = new THREE.Group(); scene.add(st); st.position.set(0.6, 0, -1.8); cyl(0.4, 0.4, 0.06, M({ color: '#FFFFFF', roughness: 0.3 }), 0, 0.75, 0, st, 32); cyl(0.04, 0.04, 0.75, M({ color: '#2A2638' }), 0, 0.37, 0, st, 8);
+  const big = globe({ R: 0.5, base: '#E8243C', trim: '#FFD23E', inside: 'church', N: 170 }); scene.add(big); const qg = globe({ R: 0.5, base: '#2466D8', trim: '#FFD23E', inside: 'q', N: 170 }); scene.add(qg);
+  const jar = new THREE.Group(); cyl(0.32, 0.32, 0.6, M({ color: '#FFFFFF', transparent: true, opacity: 0.5, roughness: 0.05 }), 0, 0.3, 0, jar, 32); cyl(0.3, 0.3, 0.45, M({ color: '#FFFFFF', roughness: 0.9 }), 0, 0.23, 0, jar, 32); cyl(0.34, 0.34, 0.1, M({ color: '#E8243C', metalness: 0.3, roughness: 0.3 }), 0, 0.64, 0, jar, 32);
+  const lab = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.3), new THREE.MeshBasicMaterial({ map: WD.canvasTex('jarlab', 256, 140, (c) => { c.fillStyle = '#FFE14A'; c.fillRect(0, 0, 256, 140); c.strokeStyle = '#1F1C33'; c.lineWidth = 10; c.strokeRect(5, 5, 246, 130); c.fillStyle = '#1F1C33'; c.font = '900 50px Inter'; c.textAlign = 'center'; c.fillText('SECRET', 128, 62); c.font = '900 40px Inter'; c.fillText('SNOW', 128, 112); }), toneMapped: false })); lab.position.set(0, 0.32, 0.325); jar.add(lab);
+  const lock = new THREE.Group(); box(0.18, 0.15, 0.06, M({ color: '#FFD23E', metalness: 0.6, roughness: 0.3 }), 0, 0, 0, lock); const sh = new THREE.Mesh(new THREE.TorusGeometry(0.07, 0.018, 8, 20, Math.PI), M({ color: '#C9D2DC', metalness: 0.8, roughness: 0.2 })); sh.position.y = 0.07; lock.add(sh); lock.position.set(0, 0.62, 0.37); jar.add(lock); scene.add(jar);
+  return { scene, tree, shelf, sg, big, qg, jar, st,
+    reset() { big.visible = qg.visible = jar.visible = false; big.rotation.set(0, 0, 0); qg.rotation.set(0, 0, 0); },
+    snowShelf(t, k = 0.4) { sg.forEach((s, i) => s.snow(t + i * 0.37, k)); } };
+}
