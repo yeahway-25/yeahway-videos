@@ -7,7 +7,7 @@ instanced snow; `.snow(t, stir)`), `church(s)`; sets `oproom(E)` 1900 operating 
 with bulbs, SHOES cobbler stall with water ball + candle + focused beam, SNOW GLOBES stall with shelves, `toss(t)`), `home(E)` Jay's living
 room (tree, couch, shelf wall of 32 globes, SECRET SNOW jar with padlock, big globe + `?` globe).
 Lying patient: Toon `mesh.rotation.z = PI/2`, group at (0.8, 1.2, -0.4), blob hidden (keep the cut-out IN FRONT of the table edge).
-Render: tools/render.sh (2 parallel halves) ≈ 7 min per 45 s pass at res 0.75. proj/draft-v3.mp4 = last render (44.94 s, 36 cuts, gate a/b pass).
+Render: tools/render.sh (2 parallel halves) ≈ 7 min per 45 s pass at res 0.75. proj/draft-v7.mp4 = last render (43.3 s, 36 cuts, gate a/b pass).
 
 Facts (Smithsonian Dec 2024 + Wikipedia 'Snow globe'): Vienna 1900, Erwin Perzy (surgical-instrument maker) tried to amplify light for
 operating rooms with a water-filled glass globe (shoemaker's trick) near an Edison bulb, added reflective flakes that fell like snow;
@@ -30,3 +30,13 @@ Earlier snowy paperweights existed (Paris 1878) -> never say 'first'.
    'The surgeon? "Cute. Still dark."' (keeps the joke, matches 'it didn't work'). In F23/F24 turn the beam flecks off.
 5. 'Nineteen hundred:' sounds stiff -> 'It's nineteen hundred, and surgeons need more light...'. Keep CAPS words <= 5.
 6. Hook frames 3-4 (F02 reverse angle) crop the surgeon/patient: pull the camera back ~0.4 m.
+
+## Dec 18 EVENING run (2 more fix rounds) - still below the gate
+Applied: VIENNA label, new frame 0 (upright globe-lamp lowered 0.4 m, camera high + tight, big centred 'THIS WAS A / SURGERY LAMP?!' tag held through 'lamp'),
+flecks off everywhere, F02 pulled back, F03 = surgeon close-up WHY?, F23 re-framed (globe lamp above deadpan surgeon), 'It's nineteen hundred...',
+'Cute. Still dark.', shorter patent + shoemaker lines, ending 'Worst lamp ever... best gift EVER.', title 'The Real Reason Snow Globes Have Snow'.
+Fresh-agent reviews (frame-0 / visual / surprise / narration / share): 7/6/8/7/6 -> 7/7/6/8/6 -> 7/7/6/8/6.
+VERDICT: surprise + share are capped at 6 by TOPIC SATURATION (Smithsonian Dec 2024 went viral; Mental Floss, Grunge, Euronews, Now I Know all cover it).
+No craft fix moves it. Premise RETIRED. Reuse the globe/OR/market/home kit only.
+Remaining craft notes if ever reused: lamp shows the gift base before it 'becomes' a snow globe; two near-identical shake close-ups at 10-12.5 s;
+captions touch the surgeon's face at 0.5 s and 1.5 s; F02 globe glass makes people behind it look see-through.

@@ -75,31 +75,31 @@ export function buildShots(E) {
   const d0 = (i) => Math.min(1.1, (Le(i) - L(i)) * 0.7);
 
   // ═════ 0 · This snow globe was built for SURGERY. ═════
-  add({ id: 'F00', at: 0, note: 'FRAME 0: patient Jay lies on the operating table getting snowed on by a giant snow globe lamp; surgeon screams with huge scissors', draw(lt, d, t, blit) {
-    inA(); A.light(t, 1, true, 1, 0.95); A.lamp.position.x = Math.sin(t * 3) * 0.04; A.lamp.rotation.z = Math.sin(t * 3) * 0.03;
-    
-    show(a.jay, 0.8, 1.2, -0.4, PANIC(t, { look: [-0.3, -1], bob: 0, armL: [150 + Math.sin(t * 26) * 10, 20], armR: [110 + Math.sin(t * 23) * 10, 30] })); a.jay.blob.visible = false; a.jay.mesh.rotation.z = Math.PI / 2 + Math.sin(t * 30) * 0.02;
-    show(a.surg, 0.2, 0, -1.6, { mood: 'shock', scream: 1, armR: [150, 30], holdR: PROPS.scissors, armL: [150, 30], look: [-0.3, -0.9], blink: 0, sweat: 1, bob: Math.sin(t * 30) * 5, v: 'sc' });
-    shoot([a.jay, a.surg], V3(0.0, 1.8, 1.05), V3(0.0, 1.8, 0.85), V3(-0.05, 1.85, -1.1), null, K(lt, d), { fov: 64, focus: 1.8, bloom: 0.08, exposure: 0.88 }); blit();
-    { const p = toScreen(V3(0.45, 2.85, -1.1)); const lx = Math.min(820, p[0] + 230); pill('SURGERY LAMP', lx, p[1] - 40, '#E8243C', '#FFFFFF', 1, 58, 0.06); ctx.save(); ctx.strokeStyle = INK; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(lx - 150, p[1] + 10); ctx.lineTo(p[0] - 10, p[1] + 50); ctx.stroke(); ctx.restore(); }
+  const TAG = (sc) => { pill('THIS WAS A', 540, 175, '#FFFFFF', INK, sc, 60, -0.03); pill('SURGERY LAMP?!', 540, 300, '#E8243C', '#FFFFFF', sc, 78, -0.03); };
+  add({ id: 'F00', at: 0, note: 'FRAME 0: a giant glowing snow globe hangs as the operating lamp, snow whirling inside; surgeon gapes up with scissors; patient Jay panics on the table', draw(lt, d, t, blit) {
+    inA(); A.light(t, 1, true, 0, 1.0); A.lamp.position.y = -0.4; A.lg.water.material.emissiveIntensity = 1.1; A.lg.children.forEach((c) => { if (c.isInstancedMesh) { c.material.emissiveIntensity = 1.0; } }); A.lamp.position.x = Math.sin(t * 7) * 0.05; A.lamp.rotation.z = Math.sin(t * 7) * 0.07;
+    show(a.jay, 1.12, 1.2, -0.62, PANIC(t, { look: [-0.2, -1], bob: 0, armL: [150 + Math.sin(t * 26) * 10, 20], armR: [110 + Math.sin(t * 23) * 10, 30] })); a.jay.blob.visible = false; a.jay.mesh.rotation.z = Math.PI / 2 + Math.sin(t * 30) * 0.02;
+    show(a.surg, 0.68, 0, -1.65, { mood: 'shock', scream: 1, armR: [150, 30], holdR: PROPS.scissors, armL: [120, 40], look: [-0.4, -1], blink: 0, sweat: 1, bob: Math.sin(t * 30) * 5, v: 'sc' });
+    shoot([a.jay, a.surg], V3(0.15, 2.3, 1.5), V3(0.12, 2.33, 1.3), V3(0.1, 2.05, -1.1), null, K(lt, d), { fov: 60, focus: 2.1, bloom: 0.1, exposure: 0.95, warm: 0.08 }); blit();
+    TAG(1);
   } });
   cue(0.02, 'gasp', { gain: 0.8 }); cue(0.05, 'sparkle', { dur: 1.2, gain: 0.6 });
   add({ id: 'F01', at: 0.72, note: 'macro: the globe lamp, snow whirling inside, beam pouring down', draw(lt, d, t, blit) {
     inA(); A.light(t, 1, true, 1, 1);
-    shoot([], V3(0.55, 2.85, 0.45), V3(0.4, 2.85, 0.2), V3(0, 2.8, -1.1), null, K(lt, d), { fov: 50, focus: 1.3, bloom: 0.08, exposure: 0.84 }); blit(); pill('SURGERY LAMP', 540, 300, '#E8243C', '#FFFFFF', 1, 64, -0.04);
+    shoot([], V3(0.75, 2.6, 0.55), V3(0.55, 2.65, 0.35), V3(0, 2.75, -1.1), null, K(lt, d), { fov: 46, focus: 1.6, bloom: 0.08, exposure: 0.84 }); blit(); TAG(1);
   } });
   add({ id: 'F02', at: W('surgery', 0), note: 'reverse angle: surgeon shields his eyes from the snowing lamp, scissors up, patient below', draw(lt, d, t, blit) {
-    inA(); A.light(t, 0.55, true, 1, 0.9);
-    show(a.jay, 0.8, 1.2, -0.4, PANIC(t, { look: [0.3, -1], bob: 0 })); a.jay.blob.visible = false; a.jay.mesh.rotation.z = Math.PI / 2;
-    show(a.surg, 0.2, 0, -1.6, { mood: 'shock', armR: [150, 20], holdR: PROPS.scissors, armL: [130, 140], look: [0.3, -0.9], blink: 0, sweat: 1, v: 'sc2' });
-    shoot([a.jay, a.surg], V3(-1.3, 1.45, 0.9), V3(-1.1, 1.5, 0.7), V3(0.1, 2.2, -1.2), null, K(lt, d), { fov: 56, bloom: 0.08, roll: -0.05 }); blit(); pill('1900', 540, 230, '#E8243C', '#FFFFFF', pop(lt), 96);
+    inA(); A.light(t, 0.55, true, 1, 0.9); A.lamp.position.y = -0.4;
+    show(a.jay, 0.84, 1.2, -0.62, PANIC(t, { look: [0.3, -1], bob: 0 })); a.jay.blob.visible = false; a.jay.mesh.rotation.z = Math.PI / 2;
+    show(a.surg, 0.9, 0, -1.7, { mood: 'shock', armR: [150, 20], holdR: PROPS.scissors, armL: [130, 140], look: [0.3, -0.9], blink: 0, sweat: 1, v: 'sc2' });
+    shoot([a.jay, a.surg], V3(-1.65, 1.5, 1.25), V3(-1.45, 1.55, 1.05), V3(0.1, 2.2, -1.2), null, K(lt, d), { fov: 56, bloom: 0.08, roll: -0.05 }); blit(); TAG(1);
   } });
   cue(W('surgery', 0) + 0.1, 'zip', { gain: 0.6 });
   // ═════ 1 · Wait... why? ═════
-  add({ id: 'F03', at: cut(1), note: 'Jay close, deadpan to camera, light flecks on him', draw(lt, d, t, blit) {
-    inA(); A.light(t, 1, true, 1, 0.6);
-    show(a.jay, 0, 0.55, -1.0, { mood: 'shock', legs: 'sit', armL: [60, 130], armR: [60, 130], look: [0, 0], blink: 0, talk: talk(t, lt < 0.7) });
-    shoot([a.jay], V3(0.05, 1.75, 0.6), V3(0.0, 1.72, 0.25), V3(0, 1.62, -1.0), null, K(lt, d), { fov: 48 }); blit(); burst(800, 360, 'WHY?', pop(lt, 0.45), '#FFE14A', 100, 0.08, INK);
+  add({ id: 'F03', at: cut(1), note: 'surgeon close, gaping up at the snowing lamp, WHY? burst', draw(lt, d, t, blit) {
+    inA(); A.light(t, 1, true, 0, 0.8); A.lamp.position.y = -0.4;
+    show(a.surg, 0.8, 0, -1.65, { mood: 'shock', armL: [60, 120], armR: [100, 30], holdR: PROPS.scissors, look: [-0.3, -0.9], blink: 0, sweat: 1, bob: Math.sin(t * 20) * 3 });
+    shoot([a.surg], V3(0.35, 1.6, -0.05), V3(0.4, 1.58, -0.3), V3(0.75, 1.7, -1.65), null, K(lt, d), { fov: 50, warm: 0.08 }); blit(); burst(780, 330, 'WHY?', pop(lt, 0.45), '#FFE14A', 100, 0.08, INK);
   } });
   // ═════ 2 · Back in 1900, surgeons worked under one tiny bulb... ═════
   add({ id: 'F04', at: cut(2), note: 'OR, no globe: tiny weak bulb, surgeon + nurse lean over the table', draw(lt, d, t, blit) {
@@ -222,17 +222,17 @@ export function buildShots(E) {
   cue(L(15), 'chime', { gain: 0.6 });
   // ═════ 16 · The surgeon? "It's snowing on my patient." ═════
   add({ id: 'F23', at: cut(16), note: 'surgeon under the globe lamp, flecks swirling in the beam, deadpan', draw(lt, d, t, blit) {
-    inA(); A.light(t, 0.7, true, 1, 0.8);
+    inA(); A.light(t, 0.3, true, 0, 0.8);
     show(a.surg, 0.25, 0, -0.75, { mood: 'tired', armL: [20, 20], armR: [20, 20], look: [0, 0], blink: 0, talk: talk(t, lt > 0.4) });
-    shoot([a.surg], V3(0.4, 1.8, 1.2), V3(0.3, 1.78, 0.9), V3(0.2, 1.75, -0.8), null, K(lt, d), { fov: 52, bloom: 0.06, exposure: 0.85 }); blit();
+    shoot([a.surg], V3(0.45, 1.45, 1.3), V3(0.36, 1.45, 1.05), V3(0.15, 2.0, -0.75), null, K(lt, d), { fov: 54, bloom: 0.06, exposure: 0.9, warm: 0.06 }); blit();
   } });
-  add({ id: 'F24', at: W('snowing', 16), note: 'patient Jay on the table shivering under the flecks; nurse gasps', draw(lt, d, t, blit) {
-    inA(); A.light(t, 0.8, true, 1, 0.9);
+  add({ id: 'F24', at: W('still', 16), note: 'patient Jay on the table shivering under the flecks; nurse gasps', draw(lt, d, t, blit) {
+    inA(); A.light(t, 0.25, true, 0, 0.9);
     show(a.jay, -0.1, 0.55, -1.0, { mood: 'worried', legs: 'sit', armL: [40, 130], armR: [40, 130], look: [0.1, -0.7], blink: 0, bob: Math.sin(t * 40) * 4 });
     show(a.nurse, -0.95, 0, -0.65, { mood: 'shock', armL: [140, 30], armR: [20, 20], look: [0.6, -0.6], blink: 0 });
-    shoot([a.jay, a.nurse], V3(0.6, 1.85, 1.3), V3(0.45, 1.85, 1.05), V3(-0.2, 1.75, -1.0), null, K(lt, d), { fov: 54, bloom: 0.2 }); blit(); pill('BRRR', 790, 420, '#5BB8F0', '#FFFFFF', pop(lt, 0.2), 70, 0.1);
+    shoot([a.jay, a.nurse], V3(0.6, 1.85, 1.3), V3(0.45, 1.85, 1.05), V3(-0.2, 1.75, -1.0), null, K(lt, d), { fov: 54, bloom: 0.2 }); blit(); pill('STILL DARK', 640, 420, '#2A2638', '#FFFFFF', pop(lt, 0.2), 70, 0.1);
   } });
-  cue(W('snowing', 16), 'boing', { gain: 0.35 });
+  cue(W('still', 16), 'boing', { gain: 0.35 });
   // ═════ 17 · Lamp? Total flop. ═════
   add({ id: 'F25', at: cut(17), note: 'FLOP stamp: surgeon points the tool guy away, lamp swinging', draw(lt, d, t, blit) {
     inA(); A.light(t, 0.6, true, 0.5, 0.6); A.lamp.rotation.z = Math.sin(t * 4) * 0.08;
@@ -302,14 +302,14 @@ export function buildShots(E) {
   } });
   // ═════ 27 · what goes inside YOUR snow globe? ═════
   add({ id: 'F35', at: cut(27), note: 'Jay holds the question-mark globe to camera', draw(lt, d, t, blit) {
-    inC(); holdG(C.qg, 0.0, 0.55, -1.05, t, 0.25, 0.6);
+    inC(); holdG(C.big, 0.0, 0.55, -1.05, t, 0.25, 0.6);
     show(c.jay, 0.0, 0, -1.5, { mood: 'happy', armL: [70, 70], armR: [70, 70], look: [0, 0], blink: blink(t), talk: talk(t) });
     shoot([c.jay], V3(0.15, 1.55, 0.95), V3(0.1, 1.5, 0.55), V3(0.0, 1.45, -1.5), null, K(lt, d), { fov: 50 }); blit();
   } });
-  add({ id: 'F36', at: W('your', 27), note: 'macro: the ? globe, YOU? pill', draw(lt, d, t, blit) {
-    inC(); C.qg.visible = true; C.qg.scale.setScalar(0.6); C.qg.position.set(0.6, 0.78, -1.8); C.qg.rotation.set(0, 0.2 + lt * 0.3, 0); C.qg.snow(t, 0.5);
-    shoot([], V3(0.75, 1.45, -0.6), V3(0.7, 1.4, -0.85), V3(0.6, 1.25, -1.8), null, K(lt, d), { fov: 46, focus: 0.95, bloom: 0.08, exposure: 0.82 }); blit(); pill('YOU?', 540, 300, '#FFE14A', INK, pop(lt, 0.15), 100, -0.05);
+  add({ id: 'F36', at: W('gift', 27), note: 'macro: the ? globe, YOU? pill', draw(lt, d, t, blit) {
+    inC(); C.big.visible = true; C.big.scale.setScalar(0.6); C.big.position.set(0.6, 0.78, -1.8); C.big.rotation.set(0, 0.2 + lt * 0.3, 0); C.big.snow(t, 0.8);
+    shoot([], V3(0.75, 1.45, -0.6), V3(0.7, 1.4, -0.85), V3(0.6, 1.25, -1.8), null, K(lt, d), { fov: 46, focus: 0.95, bloom: 0.08, exposure: 0.82 }); blit(); pill('BEST GIFT EVER', 540, 300, '#FFE14A', INK, pop(lt, 0.15), 84, -0.05);
   } });
-  cue(W('your', 27) + 0.1, 'pop', { gain: 0.6 });
+  cue(W('gift', 27) + 0.1, 'pop', { gain: 0.6 });
   return { shots: S, cues: CUES };
 }

@@ -1,5 +1,5 @@
 {
- "duration": 44.933,
+ "duration": 43.354,
  "voice": "am_puck:0.5,am_liam:0.5",
  "speed": 1.1,
  "lines": [
@@ -17,159 +17,159 @@
   },
   {
    "i": 2,
-   "text": "Nineteen hundred: surgeons need more light...",
+   "text": "It's nineteen hundred... surgeons need more light,",
    "start": 3.271,
-   "end": 5.35
+   "end": 5.529
   },
   {
    "i": 3,
    "text": "like, a LOT more.",
-   "start": 5.45,
-   "end": 6.667
+   "start": 5.629,
+   "end": 6.846
   },
   {
    "i": 4,
    "text": "So they go to the guy who fixes their tools:",
-   "start": 6.947,
-   "end": 8.967
+   "start": 7.126,
+   "end": 9.146
   },
   {
    "i": 5,
    "text": "\"Make it brighter. And cheap.\"",
-   "start": 9.147,
-   "end": 10.443
+   "start": 9.326,
+   "end": 10.621
   },
   {
    "i": 6,
-   "text": "Shoemakers have this old trick.",
-   "start": 10.793,
-   "end": 12.37
+   "text": "Old shoemaker trick?",
+   "start": 10.971,
+   "end": 12.092
   },
   {
    "i": 7,
-   "text": "A glass ball full of water,",
-   "start": 12.47,
-   "end": 13.724
+   "text": "A ball of water,",
+   "start": 12.192,
+   "end": 12.997
   },
   {
    "i": 8,
    "text": "in front of a flame...",
-   "start": 13.724,
-   "end": 14.746
+   "start": 12.997,
+   "end": 13.981
   },
   {
    "i": 9,
    "text": "boom. Focused light.",
-   "start": 14.826,
-   "end": 15.957
+   "start": 14.061,
+   "end": 15.193
   },
   {
    "i": 10,
    "text": "So he hangs one in front of a bulb.",
-   "start": 16.257,
-   "end": 17.946
+   "start": 15.493,
+   "end": 17.182
   },
   {
    "i": 11,
    "text": "Then he thinks... shiny flakes!",
-   "start": 18.096,
-   "end": 19.426
+   "start": 17.332,
+   "end": 18.696
   },
   {
    "i": 12,
-   "text": "Bounce the light around!",
-   "start": 19.496,
-   "end": 20.541
+   "text": "More sparkle, more light!",
+   "start": 18.696,
+   "end": 19.868
   },
   {
    "i": 13,
    "text": "He gives it a shake...",
-   "start": 20.741,
-   "end": 21.828
+   "start": 20.068,
+   "end": 21.155
   },
   {
    "i": 14,
    "text": "and the flakes float down... slow...",
-   "start": 21.928,
-   "end": 23.824
+   "start": 21.255,
+   "end": 23.15
   },
   {
    "i": 15,
    "text": "Like SNOW.",
-   "start": 23.944,
-   "end": 24.759
+   "start": 23.27,
+   "end": 24.085
   },
   {
    "i": 16,
-   "text": "The surgeon? \"It's snowing on my patient.\"",
-   "start": 25.119,
-   "end": 26.973
+   "text": "The surgeon? \"Cute. Still dark.\"",
+   "start": 24.445,
+   "end": 25.994
   },
   {
    "i": 17,
    "text": "Lamp? Total flop.",
-   "start": 27.173,
-   "end": 28.318
+   "start": 26.194,
+   "end": 27.338
   },
   {
    "i": 18,
    "text": "But he can't stop shaking it.",
-   "start": 28.618,
-   "end": 29.977
+   "start": 27.638,
+   "end": 28.998
   },
   {
    "i": 19,
    "text": "He drops a tiny church inside,",
-   "start": 30.057,
-   "end": 31.706
+   "start": 29.078,
+   "end": 30.756
   },
   {
    "i": 20,
-   "text": "and applies for a patent: \"glass ball with snow effect.\"",
-   "start": 31.706,
-   "end": 34.442
+   "text": "and patents it: \"glass ball with snow effect.\"",
+   "start": 30.756,
+   "end": 32.866
   },
   {
    "i": 21,
    "text": "And people go NUTS.",
-   "start": 34.692,
-   "end": 35.773
+   "start": 33.116,
+   "end": 34.196
   },
   {
    "i": 22,
    "text": "His family still makes them...",
-   "start": 35.922,
-   "end": 37.352
+   "start": 34.346,
+   "end": 35.776
   },
   {
    "i": 23,
    "text": "three hundred thousand a year.",
-   "start": 37.542,
-   "end": 38.909
+   "start": 35.966,
+   "end": 37.332
   },
   {
    "i": 24,
    "text": "And the snow recipe?",
-   "start": 39.109,
-   "end": 40.34
+   "start": 37.532,
+   "end": 38.763
   },
   {
    "i": 25,
    "text": "Still a family SECRET.",
-   "start": 40.52,
-   "end": 41.784
+   "start": 38.943,
+   "end": 40.207
   },
   {
    "i": 26,
-   "text": "So be honest...",
-   "start": 42.144,
-   "end": 42.994
+   "text": "Worst lamp ever...",
+   "start": 40.567,
+   "end": 41.689
   },
   {
    "i": 27,
-   "text": "what goes inside YOUR snow globe?",
-   "start": 43.054,
-   "end": 44.583
+   "text": "best gift EVER.",
+   "start": 41.939,
+   "end": 43.004
   }
  ]
 }

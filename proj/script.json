@@ -1,5 +1,5 @@
 {
- "title": "The Real Reason Snow Globes Exist",
+ "title": "The Real Reason Snow Globes Have Snow",
  "voice": "am_puck:0.5,am_liam:0.5",
  "speed": 1.1,
  "lead": 0.05,
@@ -23,7 +23,7 @@
    "gap": 0.2
   },
   {
-   "text": "Nineteen hundred: surgeons need more light...",
+   "text": "It's nineteen hundred... surgeons need more light,",
    "speed": 1.18,
    "para": true,
    "gap": 0.1
@@ -44,13 +44,13 @@
    "gap": 0.35
   },
   {
-   "text": "Shoemakers have this old trick.",
+   "text": "Old shoemaker trick?",
    "speed": 1.08,
    "para": true,
    "gap": 0.1
   },
   {
-   "text": "A glass ball full of water,",
+   "text": "A ball of water,",
    "speed": 1.15
   },
   {
@@ -75,7 +75,7 @@
    "speed": 1.06
   },
   {
-   "text": "Bounce the light around!",
+   "text": "More sparkle, more light!",
    "para": true,
    "gap": 0.2
   },
@@ -98,7 +98,7 @@
    "gap": 0.36
   },
   {
-   "text": "The surgeon? \"It's snowing on my patient.\"",
+   "text": "The surgeon? \"Cute. Still dark.\"",
    "speed": 1.15,
    "para": true,
    "gap": 0.2
@@ -120,7 +120,7 @@
    "speed": 1.18
   },
   {
-   "text": "and applies for a patent: \"glass ball with snow effect.\"",
+   "text": "and patents it: \"glass ball with snow effect.\"",
    "para": true,
    "gap": 0.25
   },
@@ -152,11 +152,14 @@
    "gap": 0.36
   },
   {
-   "text": "So be honest...",
-   "speed": 1.06
+   "text": "Worst lamp ever...",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.25
   },
   {
-   "text": "what goes inside YOUR snow globe?",
+   "text": "best gift EVER.",
+   "speed": 0.98,
    "para": true
   }
  ]
