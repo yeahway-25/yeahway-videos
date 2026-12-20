@@ -1,0 +1,155 @@
+{
+ "title": "The Real Reason Stop Signs Have 8 Sides",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.05,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "FHWA MUTCD 'History of the MUTCD' (mutcd.fhwa.dot.gov/kno-history.htm): 1923 Mississippi Valley Association shapes - round signs for railroad crossings (most danger), octagon = STOP at intersections (next level), diamond = caution; 1924 AASHO: yellow background for STOP, red rejected for inadequate visibility at night; 1954: STOP becomes white letters on red with fade-resistant finishes visible at night.",
+  "99% Invisible 'Red, White & Sometimes Blue: How Safety Shaped the Octagonal Stop Sign': 'the more sides a sign has, the higher the danger level'; circle (infinite sides) for railroad crossings; octagon for stop; diamond warnings; rectangles info; first background colour yellow for night reflectivity; red only when retroreflective reds became available; 1954 red standard.",
+  "US MUTCD W10-1 Grade Crossing Advance Warning sign is a round yellow sign (still in use).",
+  "Characters (Jay, engineers, drivers) and gags are illustrations."
+ ],
+ "lines": [
+  {
+   "text": "Stop signs used to be YELLOW.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "And the shape? It's a danger code.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Nineteen twenty-three.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Cars everywhere... and crossroads are chaos.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "Highway engineers make a rule:",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "the more sides a sign has...",
+   "speed": 1.04
+  },
+  {
+   "text": "the more DANGER it means.",
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Diamond? Careful.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Eight sides? STOP.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.32
+  },
+  {
+   "text": "And the scariest shape of all?",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "Infinite sides. A circle.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "For train crossings.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Infinite sides? RUN.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "But stop signs had a problem.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Red at night? Barely visible.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "They went with yellow instead...",
+   "speed": 1.1
+  },
+  {
+   "text": "for thirty years.",
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Until 1954, when they finally got a red that shines in headlights.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.32
+  },
+  {
+   "text": "And in the US? Train warning signs are STILL round.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Same scary shape... a hundred years later.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Which means your pizza?",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Maximum danger.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "Now tell me...",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "what round thing in YOUR house is the scariest?",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}
