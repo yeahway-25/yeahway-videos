@@ -1,0 +1,163 @@
+{
+ "title": "The Real Reason Your Paper Cup Is Named After a Doll",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.05,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia 'Paper cup': school faucets and train water barrels had shared glasses or dippers; Alvin Davison (Lafayette College) 'Death in School Drinking Cups', Technical World Magazine, Aug 1908, from Easton PA public schools; Boston inventor Lawrence Luellen, water vending machine with disposable cups, cool water for one cent, became standard train equipment; after many US states banned the common drinking cup, orders grew; first called Health Kup; from 1919 named after the Dixie Doll Company line; by 1917 the public glass had disappeared from American railway carriages.",
+  "New England Historical Society 'The Dixie Cup Serves Health and Food Industry Needs': common cup / tin dipper used in schools, railroad stations and trains; Luellen (Boston lawyer) single-use paper cup + vending machine, penny apiece; Kansas abolished the communal drinking cup in 1909, other states followed; Health Kup by 1912; 1919 Hugh Moore renamed it Dixie Cup after Alfred Schindler's Dixie Doll Company with permission.",
+  "Smithsonian Magazine 'The Unnatural History of the Dixie Cup': tin dippers in public buildings and railway stations; one cent for a five-ounce cup; Health Kup; Moore borrowed the Dixie doll name.",
+  "Characters (Jay, professor, inventor, passengers, kids, coworker) and gags are illustrations; Luellen is unnamed in the narration."
+ ],
+ "lines": [
+  {
+   "text": "Everyone in this line... drinks from the SAME cup.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And the cup that replaced it? Named after a DOLL.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "A hundred years ago, train stations had free water...",
+   "speed": 1.16
+  },
+  {
+   "text": "and ONE tin cup. For everybody.",
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "School? Same deal.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "One dipper... whole class.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Wipe it on your shirt? Optional.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "In nineteen-oh-eight, a professor tests the school cups,",
+   "speed": 1.16
+  },
+  {
+   "text": "and writes this:",
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "\"Death in School Drinking Cups.\"",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Real title.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Meanwhile, a Boston inventor has a weird idea:",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "a cup you use once...",
+   "speed": 1.08
+  },
+  {
+   "text": "made of PAPER.",
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Problem? Water's FREE.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Who pays for a cup?",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Then Kansas bans the shared cup.",
+   "speed": 1.15
+  },
+  {
+   "text": "More states follow...",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and his penny cups end up on every train.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "He calls it the Health Kup...",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "then borrows a name from a doll company:",
+   "speed": 1.08
+  },
+  {
+   "text": "Dixie.",
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "So that paper cup at your water cooler?",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "It exists because of...",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "THIS guy.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "So be honest...",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "what do we STILL share that's this gross?",
+   "speed": 1.08,
+   "para": true
+  }
+ ]
+}

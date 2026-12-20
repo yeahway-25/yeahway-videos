@@ -1,0 +1,192 @@
+{
+ "duration": 45.408,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "gulp",
+   "gain": 0.8
+  },
+  {
+   "t": 0.5,
+   "type": "gulp",
+   "gain": 0.6
+  },
+  {
+   "t": 1.802,
+   "type": "boing",
+   "gain": 0.4
+  },
+  {
+   "t": 4.469,
+   "type": "boing",
+   "gain": 0.6
+  },
+  {
+   "t": 5.147,
+   "type": "chug",
+   "dur": 1.6,
+   "gain": 0.35
+  },
+  {
+   "t": 6.927,
+   "type": "bubbles",
+   "dur": 0.9,
+   "gain": 0.45
+  },
+  {
+   "t": 7.857,
+   "type": "clunk",
+   "gain": 0.3
+  },
+  {
+   "t": 7.982,
+   "type": "stamp",
+   "gain": 0.7
+  },
+  {
+   "t": 10.053,
+   "type": "gulp",
+   "gain": 0.6
+  },
+  {
+   "t": 12.628,
+   "type": "rustle",
+   "dur": 0.7,
+   "gain": 0.5
+  },
+  {
+   "t": 13.564,
+   "type": "stamp",
+   "gain": 0.6
+  },
+  {
+   "t": 15.968,
+   "type": "squish",
+   "gain": 0.6
+  },
+  {
+   "t": 16.64,
+   "type": "rustle",
+   "dur": 0.6,
+   "gain": 0.5
+  },
+  {
+   "t": 17.549,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 17.649,
+   "type": "gasp",
+   "gain": 0.5
+  },
+  {
+   "t": 19.651,
+   "type": "stamp",
+   "gain": 0.6
+  },
+  {
+   "t": 22.502,
+   "type": "ding",
+   "gain": 0.5
+  },
+  {
+   "t": 23.315,
+   "type": "gulp",
+   "gain": 0.5
+  },
+  {
+   "t": 24.315,
+   "type": "plop",
+   "gain": 0.6
+  },
+  {
+   "t": 24.425,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 26.07,
+   "type": "clap",
+   "n": 3,
+   "gain": 0.4
+  },
+  {
+   "t": 28.419,
+   "type": "stamp",
+   "gain": 0.8
+  },
+  {
+   "t": 28.569,
+   "type": "crack",
+   "gain": 0.4
+  },
+  {
+   "t": 29.829,
+   "type": "stamp",
+   "gain": 0.5
+  },
+  {
+   "t": 30.049,
+   "type": "stamp",
+   "gain": 0.5
+  },
+  {
+   "t": 30.269,
+   "type": "stamp",
+   "gain": 0.5
+  },
+  {
+   "t": 30.99,
+   "type": "ding",
+   "gain": 0.5
+  },
+  {
+   "t": 31.49,
+   "type": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 32.262,
+   "type": "chug",
+   "dur": 1.4,
+   "gain": 0.45
+  },
+  {
+   "t": 35.773,
+   "type": "boing",
+   "gain": 0.35
+  },
+  {
+   "t": 36.505,
+   "type": "chime",
+   "gain": 0.6
+  },
+  {
+   "t": 38.506,
+   "type": "bubbles",
+   "dur": 0.9,
+   "gain": 0.5
+  },
+  {
+   "t": 39.356,
+   "type": "gulp",
+   "gain": 0.5
+  },
+  {
+   "t": 41.121,
+   "type": "squish",
+   "gain": 0.7
+  },
+  {
+   "t": 42.44,
+   "type": "gulp",
+   "gain": 0.5
+  },
+  {
+   "t": 44.757,
+   "type": "gulp",
+   "gain": 0.6
+  }
+ ]
+}
