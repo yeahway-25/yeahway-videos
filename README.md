@@ -1,0 +1,10 @@
+# DRAFT 2026-12-21 afternoon — F1 "The Real Reason You Push A Shopping Cart 🛒" (failed review gate, NOT uploaded)
+Story (TRUE; Smithsonian Magazine 2025 + History.com 'The Shopping Cart Inventor Sylvan Goldman'): 1937 Oklahoma City grocer notices shoppers stop buying once their hand baskets get heavy; builds a cart from folding chairs + wheels + 2 baskets; nobody uses it (men: emasculating, women: just done pushing strollers); he hires models/actors to push carts around the store; real shoppers copy them; within weeks carts in all his stores, other grocers want them (7-year waiting list by 1940).
+Host Jay (coral tee) = one of the paid actors. Tall Tale 3D, NEW kit proj/src/cartset.js: market(E, modern) (1937 FOOD MARKET: yellow wallpaper, red/cream checker floor, 2 shelf islands + wall shelves, counter, endcap tags; modern=true -> FRESH MARKET white/mint, light panels), street(E) (main street with FOOD MARKET front + ACTORS WANTED board), chairCart() (.parts(chairs,wheels,baskets) build-up, .fill(on), .roll(d)), modernCart(fill), chair(), basket(). 2D props in shots.js: hbasket(n) heavy hand basket, fan (cash), can, hammer; bills() money-rain overlay.
+44.2 s, 34 cuts (gate a/b pass). Render: copy proj/ to ~/faceless-shorts/cart, `bash tools/render.sh vN.mp4` (~9 min at res 0.75, two halves; run with nohup in the background — a 10-min tool timeout kills it).
+Reviews (frame0/visual/surprise/narration/share): v1 6/7/6/7/5 -> v2 7/7/6/7/6 -> v3 7/7/6/8/6.
+## Open fixes (reviewers)
+1. Surprise/share capped at 6: the Goldman fake-shopper story is already well covered on Shorts ("oh ok", not "no way"). Premise likely capped; reuse the KIT.
+2. Open on the 1.0 s close-up (cash into Jay's hand over an EMPTY cart); 1.5-3 s circle shot is too wide (tiny figures).
+3. Carts in the 'Pushing his carts' / 'all day' shots still hold goods (contradicts EMPTY hook); 'BUY MORE' overflow goods are oversized blobs.
+4. Swap 'Carts EVERYWHERE' for the 7-year waiting list (by 1940) fact; drop one 'So'.

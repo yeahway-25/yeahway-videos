@@ -1,0 +1,179 @@
+{
+ "duration": 44.216,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "squeak",
+   "gain": 0.55
+  },
+  {
+   "t": 0.5,
+   "type": "squeak",
+   "gain": 0.45
+  },
+  {
+   "t": 0.8,
+   "type": "ding",
+   "gain": 0.5
+  },
+  {
+   "t": 1.53,
+   "type": "squeak",
+   "gain": 0.6
+  },
+  {
+   "t": 2.668,
+   "type": "boing",
+   "gain": 0.35
+  },
+  {
+   "t": 6.939,
+   "type": "clunk",
+   "gain": 0.35
+  },
+  {
+   "t": 7.389,
+   "type": "clunk",
+   "gain": 0.35
+  },
+  {
+   "t": 7.839,
+   "type": "clunk",
+   "gain": 0.35
+  },
+  {
+   "t": 8.449,
+   "type": "thud",
+   "gain": 0.7
+  },
+  {
+   "t": 10.709,
+   "type": "sparkle",
+   "dur": 0.9,
+   "gain": 0.7
+  },
+  {
+   "t": 11.151,
+   "type": "clunk",
+   "gain": 0.6
+  },
+  {
+   "t": 11.351,
+   "type": "clunk",
+   "gain": 0.6
+  },
+  {
+   "t": 12.222,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 12.382,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 13.245,
+   "type": "clunk",
+   "gain": 0.7
+  },
+  {
+   "t": 15.277,
+   "type": "chirp",
+   "dur": 1.1,
+   "gain": 0.5
+  },
+  {
+   "t": 17.566,
+   "type": "boing",
+   "gain": 0.4
+  },
+  {
+   "t": 21.034,
+   "type": "tock",
+   "gain": 0.7
+  },
+  {
+   "t": 21.334,
+   "type": "tock",
+   "gain": 0.7
+  },
+  {
+   "t": 21.634,
+   "type": "tock",
+   "gain": 0.7
+  },
+  {
+   "t": 23.975,
+   "type": "ding",
+   "gain": 0.7
+  },
+  {
+   "t": 24.878,
+   "type": "sparkle",
+   "dur": 0.6,
+   "gain": 0.5
+  },
+  {
+   "t": 25.581,
+   "type": "ding",
+   "gain": 0.45
+  },
+  {
+   "t": 26.223,
+   "type": "squeak",
+   "gain": 0.5
+  },
+  {
+   "t": 29.38,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 32.107,
+   "type": "squeak",
+   "gain": 0.5
+  },
+  {
+   "t": 33.18,
+   "type": "squeak",
+   "gain": 0.5
+  },
+  {
+   "t": 33.68,
+   "type": "squeak",
+   "gain": 0.4
+  },
+  {
+   "t": 35.029,
+   "type": "clunk",
+   "gain": 0.6
+  },
+  {
+   "t": 37.007,
+   "type": "plop",
+   "gain": 0.6
+  },
+  {
+   "t": 37.157,
+   "type": "plop",
+   "gain": 0.5
+  },
+  {
+   "t": 38.086,
+   "type": "ding",
+   "gain": 0.6
+  },
+  {
+   "t": 39.742,
+   "type": "sparkle",
+   "dur": 0.6,
+   "gain": 0.5
+  },
+  {
+   "t": 43.139,
+   "type": "pop",
+   "gain": 0.5
+  }
+ ]
+}
