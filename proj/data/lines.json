@@ -1,0 +1,145 @@
+{
+ "duration": 43.624,
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This airport just hired twenty pigs.",
+   "start": 0.05,
+   "end": 1.963
+  },
+  {
+   "i": 1,
+   "text": "Right next to the runway... but why?",
+   "start": 2.043,
+   "end": 3.631
+  },
+  {
+   "i": 2,
+   "text": "Amsterdam. Twenty twenty-one.",
+   "start": 3.931,
+   "end": 5.4
+  },
+  {
+   "i": 3,
+   "text": "A farmer pulls up, drops the ramp...",
+   "start": 5.52,
+   "end": 7.12
+  },
+  {
+   "i": 4,
+   "text": "and the pigs just BOLT.",
+   "start": 7.28,
+   "end": 8.481
+  },
+  {
+   "i": 5,
+   "text": "And the pilots?",
+   "start": 8.701,
+   "end": 9.554
+  },
+  {
+   "i": 6,
+   "text": "\"Uh, tower... there's pigs on my left.\"",
+   "start": 9.614,
+   "end": 11.426
+  },
+  {
+   "i": 7,
+   "text": "Meanwhile, the boss? Ignoring the pigs completely.",
+   "start": 11.746,
+   "end": 14.092
+  },
+  {
+   "i": 8,
+   "text": "He's watching the sky.",
+   "start": 14.192,
+   "end": 15.405
+  },
+  {
+   "i": 9,
+   "text": "'Cause the real danger here isn't pigs...",
+   "start": 15.825,
+   "end": 17.923
+  },
+  {
+   "i": 10,
+   "text": "It's GEESE.",
+   "start": 18.223,
+   "end": 18.98
+  },
+  {
+   "i": 11,
+   "text": "One big goose into a jet engine...",
+   "start": 19.23,
+   "end": 21.01
+  },
+  {
+   "i": 12,
+   "text": "and that engine can just quit.",
+   "start": 21.26,
+   "end": 22.632
+  },
+  {
+   "i": 13,
+   "text": "Geese once forced a whole jet down... into a RIVER.",
+   "start": 22.782,
+   "end": 25.624
+  },
+  {
+   "i": 14,
+   "text": "And this field? Used to grow sugar beets.",
+   "start": 26.004,
+   "end": 27.935
+  },
+  {
+   "i": 15,
+   "text": "After harvest, the leftovers just lie there...",
+   "start": 28.035,
+   "end": 30.309
+  },
+  {
+   "i": 16,
+   "text": "a free buffet... for geese.",
+   "start": 30.389,
+   "end": 31.818
+  },
+  {
+   "i": 17,
+   "text": "So the pigs aren't guarding the planes...",
+   "start": 32.198,
+   "end": 34.039
+  },
+  {
+   "i": 18,
+   "text": "they're stealing the geese's LUNCH.",
+   "start": 34.159,
+   "end": 35.747
+  },
+  {
+   "i": 19,
+   "text": "No beets... no geese.",
+   "start": 36.047,
+   "end": 37.329
+  },
+  {
+   "i": 20,
+   "text": "No geese... no goose in your engine.",
+   "start": 37.449,
+   "end": 39.171
+  },
+  {
+   "i": 21,
+   "text": "Turns out... pigs can fly. Kind of.",
+   "start": 39.571,
+   "end": 41.519
+  },
+  {
+   "i": 22,
+   "text": "So what other job would YOU give a pig?",
+   "start": 41.799,
+   "end": 43.574
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "duration": 43.624,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "rumble",
+   "dur": 2.2,
+   "gain": 0.55
+  },
+  {
+   "t": 0.3,
+   "type": "oink",
+   "gain": 0.7
+  },
+  {
+   "t": 3.217,
+   "type": "squeak",
+   "gain": 0.5
+  },
+  {
+   "t": 5.62,
+   "type": "chug",
+   "dur": 1,
+   "gain": 0.4
+  },
+  {
+   "t": 6.894,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 7.38,
+   "type": "oink",
+   "gain": 0.7
+  },
+  {
+   "t": 8.701,
+   "type": "rumble",
+   "dur": 1.6,
+   "gain": 0.35
+  },
+  {
+   "t": 10.821,
+   "type": "oink",
+   "gain": 0.6
+  },
+  {
+   "t": 18.323,
+   "type": "goose",
+   "gain": 0.8
+  },
+  {
+   "t": 21.21,
+   "type": "slam",
+   "gain": 0.8
+  },
+  {
+   "t": 21.46,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 22.353,
+   "type": "alarm",
+   "dur": 0.9,
+   "gain": 0.35
+  },
+  {
+   "t": 25.308,
+   "type": "plop",
+   "gain": 0.6
+  },
+  {
+   "t": 31.57,
+   "type": "goose",
+   "gain": 0.55
+  },
+  {
+   "t": 35.403,
+   "type": "crack",
+   "gain": 0.6
+  },
+  {
+   "t": 36.942,
+   "type": "goose",
+   "gain": 0.4
+  },
+  {
+   "t": 37.449,
+   "type": "rumble",
+   "dur": 1.8,
+   "gain": 0.5
+  },
+  {
+   "t": 38.816,
+   "type": "sparkle",
+   "dur": 0.7,
+   "gain": 0.5
+  },
+  {
+   "t": 41.295,
+   "type": "ding",
+   "gain": 0.5
+  }
+ ]
+}

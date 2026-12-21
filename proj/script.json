@@ -1,0 +1,152 @@
+{
+ "title": "Why Did This Airport Hire 20 Pigs?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.05,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "DutchNews.nl, 25 Sep 2021 'Schiphol drafts in 20 pigs to keep the geese away from runways': six-week experiment, 20 pigs from farm Buitengewone Varkens on former sugar beet fields between two runways, to eat leftover harvest before birds move in and reduce bird strikes with geese; bird radar + reference plot.",
+  "Modern Farmer, 8 Dec 2021 'Dutch Airport Attempts to Keep Birds Away With Foraging Pigs': sugar-beet leftovers attract geese, among the worst offenders in bird strikes; pigs eat the scraps; per the Guardian it seems to be effective. Also CNN Travel / The Register / Time Out (Sep 2021).",
+  "NTSB DCA09MA026 / FAA lessons learned: US Airways Flight 1549 (15 Jan 2009) lost thrust in both engines after hitting a flock of Canada geese and ditched on the Hudson River.",
+  "Bird strikes can make a jet engine fail (e.g. US Airways 1549, 2009, Canada geese, both engines).",
+  "Farmer, pilot, airport boss, the pilot's radio line, the pigs' vests and other gags are illustrations."
+ ],
+ "lines": [
+  {
+   "text": "This airport just hired twenty pigs.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Right next to the runway... but why?",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Amsterdam. Twenty twenty-one.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "A farmer pulls up, drops the ramp...",
+   "speed": 1.12
+  },
+  {
+   "text": "and the pigs just BOLT.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "And the pilots?",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "\"Uh, tower... there's pigs on my left.\"",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.32
+  },
+  {
+   "text": "Meanwhile, the boss? Ignoring the pigs completely.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "He's watching the sky.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.42
+  },
+  {
+   "text": "'Cause the real danger here isn't pigs...",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "It's GEESE.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "One big goose into a jet engine...",
+   "speed": 1.12
+  },
+  {
+   "text": "and that engine can just quit.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Geese once forced a whole jet down... into a RIVER.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.38
+  },
+  {
+   "text": "And this field? Used to grow sugar beets.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "After harvest, the leftovers just lie there...",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "a free buffet... for geese.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.38
+  },
+  {
+   "text": "So the pigs aren't guarding the planes...",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "they're stealing the geese's LUNCH.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "No beets... no geese.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "No geese... no goose in your engine.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "Turns out... pigs can fly. Kind of.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "So what other job would YOU give a pig?",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.0
+  }
+ ]
+}
