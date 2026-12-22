@@ -26,6 +26,7 @@ export function shadeOf(hex, k = 0.78) {
 }
 
 function foot(g, L, fx, fy, side) {
+  if (L.legCol) { g.save(); g.lineCap = 'round'; for (const [c, w] of [[INK, 30], [L.legCol, 16]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); [-30, 4, 36].forEach((d) => { g.moveTo(fx, fy - 14); g.lineTo(fx + d + side * 4, fy - 4); }); g.stroke(); } g.restore(); return; }
   if (!L.skates) { g.fillStyle = INK; g.beginPath(); g.ellipse(fx + side * 10, fy - 4, 20, 10, 0, 0, Math.PI * 2); g.fill(); return; }
   g.save(); g.lineWidth = 6; g.strokeStyle = INK; g.fillStyle = L.skateCol || '#1E2230';
   g.beginPath(); g.roundRect(fx - 18 + side * 4, fy - 46, 40, 40, [10, 10, 4, 4]); g.fill(); g.stroke();
@@ -41,6 +42,7 @@ export function drawToon(g, look = {}, st = {}) {
   g.lineCap = 'round'; g.lineJoin = 'round';
   if (S.flip) { g.translate(512, 0); g.scale(-1, 1); }
   // whole-body lean pivots at the feet
+  if (S.headOnly) { chickHead(g, 256, 178, 150, L.head2 || '#FFD21F', S); g.restore(); return {}; }
   g.translate(256, 1000); g.rotate((S.lean || 0) * R2D); g.translate(-256, -1000);
   const sit = S.legs === 'sit', jump = S.legs === 'jump';
   const by = (sit ? 210 : 0) + (L.kid ? 190 : 0) + (S.bob || 0) + (jump ? -60 : 0);       // how far the upper body drops (kids: short legs)
@@ -50,7 +52,7 @@ export function drawToon(g, look = {}, st = {}) {
   const hipY = bot - 26;
 
   // ---- legs (behind the body) ----
-  g.strokeStyle = INK; g.lineWidth = 15;
+  g.strokeStyle = L.legCol ? shadeOf(L.legCol, 0.92) : INK; g.lineWidth = L.legCol ? 22 : 15;
   const leg = (sx, side) => {
     let kx, ky, fx, fy;
     if (sit) {                                           // thighs come toward us (short), shins hang down
@@ -95,19 +97,21 @@ export function drawToon(g, look = {}, st = {}) {
     const a1 = a * R2D, a2 = (a + e) * R2D;
     const ex = sx + side * Math.sin(a1) * u, ey = sy + Math.cos(a1) * u;
     const hx = ex + side * Math.sin(a2) * lo, hy = ey + Math.cos(a2) * lo;
-    g.strokeStyle = INK; g.lineWidth = 14;
-    g.beginPath(); g.moveTo(sx, sy); g.quadraticCurveTo(ex, ey, hx, hy); g.stroke();
+    if (L.wing) { for (const [c, w] of [[INK, 58], [L.wing, 42]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(sx, sy); g.quadraticCurveTo(ex, ey, hx, hy); g.stroke(); }
+      if (side > 0 || side < 0) { g.strokeStyle = shadeOf(L.wing, 0.8); g.lineWidth = 5; [0.35, 0.6, 0.85].forEach((k) => { const x = sx + (hx - sx) * k, y = sy + (hy - sy) * k; g.beginPath(); g.arc(x, y, 12, 0.2, 2.6); g.stroke(); }); } }
+    else { g.strokeStyle = INK; g.lineWidth = 14; g.beginPath(); g.moveTo(sx, sy); g.quadraticCurveTo(ex, ey, hx, hy); g.stroke(); }
     if (hold) { g.save(); hold(g, hx, hy, side * (a + e) * R2D, side); g.restore(); }
-    g.fillStyle = INK; g.beginPath(); g.ellipse(hx, hy, 15, 17, 0, 0, Math.PI * 2); g.fill();
+    if (!L.wing) { g.fillStyle = INK; g.beginPath(); g.ellipse(hx, hy, 15, 17, 0, 0, Math.PI * 2); g.fill(); }
     hands[side < 0 ? 'L' : 'R'] = [hx, hy];
   };
-  arm(-1, S.armL, S.holdL); arm(1, S.armR, S.holdR);
+  arm(-1, S.armL, S.holdL); if (!S.topR) arm(1, S.armR, S.holdR);
   if (S.clapFx && hands.L && hands.R) { const mx = (hands.L[0] + hands.R[0]) / 2, my = (hands.L[1] + hands.R[1]) / 2; g.strokeStyle = INK; g.lineWidth = 7; g.lineCap = 'round';
     [[-1, -0.6], [-1.15, 0.1], [-0.9, 0.75], [1, -0.6], [1.15, 0.1], [0.9, 0.75]].forEach(([dx, dy]) => { const ux = dx, uy = dy, l = Math.hypot(ux, uy); g.beginPath(); g.moveTo(mx + ux / l * 48, my + uy / l * 48); g.lineTo(mx + ux / l * 84, my + uy / l * 84); g.stroke(); }); }
 
   // ---- head ----
   const hx = 256, hy = 178 + by * 0.99, r = 138;
   g.save(); g.translate(hx, hy); g.scale(1 + (S.squash || 0) * -0.3, sq); g.translate(-hx, -hy);
+  if (L.mask === 'chicken') { chickHead(g, hx, hy, 150, L.head2 || '#FFD21F', S); g.restore(); g.restore(); return hands; }
   if (L.hat === 'bun') { g.fillStyle = L.hatCol || '#6B4A3A'; g.beginPath(); g.arc(hx + 10, hy - r - 8, 46, 0, Math.PI * 2); g.fill(); g.strokeStyle = INK; g.lineWidth = LW; g.stroke(); }
   const head = new Path2D(); head.ellipse(hx, hy, r, r * 0.97, 0, 0, Math.PI * 2);
   g.fillStyle = L.head; g.fill(head);
@@ -118,6 +122,7 @@ export function drawToon(g, look = {}, st = {}) {
   drawFace(g, L, S, hx, hy);
   drawHat(g, L, hx, hy, r);
   g.restore();
+  if (S.topR) arm(1, S.armR, S.holdR);
   g.restore();
   return hands;
 }
@@ -159,6 +164,13 @@ function drawPattern(g, L, bx, top, bot, bw) {
   } else if (L.pattern === 'uniform') {                       // pilot / crew uniform: gold buttons + wings badge
     g.fillStyle = '#E2B33C'; [150, 200, 250].forEach((dy) => { g.beginPath(); g.arc(bx, top + dy, 7, 0, 7); g.fill(); });
     g.fillStyle = '#E2B33C'; g.beginPath(); g.ellipse(bx - 45, top + 75, 26, 7, 0, 0, 7); g.fill();
+  } else if (L.pattern === 'feathers') {                      // chicken suit: scallop feathers, zipper, number bib
+    g.strokeStyle = shadeOf(L.body, 0.78); g.lineWidth = 5; for (let y = top + 20, r0 = 0; y < bot + 20; y += 34, r0++) for (let x = bx - 130 + (r0 % 2) * 22; x < bx + 130; x += 44) { g.beginPath(); g.arc(x, y, 20, 0.15, Math.PI - 0.15); g.stroke(); }
+    g.fillStyle = '#FFF6D0'; g.beginPath(); g.ellipse(bx, bot - 70, 66, 110, 0, 0, 7); g.fill();
+    const br = L.zip || 0;
+    if (br > 0) { g.fillStyle = '#7B3FE4'; g.strokeStyle = INK; g.lineWidth = 6; const p2 = new Path2D(); p2.moveTo(bx, top + 10); p2.quadraticCurveTo(bx - 46 * br, top + 90, bx - 8, top + 210); p2.quadraticCurveTo(bx + 46 * br, top + 100, bx, top + 10); g.fill(p2); g.save(); g.clip(p2); if (L.zipStripes) { g.fillStyle = '#FFFFFF'; for (let x = bx - 70; x < bx + 80; x += 30) g.fillRect(x, top, 11, 240); } g.restore(); g.stroke(p2); }
+    if (!L.num) { g.strokeStyle = '#8A8FA0'; g.lineWidth = 7; g.setLineDash([5, 6]); g.beginPath(); g.moveTo(bx, top + (br ? 200 : 6)); g.lineTo(bx, bot); g.stroke(); g.setLineDash([]); }
+    if (L.num) { g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.roundRect(bx - 62, top + 62, 124, 112, 12); g.fill(); g.stroke(); g.fillStyle = L.num === 4 ? '#E8243C' : INK; g.font = '900 96px Inter'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(L.num), bx, top + 124); }
   } else if (L.pattern === 'apron') {
     g.fillStyle = L.patCol || '#F4EFE4'; g.beginPath(); g.roundRect(bx - 70, top + 90, 140, bot - top, 18); g.fill();
     g.strokeStyle = shadeOf(L.patCol || '#F4EFE4', 0.8); g.lineWidth = 4; g.beginPath(); g.roundRect(bx - 40, top + 190, 80, 60, 8); g.stroke();
@@ -318,8 +330,25 @@ function drawHat(g, L, hx, hy, r) {
   }
 }
 
+/** a big dumb chicken mascot head: comb, googly eyes, beak. S.look moves the pupils, S.cluck opens the beak, S.tilt degrees */
+export function chickHead(g, hx, hy, r, col, S = {}) {
+  g.save(); g.translate(hx, hy); g.rotate((S.tilt || 0) * R2D); const k = r / 150; g.scale(k, k); g.strokeStyle = INK; g.lineJoin = 'round'; g.lineWidth = 10;
+  g.fillStyle = '#E8243C'; g.beginPath(); g.moveTo(-70, -118); g.bezierCurveTo(-100, -190, -40, -205, -28, -168); g.bezierCurveTo(-30, -240, 44, -240, 36, -168); g.bezierCurveTo(56, -205, 108, -180, 74, -114); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = col; g.beginPath(); g.ellipse(0, 0, 150, 146, 0, 0, 7); g.fill(); g.save(); g.clip(); g.fillStyle = shadeOf(col, 0.86); g.beginPath(); g.arc(54, 46, 150, 0, 7); g.rect(-400, -400, 800, 800); g.fill('evenodd');
+  g.strokeStyle = shadeOf(col, 0.78); g.lineWidth = 5; [[-100, 70], [-60, 104], [60, 104], [100, 70], [-116, 20], [116, 20]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 18, 0.15, 3); g.stroke(); }); g.restore(); g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.ellipse(0, 0, 150, 146, 0, 0, 7); g.stroke();
+  const [lx, ly] = S.look || [0, 0]; [-1, 1].forEach((s) => { g.fillStyle = '#FFFFFF'; g.lineWidth = 8; g.beginPath(); g.arc(s * 58, -34, 48, 0, 7); g.fill(); g.stroke(); g.fillStyle = INK; g.beginPath(); g.arc(s * 58 + lx * 24 - s * 5, -34 + ly * 22, 19, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(s * 58 + lx * 24 - s * 5 - 6, -41 + ly * 22, 6, 0, 7); g.fill(); });
+  const c = S.cluck || 0; g.fillStyle = '#E8243C'; g.lineWidth = 7; g.beginPath(); g.ellipse(-14, 98 + c * 22, 17, 30, 0.15, 0, 7); g.ellipse(16, 98 + c * 22, 17, 30, -0.15, 0, 7); g.fill(); g.stroke();
+  g.lineWidth = 8; if (c > 0.05) { g.fillStyle = '#D96A00'; g.beginPath(); g.moveTo(-42, 40); g.quadraticCurveTo(0, 60 + c * 70, 42, 40); g.closePath(); g.fill(); g.stroke(); }
+  g.fillStyle = '#FF9A1C'; g.beginPath(); g.moveTo(-58, 38); g.quadraticCurveTo(-30, 2, 0, 0); g.quadraticCurveTo(30, 2, 58, 38); g.quadraticCurveTo(18, 58, 0, 88 - c * 20); g.quadraticCurveTo(-18, 58, -58, 38); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = INK; [-1, 1].forEach((s) => { g.beginPath(); g.ellipse(s * 14, 26, 4, 7, 0, 0, 7); g.fill(); }); g.restore();
+}
 // ---------- props held in a hand: (g, x, y, angle, side) ----------
 export const PROPS = {
+  chickenHead: (g, x, y) => chickHead(g, x, y - 20, 118, '#FFD21F', { look: [0.2, 0.3], tilt: 8 }),
+  nugget: (g, x, y) => { g.save(); g.translate(x, y - 34); g.fillStyle = '#D98A2B'; g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(-34, 4); g.bezierCurveTo(-40, -30, -8, -36, 4, -26); g.bezierCurveTo(30, -36, 44, -6, 32, 12); g.bezierCurveTo(24, 34, -26, 34, -34, 4); g.fill(); g.stroke(); g.fillStyle = '#F2B65A'; [[-12, -8], [10, 4], [16, -14], [-6, 14]].forEach(([a, b]) => { g.beginPath(); g.arc(a, b, 5, 0, 7); g.fill(); }); g.restore(); },
+  nuggetBucket: (g, x, y) => { g.save(); g.translate(x, y + 10); g.strokeStyle = INK; g.lineWidth = 6; g.fillStyle = '#D98A2B'; [[-44, -112], [-10, -126], [28, -120], [52, -106]].forEach(([a, b]) => { g.beginPath(); g.ellipse(a, b, 28, 22, 0, 0, 7); g.fill(); g.stroke(); }); g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(-78, -106); g.lineTo(78, -106); g.lineTo(58, 20); g.lineTo(-58, 20); g.closePath(); g.fill(); g.save(); g.clip(); g.fillStyle = '#E8243C'; for (let i = -2; i < 3; i++) g.fillRect(i * 40 - 10, -110, 20, 140); g.restore(); g.stroke(); g.restore(); },
+  gavel: (g, x, y, ang = 0, side = 1) => { g.save(); g.translate(x, y); g.rotate(side * 0.35); g.strokeStyle = INK; g.lineWidth = 7; g.fillStyle = '#A8582A'; g.beginPath(); g.roundRect(-9, -130, 18, 150, 6); g.fill(); g.stroke(); g.fillStyle = '#C8702F'; g.beginPath(); g.roundRect(-66, -180, 132, 66, 12); g.fill(); g.stroke(); g.fillStyle = '#F2C230'; g.fillRect(-34, -178, 12, 62); g.fillRect(22, -178, 12, 62); g.restore(); },
+  cashbag: (g, x, y) => { g.save(); g.translate(x, y + 20); g.strokeStyle = INK; g.lineWidth = 7; [[-34, -128, -0.4], [0, -146, 0], [36, -128, 0.4]].forEach(([a, b, q]) => { g.save(); g.translate(a, b); g.rotate(q); g.fillStyle = '#7FCB7A'; g.beginPath(); g.rect(-20, -34, 40, 70); g.fill(); g.stroke(); g.restore(); }); g.fillStyle = '#E9D2A0'; g.beginPath(); g.moveTo(-40, -110); g.lineTo(40, -110); g.bezierCurveTo(110, -20, 90, 40, 0, 40); g.bezierCurveTo(-90, 40, -110, -20, -40, -110); g.fill(); g.stroke(); g.fillStyle = '#2E8A4A'; g.font = '900 86px Inter'; g.textAlign = 'center'; g.fillText('$', 0, 14); g.restore(); },
   parcels: (g, x, y) => { [[0, 0, 150, 90], [10, -88, 120, 80], [-6, -160, 96, 64]].forEach(([dx, dy, w, h], i) => { g.fillStyle = ['#C8935A', '#B9844E', '#D3A26A'][i]; g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.rect(x - w / 2 + dx - 40, y - h + dy, w, h); g.fill(); g.stroke(); g.fillStyle = '#E9D7A5'; g.fillRect(x + dx - 46, y - h + dy, 12, h); g.fillStyle = '#D8343F'; g.fillRect(x + dx + w / 2 - 70, y - h + dy + 10, 18, 22); }); },
   book: (title = 'RULES', open = 0) => (g, x, y) => { g.save(); g.translate(x, y - 70); g.strokeStyle = INK; g.lineWidth = 6;
     if (open > 0.5) { g.fillStyle = '#F4EFE4'; g.beginPath(); g.rect(-110, -70, 110, 140); g.rect(0, -70, 110, 140); g.fill(); g.stroke(); g.fillStyle = '#9B958A'; for (let i = 0; i < 6; i++) { g.fillRect(-96, -50 + i * 20, 82, 6); g.fillRect(14, -50 + i * 20, 82, 6); } }

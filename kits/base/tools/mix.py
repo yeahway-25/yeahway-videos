@@ -262,6 +262,17 @@ def moo(d=0.95, **_):
 FX.update(moo=moo)
 LEVEL.update(moo=-10)
 
+def cluck(n=3, **_):
+    out = []
+    for k in range(n):
+        last = k == n - 1; d = 0.2 if last else 0.07; t = tt(d); f = (520 + 420 * np.sin(np.pi * t / d)) * (1.15 if last else 1.0); ph = 2 * np.pi * np.cumsum(f) / SR
+        x = sum(np.sin(j * ph) / j for j in range(1, 6)) * np.sin(np.pi * t / d) ** 0.7 * (1 if last else 0.6); out += [bp(x, 500, 2600), np.zeros(int(0.045 * SR))]
+    return np.concatenate(out)
+def crickets(d=1.0, **_):
+    t = tt(d); return np.sin(2 * np.pi * 3900 * t) * (np.sin(2 * np.pi * 22 * t) > 0) * (np.mod(t, 0.5) < 0.26) * 0.5
+FX.update(cluck=cluck, crickets=crickets)
+LEVEL.update(cluck=-12, crickets=-26)
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a

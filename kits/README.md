@@ -20,8 +20,10 @@ Worked example of shots + script: `example-shots/`. Reuse sets and props, never 
 | pigset.js | pig and goose Cards, jet, airfield, cockpit, trailer |
 | stopset.js | road, road signs, roadster, 1923 office |
 | ratset.js | rat and bird Cards, sneakers, Sydney bush, sneaker store |
+| courtset.js | court(E) bright courtroom with bench, witness box, pews and doors that burst open (`.doors(k)`, `.rays`); shack(E) fast-food counter with till, flying cash, night light; steps(E) courthouse steps |
 | phoneset.js | (needs tigerset.js too) sunny modern suburb street, car(col,{open}) with rounded bodies, 200-phone stroller, lemonade stand that smashes, see-through ghost cars, farm with mud track, cow + snail Cards, phoneMap 2D map app |
 | cartset.js | market(E, modern) old/modern grocery, main street, carts, baskets |
 
 New set worth keeping: add the file to `sets/` and a line here in the same commit as the log.
 Base additions Dec 22: hat 'bob' (hair) in toon.js, 'moo' cue in mix.py. `capture.mjs check` draws ~176 frames and can take minutes in software GL; test with one low-res frame per shot instead.
+Base additions Dec 22 (afternoon): chicken suit in toon.js (look `mask: 'chicken'`, `pattern: 'feathers'`, `num`, `zip`, `wing`, `legCol`; state `headOnly`, `topR` = right arm in front of the face), props chickenHead, nugget, nuggetBucket, gavel, cashbag; cues 'cluck' and 'crickets'; `bash tools/sheet.sh name "0.05,1.2"` = labelled low-res sheet in seconds; `capture.mjs cues` also writes data/shots.json.
