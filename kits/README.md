@@ -1,0 +1,25 @@
+# Scene kits (added Dec 22, 2026)
+Everything a run needs to start a Tall Tale 3D Short, collected from the draft-* branches (stories and full shot lists stay there).
+
+`bash kits/new_short.sh <name> <set.js> [more sets]` -> `~/faceless-shorts/<name>/` with the extended engine (`base/`: toon.js with extra hats/moods/props, mix.py with extra cues, capture, voice_breath) and the chosen sets in `src/`.
+Then: script.json -> `<SKILL>/scripts/py tools/voice_breath.py .` -> punch-up -> `<SKILL>/scripts/py <SKILL>/scripts/words.py .` -> `node tools/capture.mjs check|cues` -> `<SKILL>/scripts/py tools/mix.py` -> `node tools/capture.mjs frames review/x "0.05,1.2"` -> `setsid nohup bash tools/render.sh final.mp4 > renders/r.log 2>&1 &` (about 10 min; wait for DONE).
+Prefix test frames with `SOFTWARE_GL=1 QS='&res=0.5&aa=0&shadow=1024'` (seconds per frame).
+Thumbnail: `python3 tools/thumb.py frame.jpg thumb.jpg "WHITE LINE" "YELLOW LINE"`.
+Worked example of shots + script: `example-shots/`. Reuse sets and props, never a story.
+
+| Set | What it exports |
+|---|---|
+| snowhill.js | snowy street/hill, mailbox, hot tub, van, inflatable, parcels, giant snowball |
+| airplane.js | airplane cabin with seats |
+| orchard.js | backyard orange orchard with fence and spigot |
+| hockey.js | indoor hockey arena |
+| fireset.js | 1820s street, modern street corner with hydrant |
+| tigerset.js | Card (2D animals): dog, monkey, plush; palms, farm, village |
+| globeset.js | church, snow globe, operating room, market, living room |
+| cupset.js | 1908 station, school, modern office with water cooler |
+| pigset.js | pig and goose Cards, jet, airfield, cockpit, trailer |
+| stopset.js | road, road signs, roadster, 1923 office |
+| ratset.js | rat and bird Cards, sneakers, Sydney bush, sneaker store |
+| cartset.js | market(E, modern) old/modern grocery, main street, carts, baskets |
+
+New set worth keeping: add the file to `sets/` and a line here in the same commit as the log.

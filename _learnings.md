@@ -64,15 +64,19 @@ Dec 5 cloud run: logged Dec 4 POV + Dec 5 porch-lights Shorts (no stats today; s
 | 2026-12-06 12:25 | SERIES S3 'The Real Reason' ep 1 (TRUE fact) | [The Real Reason Mistletoe Is Named After Poop](https://www.youtube.com/shorts/qDSUoRMX7Co) | inside-out (first time) | party doorway + snowy branch + x-ray bird/branch + face tree + 1820 card | 'You've been kissing under bird poop this whole time.' | LOOP (back to the kiss) | 35.2 s | am_adam x1.12 FLOW, holiday jingle bed | 1,705 (1 d) | - | - | - | - | - | 117 words; facts: Smithsonian + Etymonline (dung-on-a-twig, bird droppings, viscin, water), History.com + Smithsonian/Irving c.1820 (berry per kiss); thumbnail applied in upload call |
 | 2026-12-07 13:12 | SERIES S1 'Milo Tries' ep 1 | [Milo Tries Buying One Banana 🍌](https://www.youtube.com/shorts/LiQUTLgW-g0) | tall-tale (new supermarket kit) | self-checkout lane day + night | 'Milo's been fighting a self-checkout for forty minutes.' | PUNCHLINE | 37.5 s | am_adam x1.12 FLOW + robot af_nicole + am_puck | new | - | - | - | - | - | 101 words; 10 cues (beep, 3 buzz, plop, 2 tock, ding x2, sparkle); store muzak bed; thumbnail applied in upload call |
 
-## Current rules (max 8, backed by numbers; updated Dec 21)
-1. ONE FORMAT: "The Real Reason" only (F1 TRUE FACT with Jay / F2 STRANGE ACT), alternating, Tall Tale 3D only. Why: random formats/styles stalled at the ~1K wall (17 Shorts since Nov 26: 1.0K-2.5K, median 1,443 on Dec 17).
-2. "Stayed to watch" decides reach: pools 86.3% -> 24.3K, bike 82.6% -> 12.2K, test-drive 70.3% -> 7.7K; <= 68% stalls (mirrors 2.0K, kart 2.4K, beach 1.2K).
-3. STREAK: median of the last 17 Shorts = 1,416 (Dec 21) -> a hit is >= 4,248. None active (OK 4,245 is the best).
-4. F1 vs F2 (Dec 21): F1 avg 1.90K (OK 4,245 / mistletoe 1,934 / rubber 1,176 / TP 1,081 / hello 1,080) vs F2 avg 1.60K (Never Clap 2,487 / Never Wear Yellow 1,443 / rhino 1,416 / bricks 1,034) -> F1 gets the extra slot, never 3 in a row of one flavour.
-5. Frame 0 must read as a STILL with the sound off: one big, saturated object doing something absurd (pools, bike; mailed bricks and the splinter roll scored 8). Three drafts in a row failed review at frame-0 5-6 because the strange act needed narration (orange-ice, hot-water rink, fire plug).
-6. The reason must be a genuine "no way" about something viewers use/say today (OK 4.2K, 3 comments); well-worn or naming trivia scores surprise 5-6 (Zamboni hot water, fire plug). Title must not over-promise.
-7. End on a question about the viewer (OK: 3 comments; pools 13, bike 11); generic 'who wins?' got 0.
-8. USER rules: no channel comments/replies; Zapier upload with the vertical thumbnail in the upload call; never skip two slots in a row when the minimum bar is met.
+## Current rules (max 8, backed by numbers; rewritten Dec 22 when the run moved to Claude's new project)
+1. GOAL: 500 subscribers by Feb 2027. Rank ideas by subscribers per 1,000 views as well as views. YouTube Analytics Nov 10-Dec 22: pools 24,345 views/45 subs and bike 12,212/24 brought most subs; the five "Real Reason" true facts had 9,503 views and 0 subs.
+2. MIX: about 3 in 4 slots are INVENTED MODERN STRANGE-ACT stories (someone does something that looks crazy, a mocker laughs, the hidden reason is clever, the mocker is shown up). At most 1 in 4 is a true fact. Caveat: test-drive 13,437 views/1 sub and the Nov 26-28 copies 7,324 views/2 subs, so the type alone is not enough: new story, setting and engine every time, never a pools or bike copy.
+3. GATE BEFORE BUILDING: a fresh reviewer scores the premise, then one rendered frame 0. The end-of-run review only finds defects to fix. Why: see GATE NOTE below.
+4. "Stayed to watch" decides reach: pools 86.3% -> 24.3K, bike 82.6% -> 12.2K, test-drive 70.3%; <= 68% stalls.
+5. Frame 0 must read as a STILL with the sound off: one big, saturated object doing something absurd, a big acting face.
+6. STREAK: median of the last 17 Shorts = 1,416 (Dec 21) -> a hit is >= 3x that.
+7. End on a question about the viewer. TEST: every second Short has a ~2 s subscribe line after the payoff, in the narrator's voice and tied to the story; log SUBLINE yes/no.
+8. USER rules: never skip two slots in a row; no channel comments/replies; no whoosh; vertical thumbnail in the upload call.
+
+GATE NOTE (Dec 22): the old gate needed one reviewer to give >= 7 (frame 0: 8) on five scores after everything was built. About 3 of 40 logged reviews met it, and scores swing +-1 between reviewers. It did not predict views: the Shorts that passed 8/8/7/8/7 (bricks, toilet paper) got ~1.0-1.1K, the same as ones published under it (rubber 6/5/7/8/6 1.2K). Share and surprise were the usual blockers and cannot be fixed after building, so they are now checked first.
+
+ROTATION (newest first): Dec 22: next run = invented modern strange act (F2), SUBLINE no; the one after = F2 with SUBLINE yes. Older rotation notes below are history.
 
 ## SERIES TABLE (started Dec 6, 2026; views at 3 days filled in on the next Mon/Thu stats run)
 | Ep | Series | Published | Title | Link | Views @3d | Subs |

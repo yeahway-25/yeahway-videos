@@ -1,0 +1,182 @@
+{
+ "title": "Why Did Scientists Lock Peanut Butter In A Cage?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.2,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "The New Daily (Nov 25 2026, republished from The Conversation, Peter Banks & Jenna Bytheway, University of Sydney): a 'phantom decoy' (a highly desirable food that is visible and smellable but cannot be eaten) = peanut butter bait ball in a steel mesh container outside tracking-tunnel entrances; wild black rats (Rattus rattus) in bushland around Sydney were 83 per cent more likely to enter tunnels containing a basic food reward when the phantom food was outside; idea from behavioural economics (an unavailable option changes how people judge options around it); published in the Journal of Applied Ecology. Tracking tunnels are monitoring devices used to gauge how rats engage with management devices such as traps and bait stations.",
+  "Journal of Applied Ecology 2026, Bytheway et al. 'Information decoys improve animal engagement with management devices' (besjournals, doi 10.1111/1365-2664.70623); Australian Geographic Nov 2026 'Marketing tactic used to trap invasive rat species'.",
+  "Black rats are invasive in Australia and prey on native birds' eggs/nestlings; rats are neophobic (wary of new objects).",
+  "Characters, the sneaker-store scene and dialogue are illustrations."
+ ],
+ "lines": [
+  {
+   "text": "Scientists just locked peanut butter...",
+   "speed": 1.06
+  },
+  {
+   "text": "in a CAGE.",
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "In front of a rat.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "But why?",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "In the bush around Sydney,",
+   "speed": 1.1
+  },
+  {
+   "text": "black rats are a nightmare.",
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "They raid nests.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "They eat the eggs.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "Scientists need them in these tunnels.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Problem?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Rats are suspicious of anything new.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "A weird tunnel in the woods?",
+   "speed": 1.15
+  },
+  {
+   "text": "Nope.",
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "So the team stole a trick...",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "from the MALL.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "You know when the sneakers you want are sold out...",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "and suddenly the pair next to them looks... amazing?",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "That's called a phantom decoy.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "What you can't have...",
+   "speed": 1.08
+  },
+  {
+   "text": "makes what you CAN have feel like a win.",
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "Peanut butter, locked up... right by the tunnel.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "The rat smells it.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "Wants it.",
+   "speed": 1.22,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "Can't have it.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "And the boring snack inside the tunnel?",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "Suddenly... five stars.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Rats were eighty-three percent more likely to walk in.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Same trick... works on us.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "So what did YOU buy...",
+   "speed": 1.06
+  },
+  {
+   "text": "because the one you wanted was sold out?",
+   "para": true,
+   "gap": 0.2
+  }
+ ]
+}
