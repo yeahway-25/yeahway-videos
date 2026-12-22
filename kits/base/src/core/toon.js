@@ -262,7 +262,13 @@ function drawHat(g, L, hx, hy, r) {
   const c = L.hatCol || '#7A5236', top = hy - r * 0.97;
   g.strokeStyle = INK; g.lineWidth = LW; g.fillStyle = c;
   const band = (y, w, col) => { g.fillStyle = col; g.fillRect(hx - w, y - 12, w * 2, 24); g.strokeRect(hx - w, y - 12, w * 2, 24); };
-  if (L.hat === 'helmet') {
+  if (L.hat === 'bob') {                                          // modern bob haircut (fringe + side locks to the chin)
+    g.beginPath(); g.moveTo(hx - r * 1.12, hy + r * 0.62); g.bezierCurveTo(hx - r * 1.34, hy - r * 0.5, hx - r * 0.95, top - 44, hx, top - 40); g.bezierCurveTo(hx + r * 0.95, top - 44, hx + r * 1.34, hy - r * 0.5, hx + r * 1.12, hy + r * 0.62);
+    g.quadraticCurveTo(hx + r * 0.92, hy + r * 0.74, hx + r * 0.8, hy + r * 0.56); g.bezierCurveTo(hx + r * 0.98, hy + r * 0.1, hx + r * 0.9, hy - r * 0.3, hx + r * 0.62, hy - r * 0.52);
+    g.bezierCurveTo(hx + r * 0.1, hy - r * 0.42, hx - r * 0.3, hy - r * 0.5, hx - r * 0.42, hy - r * 0.7); g.bezierCurveTo(hx - r * 0.6, hy - r * 0.45, hx - r * 0.98, hy - r * 0.2, hx - r * 0.8, hy + r * 0.56);
+    g.quadraticCurveTo(hx - r * 0.92, hy + r * 0.74, hx - r * 1.12, hy + r * 0.62); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = 'rgba(255,255,255,0.28)'; g.beginPath(); g.ellipse(hx - r * 0.35, top - 2, 46, 11, -0.3, 0, 7); g.fill();
+  } else if (L.hat === 'helmet') {
     g.beginPath(); g.ellipse(hx, top + 70, r * 1.04, 118, 0, Math.PI, 0); g.closePath(); g.fill(); g.stroke();
     g.fillStyle = shadeOf(c, 0.7); g.beginPath(); g.roundRect(hx - r * 1.06, top + 52, r * 2.12, 30, 12); g.fill(); g.stroke();
     g.fillStyle = 'rgba(255,255,255,0.45)'; g.beginPath(); g.ellipse(hx - r * 0.35, top - 10, 34, 12, -0.4, 0, 7); g.fill();

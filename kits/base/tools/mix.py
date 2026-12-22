@@ -255,6 +255,13 @@ def goose(**_):
 FX.update(oink=oink, goose=goose)
 LEVEL.update(oink=-14, goose=-15)
 
+def moo(d=0.95, **_):
+    t = tt(d); f = 150 + 55 * np.minimum(1, t / 0.3) - 60 * np.maximum(0, (t - 0.6) / 0.35); f = f * (1 + 0.012 * np.sin(2 * np.pi * 6 * t)); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = sum(np.sin(k * ph) / k for k in range(1, 9)); x = lp(x, 500 + 0) * 0.8 + bp(x, 500, 1100) * 0.6
+    return x * np.minimum(1, t / 0.1) * np.minimum(1, (d - t) / 0.2)
+FX.update(moo=moo)
+LEVEL.update(moo=-10)
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a

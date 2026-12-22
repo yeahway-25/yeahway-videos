@@ -20,6 +20,8 @@ Worked example of shots + script: `example-shots/`. Reuse sets and props, never 
 | pigset.js | pig and goose Cards, jet, airfield, cockpit, trailer |
 | stopset.js | road, road signs, roadster, 1923 office |
 | ratset.js | rat and bird Cards, sneakers, Sydney bush, sneaker store |
+| phoneset.js | (needs tigerset.js too) sunny modern suburb street, car(col,{open}) with rounded bodies, 200-phone stroller, lemonade stand that smashes, see-through ghost cars, farm with mud track, cow + snail Cards, phoneMap 2D map app |
 | cartset.js | market(E, modern) old/modern grocery, main street, carts, baskets |
 
 New set worth keeping: add the file to `sets/` and a line here in the same commit as the log.
+Base additions Dec 22: hat 'bob' (hair) in toon.js, 'moo' cue in mix.py. `capture.mjs check` draws ~176 frames and can take minutes in software GL; test with one low-res frame per shot instead.
