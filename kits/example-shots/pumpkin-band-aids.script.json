@@ -1,0 +1,148 @@
+{
+ "title": "Why Did She Put 200 Band-Aids On A Pumpkin?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Fact used: letters scratched into a young pumpkin's skin heal into raised scars that grow with the pumpkin (University of Georgia CAES 'Magic carving'; Gardening Know How 'Scratching Names In Garden Veggies')."
+ ],
+ "lines": [
+  {
+   "text": "June stuck TWO HUNDRED band-aids...",
+   "speed": 1.1
+  },
+  {
+   "text": "on a PUMPKIN.",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "But why?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Brock next door is HOWLING.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"Aww... does it have a boo-boo?\"",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Then, the night before the fair...",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "it's GONE.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And guess who shows up",
+   "speed": 1.16
+  },
+  {
+   "text": "with a giant pumpkin?",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"Grew it myself!\"",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Oh, he'd peeled off EVERY band-aid,",
+   "speed": 1.16
+  },
+  {
+   "text": "hunting for a secret mark.",
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Nothing.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "See, he'd only ever DRAGGED it.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "But to weigh it... you have to LIFT it.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "And on the bottom?",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.32
+  },
+  {
+   "text": "\"Brock stole this.\"",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "She scratched that in when it was tiny.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "And a pumpkin scratch turns into a scar...",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "that GROWS.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "The band-aids? Just so he'd never check underneath.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "But how'd she know it'd be Brock?",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "He stole LAST year's, too.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "So... what would YOU scratch on yours?",
+   "speed": 1.08,
+   "para": true
+  }
+ ]
+}
