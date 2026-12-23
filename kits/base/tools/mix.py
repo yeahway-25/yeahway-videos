@@ -233,7 +233,8 @@ def rustle(d=0.8, **_):
 def shriek(d=0.9, **_):
     x = np.zeros(int(d * SR))
     for k in range(5):
-        f0 = 900 + rng.random() * 500; dd = 0.12; c = sweep(f0, f0 * 1.5, dd) * env(int(dd * SR), 0.005, 4); i = int(k * 0.15 * SR); x[i:i + len(c)] += c[:len(x) - i] * 0.6
+        f0 = 900 + rng.random() * 500; dd = 0.12; c = sweep(f0, f0 * 1.5, dd) * env(int(dd * SR), 0.005, 4); i = int(k * 0.15 * SR)
+        if i < len(x): x[i:i + len(c)] += c[:len(x) - i] * 0.6
     return lp(x, 4000)
 def roar(d=1.0, **_):
     t = tt(d); f = 95 + 25 * np.sin(2 * np.pi * 6 * t); tone = np.sin(2 * np.pi * np.cumsum(f) / SR); n = lp(noise(d), 700) * (0.6 + 0.4 * np.sin(2 * np.pi * 30 * t))

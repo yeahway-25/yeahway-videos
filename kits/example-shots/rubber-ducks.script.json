@@ -1,0 +1,161 @@
+{
+ "title": "Why Did She Dump 5,000 Rubber Ducks In The Ocean?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Fact used: floating objects released together reveal surface currents (1992 'Friendly Floatees' bath toy spill, tracked by oceanographers; Scientific American, Wikipedia)."
+ ],
+ "lines": [
+  {
+   "text": "She dumped FIVE THOUSAND rubber ducks...",
+   "speed": 1.1
+  },
+  {
+   "text": "in the OCEAN.",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "But why?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Captain Chad is CRYING laughing.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "\"Aww... is it BATH time?\"",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "One week later...",
+   "speed": 1.1
+  },
+  {
+   "text": "his engine dies.",
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "The fog rolls in.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And Chad? Gone.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "The rescue boats race out to sea.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "\"Wrong way!\" yells Penny.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "Nobody listens.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "So she drives to one tiny beach...",
+   "speed": 1.12
+  },
+  {
+   "text": "and WAITS.",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And at sunrise...",
+   "speed": 1.08
+  },
+  {
+   "text": "guess who floats in?",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Face-first... into five thousand DUCKS.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "See, they weren't a prank.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "They were a MAP.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Whatever this bay loses, the current drops...",
+   "speed": 1.12
+  },
+  {
+   "text": "on this ONE beach.",
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Hats.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Boats.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Chads.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "\"Bath time,\" says Penny.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Subscribe... or get lost with Chad.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "So... what did YOU lose that's on that beach?",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.1
+  }
+ ]
+}

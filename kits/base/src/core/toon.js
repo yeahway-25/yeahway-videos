@@ -314,6 +314,16 @@ function drawHat(g, L, hx, hy, r) {
     g.beginPath(); g.ellipse(hx, top + 24, r * 1.0, 20, 0, 0, 7); g.fill(); g.stroke();
     g.beginPath(); g.roundRect(hx - r * 0.6, top - 140, r * 1.2, 164, 8); g.fill(); g.stroke();
     band(top - 4, r * 0.6, L.band || '#B5372E');
+  } else if (L.hat === 'captain') {                              // yacht captain cap: puffy white top, dark band, gold anchor badge, black peak
+    g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(hx - r * 0.86, top + 36); g.bezierCurveTo(hx - r * 1.35, top - 40, hx - r * 0.7, top - 84, hx, top - 80); g.bezierCurveTo(hx + r * 0.7, top - 84, hx + r * 1.35, top - 40, hx + r * 0.86, top + 36); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = c; g.beginPath(); g.moveTo(hx - r * 0.88, top + 14); g.quadraticCurveTo(hx, top - 16, hx + r * 0.88, top + 14); g.lineTo(hx + r * 0.9, top + 56); g.quadraticCurveTo(hx, top + 26, hx - r * 0.9, top + 56); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = '#14131F'; g.beginPath(); g.moveTo(hx - r * 0.74, top + 48); g.quadraticCurveTo(hx, top + 22, hx + r * 0.74, top + 48); g.quadraticCurveTo(hx, top + 96, hx - r * 0.74, top + 48); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = '#FFC21A'; g.lineWidth = 5; g.beginPath(); g.arc(hx, top - 18, 24, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(hx, top - 32); g.lineTo(hx, top - 6); g.moveTo(hx - 11, top - 14); g.quadraticCurveTo(hx, top + 2, hx + 11, top - 14); g.stroke();
+  } else if (L.hat === 'pigtails') {                             // fringe + two bunches with bobbles (modern girl)
+    g.fillStyle = L.hatCol || '#5A2A18'; [-1, 1].forEach((s2) => { g.beginPath(); g.moveTo(hx + s2 * r * 0.86, hy - r * 0.42); g.bezierCurveTo(hx + s2 * r * 1.6, hy - r * 0.95, hx + s2 * r * 1.75, hy + r * 0.2, hx + s2 * r * 1.3, hy + r * 0.62); g.bezierCurveTo(hx + s2 * r * 1.2, hy + r * 0.2, hx + s2 * r * 1.05, hy, hx + s2 * r * 0.86, hy - r * 0.42); g.closePath(); g.fill(); g.stroke(); });
+    g.beginPath(); g.moveTo(hx - r * 1.0, hy - r * 0.12); g.bezierCurveTo(hx - r * 1.08, top - 26, hx - r * 0.4, top - 30, hx, top - 28); g.bezierCurveTo(hx + r * 0.4, top - 30, hx + r * 1.08, top - 26, hx + r * 1.0, hy - r * 0.12); g.bezierCurveTo(hx + r * 0.75, hy - r * 0.62, hx + r * 0.3, hy - r * 0.6, hx + r * 0.1, hy - r * 0.68); g.bezierCurveTo(hx - r * 0.3, hy - r * 0.5, hx - r * 0.8, hy - r * 0.55, hx - r * 1.0, hy - r * 0.12); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = L.band || '#1FC7D8'; g.lineWidth = 6; [-1, 1].forEach((s2) => { g.beginPath(); g.arc(hx + s2 * r * 0.98, hy - r * 0.4, 21, 0, 7); g.fill(); g.stroke(); });
+    g.fillStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.ellipse(hx - r * 0.35, top + 2, 40, 10, -0.3, 0, 7); g.fill();
   } else if (L.hat === 'bow') {
     const fx = hx + r * 0.5, fy = top + 26, c2 = L.hatCol || '#D8343F'; g.fillStyle = c2; g.lineWidth = 6;
     [-1, 1].forEach((s2) => { g.beginPath(); g.moveTo(fx, fy); g.bezierCurveTo(fx + s2 * 30, fy - 46, fx + s2 * 66, fy - 30, fx + s2 * 60, fy); g.bezierCurveTo(fx + s2 * 66, fy + 30, fx + s2 * 30, fy + 40, fx, fy); g.fill(); g.stroke(); });
