@@ -1,6 +1,6 @@
 # Reading stats from YouTube Studio (since Dec 23, 2026)
 Route: Claude's built-in browser on Nasibe's computer, tools `mcp__remote-devices__Claude_Browser__*` (find them with ToolSearch). It is already signed in to YouTube Studio there. READ ONLY: no clicks that edit, no sign-in, no other account.
-Only the project thread that Nasibe connected to that computer has these tools; it refreshes the saved files once a day. Daily Shorts runs don't have them (tested Dec 23) and just read the saved files.
+Only the project thread that Nasibe connected to that computer has these tools; it refreshes the saved files. Daily Shorts runs don't have them (tested Dec 23) and just read the saved files.
 It only works while that computer is on with the Claude app open. If the tools are missing, a call says the device is offline, or a sign-in page shows: stop trying at once, post no connect card, and use the newest files in `/mnt/project-files/yeahway/studio-stats/`. No Zapier, no scraping of youtube.com (it answers with a bot check).
 
 1. All Shorts in one table (views, stayed to watch, average % viewed, subscribers; complete up to about 2 days ago). `preview_start` with this URL, wait 6 s, then `read_page` with depth 80 and max_chars 90000:
