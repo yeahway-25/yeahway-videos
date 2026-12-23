@@ -1,0 +1,9 @@
+# Reading stats from YouTube Studio (since Dec 23, 2026)
+Route: Claude's built-in browser on Nasibe's computer, tools `mcp__remote-devices__Claude_Browser__*` (find them with ToolSearch). It is already signed in to YouTube Studio there. READ ONLY: no clicks that edit, no sign-in, no other account.
+It only works while that computer is on with the Claude app open. If the tools are missing, a call says the device is offline, or a sign-in page shows: stop trying at once, post no connect card, and use the newest files in `/mnt/project-files/yeahway/studio-stats/`. No Zapier, no scraping of youtube.com (it answers with a bot check).
+
+1. All Shorts in one table (views, stayed to watch, average % viewed, subscribers; complete up to about 2 days ago). `preview_start` with this URL, wait 6 s, then `read_page` with depth 80 and max_chars 90000:
+   `https://studio.youtube.com/channel/UCdrUkNlzgX_5PjS4z-eBHQQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCdrUkNlzgX_5PjS4z-eBHQQ&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=SHORTS_FEED_IMPRESSIONS_VTR&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC`
+   Each row lists views, share of views, stayed, average % viewed, share of subscribers (times the total row = subscribers). Match columns by their headers.
+2. Newest Shorts (live numbers): `https://studio.youtube.com/video/<VIDEO_ID>/analytics/tab-overview/period-default`, wait 6 s, `get_page_text`: views, watch time, subscribers, stayed to watch, likes.
+3. Save `/mnt/project-files/yeahway/studio-stats/<YYYY-MM-DD>-table.csv` with the header of the newest file there, and put the useful numbers in the SERIES TABLE.
