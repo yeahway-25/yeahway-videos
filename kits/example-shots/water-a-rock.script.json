@@ -1,0 +1,140 @@
+{
+ "title": "Why Does She Water A Rock Every Day?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Fact used: dry seeds soaking up water (imbibition) swell with great pressure; swelling wooden wedges and expansive grout in drilled holes split stone the same way (Wikipedia 'Imbibition', AskNature)."
+ ],
+ "lines": [
+  {
+   "text": "She's been WATERING this rock...",
+   "speed": 1.1
+  },
+  {
+   "text": "for a WEEK.",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "But why?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "It rolled onto her only driveway.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Digger Doug wants ten THOUSAND dollars to move it.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Mabel grabs a watering can.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Doug is DYING.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "\"Call me... when it BLOOMS!\"",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "\"I'd move your digger,\" says Mabel.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "He does not move his digger.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Then, one night... the rock creaks.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "And... CRACK!",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Half of it lands... on Doug's digger.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "See, she'd drilled that rock full of holes...",
+   "speed": 1.14
+  },
+  {
+   "text": "and packed them with dry BEANS.",
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Beans drink water.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "Beans swell.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "And beans do NOT care... that you're a rock.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "So now DOUG needs a rock moved.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"Ten thousand dollars,\" says Mabel.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Oh... and it bloomed.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "What's stuck in YOUR way? And have you tried beans?",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.1
+  }
+ ]
+}
