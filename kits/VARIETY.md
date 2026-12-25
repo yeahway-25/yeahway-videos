@@ -35,6 +35,7 @@ Compare with the last 5 lines of the log below. A new Short must have:
 - For fact, science and true stories: 2 independent sources. Follow the look's captions, but keep them off faces.
 
 ## Log (newest first): date | shape | look | title pattern | opening | ending | mocker
+- 2026-12-25 screaming sun | WHATIF | inside-out | The X Is Doing Y At You (claim) | claim that sounds false | quiet moment | no
 - HELD, not published: Dec 24 water-a-rock | ACT | tall-tale | Why Does She | act | question | yes
 - 2026-12-24 rubber ducks | ACT | tall-tale | Why Did She | act | question | yes
 - 2026-12-23 pumpkin | ACT | tall-tale | Why Did She | act | question | yes
@@ -44,7 +45,7 @@ Compare with the last 5 lines of the log below. A new Short must have:
 ## Line-up for the first six (then follow the rule)
 | Slot | Shape | Look |
 |---|---|---|
-| Dec 25 early | WHATIF | inside-out |
+| Dec 25 early (DONE) | WHATIF | inside-out |
 | Dec 25 morning | RULE | stick-story |
 | Dec 25 noon | WEST | frontier |
 | Dec 26 early | POV | tall-tale |

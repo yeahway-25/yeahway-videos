@@ -1,0 +1,167 @@
+{
+ "title": "The Sun Is Screaming At You Right Now",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.45,
+ "gap": 0.2,
+ "music": "audio/score.wav",
+ "sources": [
+  "Astronomy magazine, 'What would the Sun sound like?' (Craig DeForest, SwRI: about 100 dB at Earth if space carried sound like air; quieter at night)",
+  "Discover magazine, 'What would the Sun sound like if we could hear it on Earth?' (same estimate, 10,000 Earths covered in police sirens)",
+  "SpaceDaily: Sun gone, light 8 minutes, sound about 14 years; own check: 149.6e9 m / 343 m/s = 13.8 years"
+ ],
+ "lines": [
+  {
+   "text": "The sun is SCREAMING at you.",
+   "caps": "THE SUN IS *SCREAMING | AT *YOU",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Like... right now.",
+   "caps": "LIKE... | RIGHT *NOW",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "You just can't hear it,",
+   "caps": "YOU CAN'T | *HEAR IT",
+   "speed": 1.14
+  },
+  {
+   "text": "because there's no air in space.",
+   "caps": "BECAUSE | THERE'S *NO AIR | IN *SPACE",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "So... let's add some.",
+   "caps": "SO... LET'S | *ADD SOME",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.38
+  },
+  {
+   "text": "Oh no.",
+   "caps": "OH *NO.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "That's a hundred decibels.",
+   "caps": "A *HUNDRED | *DECIBELS",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Like a jackhammer in your living room,",
+   "caps": "LIKE A | *JACKHAMMER | IN YOUR | LIVING *ROOM",
+   "speed": 1.18
+  },
+  {
+   "text": "from sunrise to sunset.",
+   "caps": "FROM *SUNRISE | TO *SUNSET",
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "School? All sign language.",
+   "caps": "*SCHOOL? | ALL *SIGN | *LANGUAGE",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Birds? Nobody even knows they sing.",
+   "caps": "*BIRDS? | NOBODY *KNOWS | THEY *SING",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Then the sun goes down, and...",
+   "caps": "THEN THE | SUN GOES *DOWN | AND...",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.6
+  },
+  {
+   "text": "Finally.",
+   "caps": "*FINALLY.",
+   "speed": 0.95,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "So everybody lives at night.",
+   "caps": "EVERYBODY | LIVES AT *NIGHT",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Barbecue at midnight.",
+   "caps": "*BARBECUE | AT *MIDNIGHT",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "Now, the creepy part.",
+   "caps": "NOW THE | *CREEPY PART",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Say the sun dies tomorrow.",
+   "caps": "SAY THE | SUN *DIES | *TOMORROW",
+   "speed": 1.03,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Eight minutes later, the sky goes black.",
+   "caps": "*8 MINUTES | LATER | THE SKY | GOES *BLACK",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "But sound is slow.",
+   "caps": "BUT *SOUND | IS *SLOW",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "So that scream keeps coming",
+   "caps": "SO THAT *SCREAM | KEEPS *COMING",
+   "speed": 1.08
+  },
+  {
+   "text": "for FOURTEEN more years.",
+   "caps": "FOR *FOURTEEN | MORE *YEARS",
+   "para": true,
+   "gap": 0.36
+  },
+  {
+   "text": "So subscribe, while you can still hear me.",
+   "caps": "SO *SUBSCRIBE | WHILE YOU CAN | STILL *HEAR ME",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "And hey... enjoy the quiet.",
+   "caps": "AND HEY... | ENJOY THE | *QUIET",
+   "speed": 1.0,
+   "para": true
+  }
+ ]
+}
