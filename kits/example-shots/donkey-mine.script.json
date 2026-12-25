@@ -1,0 +1,128 @@
+{
+ "title": "He Lied About A Donkey. It Cost Him A Fortune",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.25,
+ "gap": 0.2,
+ "music": "western",
+ "sources": [
+  "Idaho Supreme Court, Cooper v. Kellogg (1887): grubstake by the plaintiffs in return for a half interest; defendants said O'Rourke alone discovered the Bunker Hill; court found for the plaintiffs, one-fourth of the Bunker Hill - https://app.midpage.ai/document/cooper-v-kellogg-5167889",
+  "Western Mining History, The Legacy of the Bunker Hill Mine: judge's words 'discovered by the jackass, Phil O'Rourke and N.S. Kellogg'; the jackass belonged to the grubstakers - https://westernmininghistory.com/library/7/page2",
+  "KTVB: the donkey wandered off; the town's welcome sign 'This is the town founded by a jackass and inhabited by his descendants' - https://ktvb.com/article/news/history/in-1885-one-mans-donkey-named-bill-stumbled-upon-what-would-become-bunker-hill-mine-leading-to-the-town-of-kellogg/277-b9185cb3-609e-438d-9418-be15a72e3eac",
+  "Idaho DOT historical marker, Kellogg: grubstake of one jackass and $18.75 of food - https://www.hmdb.org/m.asp?m=122876",
+  "Wikipedia, Norman Buck: judge overruled the jury for the donkey's owners - https://en.wikipedia.org/wiki/Norman_Buck"
+ ],
+ "lines": [
+  {
+   "text": "This donkey's standing on a FORTUNE.",
+   "speed": 1.1,
+   "caps": "This donkey's | standing | on a | FORTUNE.",
+   "gap": 0.1,
+   "para": true
+  },
+  {
+   "text": "And he's about to get this guy sued.",
+   "speed": 1.14,
+   "gap": 0.28,
+   "para": true
+  },
+  {
+   "text": "Eighteen eighty-five. Noah's broke.",
+   "speed": 1.16,
+   "caps": "1885. | Noah's | broke."
+  },
+  {
+   "text": "Two shopkeepers lend him some food,",
+   "speed": 1.14
+  },
+  {
+   "text": "and a donkey.",
+   "gap": 0.16,
+   "para": true
+  },
+  {
+   "text": "The deal? They get HALF of what he finds.",
+   "speed": 1.14,
+   "gap": 0.14,
+   "para": true
+  },
+  {
+   "text": "Then the donkey runs off.",
+   "speed": 1.16,
+   "gap": 0.12,
+   "para": true
+  },
+  {
+   "text": "And Noah finds him on a mountain full of silver.",
+   "speed": 1.14,
+   "gap": 0.2,
+   "para": true
+  },
+  {
+   "text": "So naturally... Noah lies.",
+   "speed": 1.04,
+   "gap": 0.18,
+   "para": true
+  },
+  {
+   "text": "My buddy found it! Definitely not YOUR donkey.",
+   "speed": 1.16,
+   "voice": "am_fenrir",
+   "gap": 0.2,
+   "para": true
+  },
+  {
+   "text": "So they drag him to court.",
+   "speed": 1.12,
+   "gap": 0.14,
+   "para": true
+  },
+  {
+   "text": "And the judge lists who found that mine.",
+   "speed": 1.12,
+   "gap": 0.18,
+   "para": true
+  },
+  {
+   "text": "Number one: the jackass.",
+   "speed": 1.02,
+   "voice": "bm_george",
+   "gap": 0.28,
+   "para": true
+  },
+  {
+   "text": "I'm serious. The donkey, THEN the two guys.",
+   "speed": 1.12,
+   "gap": 0.16,
+   "para": true
+  },
+  {
+   "text": "So the donkey's owners? They get paid.",
+   "speed": 1.12,
+   "gap": 0.16,
+   "para": true
+  },
+  {
+   "text": "Subscribe, or he takes half of YOUR stuff.",
+   "speed": 1.16,
+   "gap": 0.18,
+   "para": true
+  },
+  {
+   "text": "Today it's a whole town. And the sign says,",
+   "speed": 1.14,
+   "gap": 0.12,
+   "para": true
+  },
+  {
+   "text": "Founded by a jackass,",
+   "speed": 1.0
+  },
+  {
+   "text": "and inhabited by his descendants.",
+   "speed": 1.0,
+   "para": true
+  }
+ ]
+}
