@@ -6,6 +6,7 @@ Then: script.json -> `<SKILL>/scripts/py tools/voice_breath.py .` -> punch-up ->
 Prefix test frames with `SOFTWARE_GL=1 QS='&res=0.5&aa=0&shadow=1024'` (seconds per frame).
 Thumbnail: `python3 tools/thumb.py frame.jpg thumb.jpg "WHITE LINE" "YELLOW LINE"`.
 Worked example of shots + script: `example-shots/`. Reuse sets and props, never a story.
+Other looks: `bash kits/new_look.sh <look> <name>`. Which shape and look comes next: `VARIETY.md`.
 
 | Set | What it exports |
 |---|---|
