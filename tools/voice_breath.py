@@ -83,12 +83,12 @@ def main():
     P = Path(a.project); S = json.loads((P / 'script.json').read_text())
     voice = a.voice or S.get('voice', 'am_michael'); speed = a.speed or S.get('speed', 1.0)
     k = Kokoro(str(KDIR / 'kokoro-v1.0.onnx'), str(KDIR / 'voices-v1.0.bin'))
-    if ':' in voice or ',' in voice:
-        parts = [(v.split(':')[0].strip(), float(v.split(':')[1]) if ':' in v else 1.0) for v in voice.split(',')]
-        tot = sum(w for _, w in parts); vstyle = sum(k.get_voice_style(v) * (w / tot) for v, w in parts)
-        lang = 'en-gb' if parts[0][0].startswith('b') else 'en-us'
-    else:
-        vstyle = voice; lang = 'en-gb' if voice.startswith('b') else 'en-us'
+    def style_of(voice):
+        if ':' in voice or ',' in voice:
+            parts = [(v.split(':')[0].strip(), float(v.split(':')[1]) if ':' in v else 1.0) for v in voice.split(',')]
+            tot = sum(w for _, w in parts); return sum(k.get_voice_style(v) * (w / tot) for v, w in parts), 'en-gb' if parts[0][0].startswith('b') else 'en-us'
+        return voice, 'en-gb' if voice.startswith('b') else 'en-us'
+    vstyle, lang = style_of(voice)
     cur_speed = [speed]
     say = lambda text: trim(np.asarray(k.create(text, voice=vstyle, speed=cur_speed[0], lang=lang)[0], dtype=np.float64))
     # group the lines into whole sentences (a line ending in . ? ! closes one; "break": true forces a close)
@@ -99,6 +99,7 @@ def main():
     out = [np.zeros(int(S.get('lead', 0.4) * SR))]; t = len(out[0]) / SR; lines = [None] * len(S['lines'])
     for g in groups:
         cur_speed[0] = float(S['lines'][g[0]].get('speed', speed))
+        vstyle, lang = style_of(S['lines'][g[0]].get('voice', voice))   # a line may name its own character voice
         x = say(' '.join(S['lines'][i]['text'] for i in g))
         cuts = [0.0]
         if len(g) > 1:                                    # find each cut inside the sentence

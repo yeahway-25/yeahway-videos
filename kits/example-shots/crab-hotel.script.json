@@ -1,0 +1,140 @@
+{
+ "title": "Never Unpack At This Hotel",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.75,
+ "gap": 0.2,
+ "music": "audio/score.wav",
+ "sources": [
+  "Made-up story; hermit crabs really do move into bigger shells (and sometimes litter) as they grow"
+ ],
+ "lines": [
+  {
+   "text": "Whatever you do... do NOT unpack.",
+   "caps": "Do *NOT unpack!",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.16,
+   "voice": "af_bella"
+  },
+  {
+   "text": "That's the one rule at this hotel.",
+   "caps": "That's the *one rule | at this *hotel.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And Todd? Already suspicious.",
+   "caps": "And *Todd? | Already *suspicious.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "The lamps are nailed down.",
+   "caps": "The *lamps | are *nailed down.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "The guests sleep in SEAT BELTS.",
+   "caps": "The *guests | sleep in *seat belts.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "So naturally... he unpacked. Everything.",
+   "caps": "So *naturally... | he *unpacked. | *Everything.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Then, midnight.",
+   "caps": "Then, *midnight.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.34
+  },
+  {
+   "text": "The floor went up. Todd went down.",
+   "caps": "The *floor | went *up. | *Todd | went *down.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "His suitcase flew out the window,",
+   "caps": "His *suitcase | flew out the *window,",
+   "speed": 1.16
+  },
+  {
+   "text": "and that's when he saw... a leg.",
+   "caps": "and that's when | he saw... | a *LEG.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.4
+  },
+  {
+   "text": "Yeah. The hotel's a crab.",
+   "caps": "*Yeah. | The hotel's | a *CRAB.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "Every night, it walks. Every morning? New ocean view.",
+   "caps": "Every *night, | it *walks. | Every *morning? | New *ocean view.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "And his suitcase? Somebody already moved in.",
+   "caps": "And his *suitcase? | Somebody already | *moved in.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "So now Todd gets it. Belt on. Goodnight.",
+   "caps": "So now | *Todd gets it. | *Belt on. | *Goodnight.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "But then... the crab stops.",
+   "caps": "But then... | the crab *stops.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Right next to a BIGGER hotel.",
+   "caps": "Right next to | a *BIGGER hotel.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Um... are we moving?",
+   "caps": "Um... | are we *moving?",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.14,
+   "voice": "am_echo"
+  },
+  {
+   "text": "Oh, honey, no. HE'S moving out.",
+   "caps": "Oh, *honey, no. | *HE'S | moving *OUT.",
+   "speed": 1.0,
+   "para": true,
+   "voice": "af_bella"
+  }
+ ]
+}

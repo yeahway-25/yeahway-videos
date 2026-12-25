@@ -5,6 +5,7 @@ Old way (bad): written-style full sentences, one flat speed, the same ~0.45 s pa
 ## Tool
 `<SKILL>/scripts/py tools/voice_breath.py <project>` (this repo) instead of voice.py / voice_flow.py. Then the usual
 ffmpeg punch-up and words.py. Voice: "am_puck:0.5,am_liam:0.5" (user's favourites, blended). script.json lines:
+- a line may set its own "voice" (e.g. "af_bella") for character dialogue; it applies to its breath group.
 - one line = one CUT (as before); a BREATH GROUP closes on a line with "para": true (or "break": true).
 - each group is spoken in one pass at the "speed" on its FIRST line; "gap" on its LAST line is the pause after it.
 
