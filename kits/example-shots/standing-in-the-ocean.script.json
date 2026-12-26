@@ -1,0 +1,161 @@
+{
+ "title": "There's Something Standing In The Ocean",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.05,
+ "lead": 0.0,
+ "outro": 1.5,
+ "gap": 0.25,
+ "music": "audio/score.wav",
+ "sources": [
+  "invented story"
+ ],
+ "lines": [
+  {
+   "text": "There's a man standing in the ocean.",
+   "caps": "There's a *MAN | *standing | in the *ocean.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "And he's taller than my lighthouse.",
+   "caps": "And he's *taller | than my | *lighthouse.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "First night on the job.",
+   "caps": "First *night | on the *job.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "One rule: never let the light go out.",
+   "caps": "One *rule: | *never let | the light *go out.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "But every time it swings around...",
+   "caps": "But *every time | it swings | *around...",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "he's closer.",
+   "caps": "he's *closer.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Closer.",
+   "caps": "*Closer.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And now he's looking right at me.",
+   "caps": "And now he's | looking *right | at *me.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "So I panic, and kill the light.",
+   "caps": "So I *panic, | and *kill | the *light.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.7
+  },
+  {
+   "text": "And then... the whole ocean starts shaking.",
+   "caps": "And *then... | the whole *ocean | starts *shaking.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Wait. Is he... crying?",
+   "caps": "*Wait. | Is he... | *crying?",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "So I flip it back on.",
+   "caps": "So I *flip it | back *on.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "Pajamas.",
+   "caps": "*Pajamas.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Missing tooth.",
+   "caps": "Missing *tooth.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Hugging a whale like a teddy bear.",
+   "caps": "Hugging a *whale | like a | *teddy bear.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "He's just a KID.",
+   "caps": "He's just | a *kid.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.25
+  },
+  {
+   "text": "He curls up around my island, and he's out.",
+   "caps": "He *curls up | around | my *island, | and he's *out.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "So this was never a lighthouse.",
+   "caps": "So this was | *never | a *lighthouse.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "It's his night-light.",
+   "caps": "It's his | *night-light.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "But then I read the back of the sign.",
+   "caps": "But *then | I read the *back | of the *sign.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "If he cries... MOM comes.",
+   "caps": "*If | he *cries... | *MOM comes.",
+   "speed": 0.95,
+   "para": true,
+   "gap": 0.0
+  }
+ ]
+}
