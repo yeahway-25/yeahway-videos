@@ -1,0 +1,156 @@
+{
+ "title": "POV: You're King Until Thursday",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.12,
+ "gap": 0.2,
+ "music": "audio/court.wav",
+ "sources": [
+  "Invented story."
+ ],
+ "lines": [
+  {
+   "text": "You came to deliver a pizza...",
+   "speed": 1.12
+  },
+  {
+   "text": "and the KING just put his crown on YOUR head.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Then he jumped out the window.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "\"Long live the king!\"",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.12,
+   "voice": "bm_george"
+  },
+  {
+   "text": "Now everybody bows... to you.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "You get gold.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.05
+  },
+  {
+   "text": "You get a guy who blows on your soup.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Best tip EVER.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "But... why was he running?",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "\"Oh, the dragon eats the king. Every Thursday.\"",
+   "speed": 1.17,
+   "para": true,
+   "gap": 0.25,
+   "voice": "bm_george"
+  },
+  {
+   "text": "It's Thursday.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "You try to give the crown away.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Suddenly, nobody has a head.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.45
+  },
+  {
+   "text": "\"Which one... is the king?\"",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.18,
+   "voice": "am_onyx"
+  },
+  {
+   "text": "Okay, think. He eats the KING.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Not you. The KING.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "So you put the crown...",
+   "speed": 1.08
+  },
+  {
+   "text": "on the dragon.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "\"Long live the king!\"",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12,
+   "voice": "bm_george"
+  },
+  {
+   "text": "He's so happy.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Then he checks the calendar.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "And looks at his tail.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.8
+  },
+  {
+   "text": "So next Thursday...",
+   "speed": 1.06
+  },
+  {
+   "text": "somebody orders a pizza.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.1
+  }
+ ]
+}

@@ -171,6 +171,11 @@ function drawPattern(g, L, bx, top, bot, bw) {
     if (br > 0) { g.fillStyle = '#7B3FE4'; g.strokeStyle = INK; g.lineWidth = 6; const p2 = new Path2D(); p2.moveTo(bx, top + 10); p2.quadraticCurveTo(bx - 46 * br, top + 90, bx - 8, top + 210); p2.quadraticCurveTo(bx + 46 * br, top + 100, bx, top + 10); g.fill(p2); g.save(); g.clip(p2); if (L.zipStripes) { g.fillStyle = '#FFFFFF'; for (let x = bx - 70; x < bx + 80; x += 30) g.fillRect(x, top, 11, 240); } g.restore(); g.stroke(p2); }
     if (!L.num) { g.strokeStyle = '#8A8FA0'; g.lineWidth = 7; g.setLineDash([5, 6]); g.beginPath(); g.moveTo(bx, top + (br ? 200 : 6)); g.lineTo(bx, bot); g.stroke(); g.setLineDash([]); }
     if (L.num) { g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.roundRect(bx - 62, top + 62, 124, 112, 12); g.fill(); g.stroke(); g.fillStyle = L.num === 4 ? '#E8243C' : INK; g.font = '900 96px Inter'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(L.num), bx, top + 124); }
+  } else if (L.pattern === 'boxers') {                      // bare chest + heart boxer shorts
+    g.strokeStyle = shadeOf(L.body, 0.7); g.lineWidth = 6; g.beginPath(); g.arc(bx + 4, top + 150, 7, 0, 7); g.stroke();
+    g.fillStyle = L.patCol || '#FF5C8D'; g.fillRect(bx - 140, top + 176, 280, 200); g.fillStyle = '#FFFFFF'; g.fillRect(bx - 140, top + 168, 280, 20);
+    g.strokeStyle = INK; g.lineWidth = 6; [168, 188].forEach((d) => { g.beginPath(); g.moveTo(bx - 140, top + d); g.lineTo(bx + 140, top + d); g.stroke(); });
+    g.fillStyle = '#FFFFFF'; [[-56, 212], [0, 206], [56, 212], [-28, 244], [30, 246]].forEach(([dx, dy]) => { g.save(); g.translate(bx + dx, top + dy); g.beginPath(); g.moveTo(0, 14); g.bezierCurveTo(-26, -6, -14, -20, 0, -8); g.bezierCurveTo(14, -20, 26, -6, 0, 14); g.fill(); g.restore(); });
   } else if (L.pattern === 'apron') {
     g.fillStyle = L.patCol || '#F4EFE4'; g.beginPath(); g.roundRect(bx - 70, top + 90, 140, bot - top, 18); g.fill();
     g.strokeStyle = shadeOf(L.patCol || '#F4EFE4', 0.8); g.lineWidth = 4; g.beginPath(); g.roundRect(bx - 40, top + 190, 80, 60, 8); g.stroke();
@@ -240,6 +245,8 @@ function drawFace(g, L, S, hx, hy) {
   if (L.extra.includes('monocle')) { g.strokeStyle = '#C9A13B'; g.lineWidth = 5; g.beginPath(); g.arc(hx + ex, ey, 30, 0, 7); g.stroke(); g.beginPath(); g.moveTo(hx + ex + 22, ey + 22); g.quadraticCurveTo(hx + ex + 40, ey + 90, hx + ex + 10, ey + 140); g.stroke(); }
   if (L.extra.includes('blush') || m === 'laugh' || m === 'proud') { g.fillStyle = 'rgba(240,120,130,0.35)'; [-1, 1].forEach((s) => { g.beginPath(); g.ellipse(hx + s * 78, ey + 40, 22, 12, 0, 0, 7); g.fill(); }); }
   if (L.extra.includes('freckles')) { g.fillStyle = '#C98A64'; [-1, 1].forEach((s) => [[0, 0], [12, 8], [-10, 10]].forEach(([dx, dy]) => { g.beginPath(); g.arc(hx + s * (74 + dx), ey + 36 + dy, 3.5, 0, 7); g.fill(); })); }
+  if (L.extra.includes('beard')) { g.fillStyle = L.beardCol || '#F0812A'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.moveTo(hx - 132, hy - 6); g.bezierCurveTo(hx - 150, hy + 120, hx - 96, hy + 196, hx - 60, hy + 176); g.quadraticCurveTo(hx - 34, hy + 226, hx, hy + 190); g.quadraticCurveTo(hx + 34, hy + 226, hx + 60, hy + 176); g.bezierCurveTo(hx + 96, hy + 196, hx + 150, hy + 120, hx + 132, hy - 6);
+    g.quadraticCurveTo(hx + 96, hy + 46, hx + 50, hy + 36); g.quadraticCurveTo(hx, hy + 22, hx - 50, hy + 36); g.quadraticCurveTo(hx - 96, hy + 46, hx - 132, hy - 6); g.closePath(); g.fill(); g.stroke(); }
   // mouth
   const my = ey + 62, t = S.talk || 0;
   g.strokeStyle = INK; g.fillStyle = INK; g.lineWidth = 8;
@@ -249,7 +256,7 @@ function drawFace(g, L, S, hx, hy) {
   };
   if (S.scream) { g.save(); g.fillStyle = '#3A1A2A'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.ellipse(hx, my + 22, 30, 44, 0, 0, 7); g.fill(); g.stroke(); g.clip(); g.fillStyle = '#E2697A'; g.beginPath(); g.ellipse(hx, my + 60, 22, 16, 0, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(hx - 30, my - 24, 60, 10); g.restore(); }
   else if (m === 'shock') openMouth(16, 20 + t * 6);
-  else if (m === 'laugh') { g.beginPath(); g.moveTo(hx - 40, my - 6); g.quadraticCurveTo(hx, my - 2, hx + 40, my - 6); g.quadraticCurveTo(hx + 34, my + 52, hx, my + 52); g.quadraticCurveTo(hx - 34, my + 52, hx - 40, my - 6); g.closePath(); g.fillStyle = '#3A1A2A'; g.fill(); g.save(); g.clip(); g.fillStyle = '#E2697A'; g.beginPath(); g.ellipse(hx, my + 50, 24, 18, 0, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(hx - 40, my - 10, 80, 12); g.restore(); g.stroke(); }
+  else if (m === 'laugh') { g.beginPath(); g.moveTo(hx - 40, my - 6); g.quadraticCurveTo(hx, my - 2, hx + 40, my - 6); g.quadraticCurveTo(hx + 34, my + 52, hx, my + 52); g.quadraticCurveTo(hx - 34, my + 52, hx - 40, my - 6); g.closePath(); g.fillStyle = '#3A1A2A'; g.fill(); g.save(); g.clip(); g.fillStyle = '#E2697A'; g.beginPath(); g.ellipse(hx, my + 50, 24, 18, 0, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(hx - 40, my - 10, 80, 12); g.restore(); g.beginPath(); g.moveTo(hx - 40, my - 6); g.quadraticCurveTo(hx, my - 2, hx + 40, my - 6); g.quadraticCurveTo(hx + 34, my + 52, hx, my + 52); g.quadraticCurveTo(hx - 34, my + 52, hx - 40, my - 6); g.closePath(); g.stroke(); }
   else if (t > 0.05) openMouth(14 + t * 10, 6 + t * 18);
   else if (m === 'happy' || m === 'proud') { g.beginPath(); g.moveTo(hx - 28, my); g.quadraticCurveTo(hx, my + 26, hx + 28, my); g.stroke(); }
   else if (m === 'smug' || m === 'sly') { g.beginPath(); g.moveTo(hx - 22, my + 6); g.quadraticCurveTo(hx + 4, my + 16, hx + 24, my - 4); g.stroke(); }
@@ -274,7 +281,8 @@ function drawHat(g, L, hx, hy, r) {
   const c = L.hatCol || '#7A5236', top = hy - r * 0.97;
   g.strokeStyle = INK; g.lineWidth = LW; g.fillStyle = c;
   const band = (y, w, col) => { g.fillStyle = col; g.fillRect(hx - w, y - 12, w * 2, 24); g.strokeRect(hx - w, y - 12, w * 2, 24); };
-  if (L.hat === 'bob') {                                          // modern bob haircut (fringe + side locks to the chin)
+  if (L.hat === 'toque') { g.beginPath(); g.moveTo(hx - r * 0.72, top + 34); g.lineTo(hx - r * 0.76, top - 40); g.bezierCurveTo(hx - r * 1.35, top - 60, hx - r * 1.05, top - 150, hx - r * 0.5, top - 118); g.bezierCurveTo(hx - r * 0.3, top - 175, hx + r * 0.3, top - 175, hx + r * 0.5, top - 118); g.bezierCurveTo(hx + r * 1.05, top - 150, hx + r * 1.35, top - 60, hx + r * 0.76, top - 40); g.lineTo(hx + r * 0.72, top + 34); g.quadraticCurveTo(hx, top + 4, hx - r * 0.72, top + 34); g.closePath(); g.fill(); g.stroke(); g.lineWidth = 6; [-30, 30].forEach((d) => { g.beginPath(); g.moveTo(hx + d, top - 30); g.lineTo(hx + d * 1.1, top - 80); g.stroke(); });
+  } else if (L.hat === 'bob') {                                          // modern bob haircut (fringe + side locks to the chin)
     g.beginPath(); g.moveTo(hx - r * 1.12, hy + r * 0.62); g.bezierCurveTo(hx - r * 1.34, hy - r * 0.5, hx - r * 0.95, top - 44, hx, top - 40); g.bezierCurveTo(hx + r * 0.95, top - 44, hx + r * 1.34, hy - r * 0.5, hx + r * 1.12, hy + r * 0.62);
     g.quadraticCurveTo(hx + r * 0.92, hy + r * 0.74, hx + r * 0.8, hy + r * 0.56); g.bezierCurveTo(hx + r * 0.98, hy + r * 0.1, hx + r * 0.9, hy - r * 0.3, hx + r * 0.62, hy - r * 0.52);
     g.bezierCurveTo(hx + r * 0.1, hy - r * 0.42, hx - r * 0.3, hy - r * 0.5, hx - r * 0.42, hy - r * 0.7); g.bezierCurveTo(hx - r * 0.6, hy - r * 0.45, hx - r * 0.98, hy - r * 0.2, hx - r * 0.8, hy + r * 0.56);
