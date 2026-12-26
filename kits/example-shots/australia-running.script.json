@@ -1,0 +1,171 @@
+{
+ "title": "Australia Keeps Running Off Its Own Map",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.22,
+ "gap": 0.2,
+ "music": "audio/score.wav",
+ "sources": [
+  "Geoscience Australia, 'Australia officially moves 1.8 metres northeast' (Dec 2017): about 7 cm a year, 1994 datum out by 1.6 m, new coordinates based on the projected position on 1 January 2020",
+  "PBS NOVA, 'Australia is moving itself 1.8 meters north on maps' (1.5 m drift since 1994, expected to line up in 2020, driverless tractors)",
+  "ICSM Datum Matters fact sheet; PubMed 19744178 (fingernails about 3.5 mm a month, 4 cm a year)"
+ ],
+ "lines": [
+  {
+   "text": "Australia is running AWAY.",
+   "caps": "AUSTRALIA | IS *RUNNING | *AWAY",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "The whole country slides north,",
+   "caps": "THE *WHOLE | COUNTRY | SLIDES *NORTH",
+   "speed": 1.2
+  },
+  {
+   "text": "faster than your fingernails grow.",
+   "caps": "*FASTER THAN | YOUR *FINGERNAILS | GROW",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Funny...",
+   "caps": "*FUNNY...",
+   "speed": 1.1
+  },
+  {
+   "text": "until you need a map.",
+   "caps": "UNTIL YOU | NEED A *MAP",
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Their official map was perfect...",
+   "caps": "THEIR *OFFICIAL | MAP WAS | *PERFECT...",
+   "speed": 1.18
+  },
+  {
+   "text": "in nineteen ninety-four.",
+   "caps": "IN *1994",
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Twenty years later,",
+   "caps": "*20 YEARS | LATER",
+   "speed": 1.18
+  },
+  {
+   "text": "Australia was five feet away from it.",
+   "caps": "AUSTRALIA | WAS *5 FEET | *AWAY FROM IT",
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Good luck, robot tractor.",
+   "caps": "GOOD LUCK, | *ROBOT | *TRACTOR",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Fix the map?",
+   "caps": "FIX THE | *MAP?",
+   "speed": 1.16
+  },
+  {
+   "text": "It'd be wrong again before the ink dried.",
+   "caps": "IT'D BE | *WRONG AGAIN | BEFORE THE | *INK DRIED",
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "You can't CATCH Australia.",
+   "caps": "YOU CAN'T | *CATCH | AUSTRALIA",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "So they set a trap.",
+   "caps": "SO THEY | SET A *TRAP",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "In twenty seventeen, they moved the map",
+   "caps": "IN *2017 | THEY *MOVED | THE MAP",
+   "speed": 1.17
+  },
+  {
+   "text": "to the WRONG spot. On purpose.",
+   "caps": "TO THE | *WRONG SPOT | ON *PURPOSE",
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Exactly where Australia was GOING to be.",
+   "caps": "EXACTLY WHERE | AUSTRALIA WAS | *GOING TO BE",
+   "speed": 1.19,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "And then they... waited.",
+   "caps": "AND THEN | THEY... | *WAITED",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Three years.",
+   "caps": "*THREE | *YEARS",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "Twenty twenty...",
+   "caps": "*2020...",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "CLICK. Perfect fit.",
+   "caps": "*CLICK | PERFECT *FIT",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Subscribe, before YOUR country leaves.",
+   "caps": "*SUBSCRIBE | BEFORE *YOUR | COUNTRY | *LEAVES",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "'Cause Australia?",
+   "caps": "'CAUSE | *AUSTRALIA?",
+   "speed": 1.12
+  },
+  {
+   "text": "Didn't even slow down.",
+   "caps": "DIDN'T EVEN | *SLOW DOWN",
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Oh, come ON!",
+   "caps": "OH, | COME *ON!",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0,
+   "voice": "bm_fable"
+  }
+ ]
+}

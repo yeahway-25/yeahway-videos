@@ -35,6 +35,7 @@ Compare with the last 5 lines of the log below. A new Short must have:
 - For fact, science and true stories: 2 independent sources. Follow the look's captions, but keep them off faces.
 
 ## Log (newest first): date | shape | look | title pattern | opening | ending | mocker
+- 2026-12-26 Australia runs off its map | FACT | paper-atlas | X Keeps Doing Y (claim) | claim that sounds false | line of dialogue | no
 - 2026-12-26 king until Thursday | POV | tall-tale | POV: You're X Until Y | "you" | perfect loop | no
 - 2026-12-25 donkey mine | WEST | frontier | He Did X. It Cost Him Y (two sentences) | the act | punchline | no
 - 2026-12-25 crab hotel | RULE | stick-story | Never Do X At This Place (warning) | line of dialogue | line of dialogue (twist) | no
@@ -52,6 +53,6 @@ Compare with the last 5 lines of the log below. A new Short must have:
 | Dec 25 morning (DONE) | RULE | stick-story |
 | Dec 25 noon (DONE) | WEST | frontier |
 | Dec 26 early (DONE) | POV | tall-tale |
-| Dec 26 morning | FACT | paper-atlas |
+| Dec 26 morning (DONE) | FACT | paper-atlas |
 | Dec 26 noon | CREEPY | night-file |
 A slot that is missed or refused passes its line on to the next run. Swap two lines if a much better idea turns up, but keep the rule.
