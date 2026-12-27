@@ -1,0 +1,41 @@
+# Outliers first (Dec 27, 2026): this decides what we make
+Goal: subscribers. Two Shorts brought 69 of the channel's 105 subscribers: Grandma's 10,000 black pool balls (24,348 views, 45 subs) and the brand-new bike sprayed to look like junk (12,214 views, 24 subs). That is about 1.9 subscribers per 1,000 views. The other 44 Shorts in the Dec 24 table average about 0.4.
+
+## What those two share, and the weaker copies lack
+Read from the scripts, the logs and refs/sheet-pools and sheet-bike. Two hits can't prove a cause, so treat this as the best guess and test it.
+| | Pools + bike | Copies that stalled at 1-2.5K (cow butts, mirrors, sand, phones, chickens, pumpkin, ducks) |
+|---|---|---|
+| The thing | something good that people own or want: a pool, a brand-new bike | props nobody owns: cow rumps, a court, 5,000 ducks |
+| The act | seems to RUIN it, on screen, in the first second. You feel "nooo, why?!" | odd, but nothing of value is lost |
+| The problem | one everybody knows: theft, a heat wave | a contest, a one-off trick on one person |
+| The reason | a real trick that works, and you could tell a friend tonight | clever for that story only |
+| The proof | ONE picture: every bike gone except the ugly one; one blue pool beside a green one | the payoff has to be explained |
+| The end | the doubter copies the act | a question tacked on |
+Both: tall-tale 3D, an everyday modern place, one hero, one doubter, one prop in a strong colour, 40-42 s, about 131 words, 28 shots, title = who + did what + to which nice thing, as a plain statement (not "Why Did She").
+
+## The two formats
+**RUIN** (pools, bike): someone wrecks their own nice thing on purpose, and later it is the only one that survives.
+Checklist, all six needed: 1) a nice thing viewers own or want; 2) the act looks like ruining it and reads in a silent still; 3) a common problem is coming; 4) the trick is REAL (2 sources) and is said in one sentence; 5) the payoff is one side-by-side picture; 6) the doubter ends up doing it too, or wishing they had.
+**OUTSMART** (test-drive 13,437 views and 100% viewed; exam answers 3,988 and 86%): someone calmly repeats a weird act to beat a system everyone finds annoying (prices, queues, bosses, airlines). Real mechanism, a counter that climbs, one last-second flip. It wins views but few subscribers so far (test-drive: 1), so it is the smaller share, and it should end by giving the viewer the trick to use.
+
+## Not repetitive (viewer feedback, Dec 24)
+Keep the engine, change everything you can see. Against the last 6 Shorts, a new one needs a different: nice thing, place, weather or time of day, hero (age, job, look), problem, and title wording. Also rotate the doubter (a neighbour, a spouse, a boss, a shop clerk, the hero's own kid, a whole street, a silent rival), how they doubt (laughs, panics, bets, calls someone, tries to stop it, says nothing) and the ending. No grandma with a pool, no bikes, no "Why Did/Does She/He" titles, no viral-phone-post beat.
+
+## Line-up
+| Run | Format |
+|---|---|
+| 1st | RUIN |
+| 2nd | OUTSMART |
+| 3rd | RUIN |
+kits/VARIETY.md's other shapes are paused. Bring one back only when Studio shows a Short of that shape with 3x the channel median views, or at least 1.5 subscribers per 1,000 views on 2,000+ views. When a RUIN or OUTSMART Short does that, make the next two in the same format (a new story, never a copy).
+Judge after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
+
+## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
+- RUIN: He Drilled 40 Screws Into His Brand-New Shoes: ice storm, the whole street slides, he strolls (runners' "screw shoes" for grip). Bright red sneakers, drill, frame 0 = the drill going in.
+- RUIN: She Painted Her $900 Suitcase Like A Slice Of Pizza: 200 black suitcases on the belt, someone grabs the wrong one, hers is seen from across the airport.
+- RUIN: She Let 100 Goats Eat Her Whole Garden: wildfire, a brown bare ring round one untouched house (goats as fire breaks are used in the US West).
+- RUIN: He Flooded His Own Basement: a river flood is coming, clean water inside pushes back against the water outside, the neighbour's wall caves in. Say that the power is off first. Verify who recommends it and when.
+- OUTSMART: He Picked The Worst Flight Every Single Time: full flights, airlines pay volunteers to give up a seat.
+- OUTSMART: She Put The Same Sofa In Her Online Cart For 30 Days: sale prices and cart reminders, with a price counter.
+
+## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days

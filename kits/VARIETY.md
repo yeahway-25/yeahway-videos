@@ -1,3 +1,5 @@
+**PAUSED since Dec 27, 2026: kits/OUTLIERS.md decides what we make. The notes on looks below still hold.**
+
 # Variety: no two Shorts in a row may feel the same (Dec 25, 2026)
 Why: the last 5 Shorts built were one recipe (a strange act, a loud mocker, a hidden reason, the 3D cartoon town, a "Why Did She" title, a question at the end). Viewers' feedback: too repetitive. Numbers (Studio, Dec 24): phones 67% viewed, chickens 66%, pumpkin 72%, against 79% for the whole channel, and 1 subscriber between them.
 Other recipes have held viewers at least as well, though most are single examples: Wild West wagon of cats 100% viewed, never-clap flight 87%, log-dragging rancher 87%, "We Say OK" fact 85%. What the holders share is a picture that needs explaining and a story that keeps changing, not the recipe.
