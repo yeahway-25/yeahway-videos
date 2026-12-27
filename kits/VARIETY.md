@@ -35,6 +35,7 @@ Compare with the last 5 lines of the log below. A new Short must have:
 - For fact, science and true stories: 2 independent sources. Follow the look's captions, but keep them off faces.
 
 ## Log (newest first): date | shape | look | title pattern | opening | ending | mocker
+- 2026-12-27 moon thief (QUEUED, not yet published) | RIDDLE | paper-atlas | Can You Catch X (question to the viewer) | claim that sounds false | quiet moment | no
 - 2026-12-27 my parachute said no | DUEL | stick-story | My X Said Y (first person) | line of dialogue | line of dialogue (callback) | no
 - 2026-12-27 they fired Monday | COUNT | inside-out | They Finally Did X (news statement) | the act | punchline | no
 - 2026-12-26 giant in the ocean | CREEPY | night-file | There's Something X (statement) | claim (scary statement) | twist | no

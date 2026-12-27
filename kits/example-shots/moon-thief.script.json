@@ -1,0 +1,152 @@
+{
+ "title": "Can You Catch The Moon Thief?",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.75,
+ "gap": 0.2,
+ "music": "audio/score.wav",
+ "sources": [
+  "Invented story. Tides follow the moon: NOAA, 'What causes tides?'; NASA Science, 'Tides'. Tea leaning is cartoon exaggeration."
+ ],
+ "lines": [
+  {
+   "text": "Somebody just STOLE the moon.",
+   "caps": "SOMEBODY JUST | *STOLE | THE *MOON",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Even the sea tried to follow it.",
+   "caps": "EVEN THE *SEA | TRIED TO | *FOLLOW IT",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "And the thief... is at this table.",
+   "caps": "AND THE *THIEF... | IS AT | *THIS TABLE",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "The wolf? That light kept him up for YEARS.",
+   "caps": "THE *WOLF? | THAT *LIGHT | KEPT HIM UP | FOR *YEARS",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "The tailor? Those are HIS scissors.",
+   "caps": "THE *TAILOR? | THOSE ARE *HIS | *SCISSORS",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "The baker? She lost one giant cheese.",
+   "caps": "THE *BAKER? | SHE LOST ONE | GIANT *CHEESE",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "And Miss Plum? She's ninety-three.",
+   "caps": "AND *MISS PLUM? | SHE'S *93",
+   "speed": 1.12
+  },
+  {
+   "text": "She's just here for the tea.",
+   "caps": "SHE'S JUST HERE | FOR THE *TEA",
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Look at the cups. Three seconds.",
+   "caps": "LOOK AT | THE *CUPS | *3 SECONDS",
+   "speed": 1.08,
+   "para": true,
+   "gap": 2.5
+  },
+  {
+   "text": "Got it? The sea follows the moon...",
+   "caps": "GOT IT? | THE *SEA FOLLOWS | THE *MOON...",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and so does TEA.",
+   "caps": "AND SO | DOES *TEA",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Every other cup is leaning toward...",
+   "caps": "EVERY *OTHER | CUP IS | *LEANING | TOWARD...",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Miss PLUM.",
+   "caps": "MISS *PLUM",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Check the bun!",
+   "caps": "CHECK | THE *BUN!",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.5
+  },
+  {
+   "text": "Folded. Like a napkin.",
+   "caps": "*FOLDED | LIKE A | *NAPKIN",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "But... why?",
+   "caps": "BUT... *WHY?",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "I had ONE chapter left.",
+   "caps": "I HAD | *ONE CHAPTER | LEFT",
+   "voice": "bf_emma",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "So they sewed it back up.",
+   "caps": "SO THEY | *SEWED IT | BACK UP",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Subscribe, before she needs the SUN.",
+   "caps": "*SUBSCRIBE | BEFORE SHE | NEEDS THE *SUN",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "And now? She only borrows... a slice.",
+   "caps": "AND NOW? | SHE ONLY | BORROWS... | A *SLICE",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0
+  }
+ ]
+}
