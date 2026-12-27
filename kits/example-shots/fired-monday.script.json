@@ -1,0 +1,155 @@
+{
+ "title": "They Finally Fired Monday",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 0.2,
+ "gap": 0.2,
+ "music": "audio/score.wav",
+ "sources": [
+  "Made-up story"
+ ],
+ "lines": [
+  {
+   "text": "They finally fired MONDAY.",
+   "caps": "THEY FINALLY | FIRED *MONDAY",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "No more Mondays. EVER.",
+   "caps": "NO MORE | *MONDAYS | *EVER",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Next morning... same alarm. Cold coffee.",
+   "caps": "NEXT *MORNING | SAME *ALARM | *COLD COFFEE",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Now the week started with... Tuesday.",
+   "caps": "NOW THE WEEK | *STARTED WITH | *TUESDAY",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "So they fired Tuesday.",
+   "caps": "SO THEY FIRED | *TUESDAY",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Wednesday lasted four minutes.",
+   "caps": "WEDNESDAY | LASTED *4 MINUTES",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Thursday just... let himself out.",
+   "caps": "THURSDAY JUST | LET *HIMSELF OUT",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "But everybody LOVES Friday!",
+   "caps": "BUT EVERYBODY | *LOVES FRIDAY",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Not at six a.m.",
+   "caps": "NOT AT | *6 A.M.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "So now it's weekend. FOREVER.",
+   "caps": "NOW IT'S | *WEEKEND | *FOREVER",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Except nobody's making pizza. Nobody's fixing Wi-Fi.",
+   "caps": "EXCEPT NOBODY'S | MAKING *PIZZA | NOBODY'S FIXING | *WI-FI",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "SOMEBODY had to work.",
+   "caps": "*SOMEBODY | HAD TO *WORK",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "So they handed Sunday a tie...",
+   "caps": "THEY HANDED | SUNDAY A *TIE",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "and he started turning BLUE.",
+   "caps": "AND HE STARTED | TURNING *BLUE",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "They BEGGED Monday to come back.",
+   "caps": "THEY *BEGGED | MONDAY TO | *COME BACK",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Fine. But I start early.",
+   "caps": "*FINE. | BUT I START | *EARLY",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2,
+   "voice": "am_onyx"
+  },
+  {
+   "text": "And THAT'S why Monday now starts... on Sunday.",
+   "caps": "AND THAT'S WHY | *MONDAY | NOW STARTS | ON *SUNDAY",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "At six p.m.",
+   "caps": "AT *6 P.M.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Subscribe. The one thing Monday can't ruin.",
+   "caps": "*SUBSCRIBE | THE ONE THING | MONDAY | CAN'T *RUIN",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.35
+  },
+  {
+   "text": "Probably.",
+   "caps": "*PROBABLY.",
+   "speed": 0.95,
+   "para": true,
+   "gap": 0.2
+  }
+ ]
+}

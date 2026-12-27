@@ -39,7 +39,7 @@ function draw(t) {
   // fade from / to black on the first and last 0.25 s
   const fade = 1; grade(t);
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
-  drawCaption(t);
+  if (!location.search.includes('nocap')) drawCaption(t);
 }
 
 (async () => {
