@@ -1,0 +1,182 @@
+{
+ "title": "My Parachute Said No",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.42,
+ "gap": 0.15,
+ "music": "audio/score.wav",
+ "sources": [
+  "Made-up story; a parachute slows the fall, so opening early really does mean more time in the air"
+ ],
+ "lines": [
+  {
+   "text": "Open! OPEN!",
+   "caps": "*Open! OPEN!",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.1,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "No.",
+   "caps": "*No.",
+   "speed": 0.95,
+   "para": true,
+   "gap": 0.18,
+   "voice": "bm_george"
+  },
+  {
+   "text": "What do you mean, no? You're a PARACHUTE!",
+   "caps": "What do you | mean, *no? | You're a *PARACHUTE!",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.14,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "I'm afraid of heights.",
+   "caps": "I'm *afraid | of *heights.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.24,
+   "voice": "bm_george"
+  },
+  {
+   "text": "We hit the ground in thirty seconds!",
+   "caps": "We hit the | *ground in | thirty *seconds!",
+   "speed": 1.22,
+   "para": true,
+   "gap": 0.1,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "And if I open, we fall slowly.",
+   "caps": "And if I | *open, we | fall *slowly.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.05,
+   "voice": "bm_george"
+  },
+  {
+   "text": "That's MORE time up here.",
+   "caps": "That's *MORE | time up *here.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16,
+   "voice": "bm_george"
+  },
+  {
+   "text": "That's... actually a good point.",
+   "caps": "That's... | actually a | *good point.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.06,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "No! Backup! BACKUP CHUTE!",
+   "caps": "*No! | Backup! *BACKUP | *CHUTE!",
+   "speed": 1.22,
+   "para": true,
+   "gap": 0.1,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "Nobody's home.",
+   "caps": "*Nobody's home.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.22,
+   "voice": "af_bella"
+  },
+  {
+   "text": "Twenty seconds, by the way.",
+   "caps": "*Twenty seconds, | by the *way.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14,
+   "voice": "bm_george"
+  },
+  {
+   "text": "Why would you even BECOME a parachute?!",
+   "caps": "Why would you | even *BECOME | a *parachute?!",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.12,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "They told me I'd be a picnic blanket.",
+   "caps": "They *told me | I'd be a | *picnic blanket.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.34,
+   "voice": "bm_george"
+  },
+  {
+   "text": "Okay. Okay... which way do you open?",
+   "caps": "Okay. *Okay... | which *way do | you *open?",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "Up.",
+   "caps": "*Up.",
+   "speed": 0.95,
+   "para": true,
+   "gap": 0.12,
+   "voice": "bm_george"
+  },
+  {
+   "text": "So don't look down. Look UP.",
+   "caps": "So don't | look *down. | Look *UP.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.45,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "Oh... that's lovely.",
+   "caps": "*Oh... | that's *lovely.",
+   "speed": 0.92,
+   "para": true,
+   "gap": 1.05,
+   "voice": "bm_george"
+  },
+  {
+   "text": "You did it!",
+   "caps": "You *did it!",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.8,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "Best day of my life.",
+   "caps": "*Best day | of my *life.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.16,
+   "voice": "bm_george"
+  },
+  {
+   "text": "Same time tomorrow?",
+   "caps": "Same time | *tomorrow?",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.3,
+   "voice": "am_puck:0.5,am_liam:0.5"
+  },
+  {
+   "text": "No.",
+   "caps": "*No.",
+   "speed": 0.92,
+   "para": true,
+   "gap": 0.1,
+   "voice": "bm_george"
+  }
+ ]
+}
