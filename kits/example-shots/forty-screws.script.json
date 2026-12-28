@@ -1,0 +1,140 @@
+{
+ "title": "He Drilled 40 Screws Into His Brand-New Sneakers",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.4,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: hex-head sheet metal screws in running-shoe soles for ice; the head's edge grips (skyrunner.com/screwshoe.htm, 18 per shoe, 3/8-1/2 inch); trailrunnermag.com 'Turn your running shoes into spiked winter weapons' (half-inch hex head, thick midsoles); runvermont.org 'Screw shoes' (16-24 per shoe)."
+ ],
+ "lines": [
+  {
+   "text": "Leo's putting forty SCREWS...",
+   "speed": 1.127
+  },
+  {
+   "text": "in his BRAND-NEW sneakers.",
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Kyle, who SOLD him those, needs to sit down.",
+   "speed": 1.148,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "\"Two hundred bucks! RUINED!\"",
+   "speed": 1.168,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "But Leo delivers pizza...",
+   "speed": 1.127
+  },
+  {
+   "text": "on the STEEPEST street in town.",
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And tonight? It's raining ICE.",
+   "speed": 1.066,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "Next day, the whole hill's a slide.",
+   "speed": 1.148,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "There goes the mailman.",
+   "speed": 1.168,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "There goes the mailman's DOG.",
+   "speed": 1.189,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Here comes Kyle, in NINE-hundred-dollar sneakers...",
+   "speed": 1.127,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "There goes Kyle.",
+   "speed": 1.045,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "And then the pile hears something.",
+   "speed": 1.107,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Click. Click. Click.",
+   "speed": 1.025,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "It's Leo. Walking straight UP. With a hot pizza.",
+   "speed": 1.107,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "See, smooth rubber just SLIDES on ice.",
+   "speed": 1.148,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "But those little screw heads BITE. Like snow tires.",
+   "speed": 1.127,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Runners really do it, with SHORT screws, so nothing pokes your foot.",
+   "speed": 1.168,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "The whole street's at the bottom. ONE guy's on top.",
+   "speed": 1.127,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Subscribe. It's way less slippery here.",
+   "speed": 1.127,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "So Leo rings the bell, steps inside, and...",
+   "speed": 1.107,
+   "para": true,
+   "gap": 0.62
+  },
+  {
+   "text": "\"My brand-new FLOOR!\"",
+   "speed": 1.107,
+   "para": true,
+   "gap": 0.1
+  }
+ ]
+}

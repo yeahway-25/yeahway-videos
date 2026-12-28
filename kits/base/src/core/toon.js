@@ -27,6 +27,8 @@ export function shadeOf(hex, k = 0.78) {
 
 function foot(g, L, fx, fy, side) {
   if (L.legCol) { g.save(); g.lineCap = 'round'; for (const [c, w] of [[INK, 30], [L.legCol, 16]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); [-30, 4, 36].forEach((d) => { g.moveTo(fx, fy - 14); g.lineTo(fx + d + side * 4, fy - 4); }); g.stroke(); } g.restore(); return; }
+  if (L.shoe) { g.save(); g.translate(fx + side * 8, fy); g.scale(side * (L.shoeK || 1), L.shoeK || 1); g.lineWidth = 6; g.strokeStyle = INK; g.lineJoin = 'round'; g.fillStyle = L.shoe; g.beginPath(); g.moveTo(-24, -8); g.lineTo(-24, -48); g.lineTo(12, -48); g.quadraticCurveTo(22, -28, 50, -24); g.quadraticCurveTo(62, -18, 60, -8); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = L.shoeSole || '#FFFFFF'; g.beginPath(); g.roundRect(-28, -14, 92, 14, 6); g.fill(); g.stroke(); g.strokeStyle = L.shoeSole || '#FFFFFF'; g.lineWidth = 5; g.beginPath(); g.moveTo(8, -36); g.lineTo(20, -42); g.moveTo(18, -28); g.lineTo(30, -36); g.stroke(); if (L.studs) { g.fillStyle = '#8A93A6'; g.strokeStyle = INK; g.lineWidth = 3; [-18, 2, 22, 42].forEach((d) => { g.beginPath(); g.rect(d, -1, 10, 8); g.fill(); g.stroke(); }); } g.restore(); return; }
   if (!L.skates) { g.fillStyle = INK; g.beginPath(); g.ellipse(fx + side * 10, fy - 4, 20, 10, 0, 0, Math.PI * 2); g.fill(); return; }
   g.save(); g.lineWidth = 6; g.strokeStyle = INK; g.fillStyle = L.skateCol || '#1E2230';
   g.beginPath(); g.roundRect(fx - 18 + side * 4, fy - 46, 40, 40, [10, 10, 4, 4]); g.fill(); g.stroke();

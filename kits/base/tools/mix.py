@@ -274,6 +274,16 @@ def crickets(d=1.0, **_):
 FX.update(cluck=cluck, crickets=crickets)
 LEVEL.update(cluck=-12, crickets=-26)
 
+def drill(d=1.0, **_):
+    t = tt(d); f = 95 + 25 * np.minimum(1, t * 6) + 6 * np.sin(2 * np.pi * 7 * t); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = signal.sawtooth(ph) * 0.5 + signal.sawtooth(ph * 5.02) * 0.3 + bp(noise(d), 900, 3000) * 0.35; e = np.minimum(1, np.minimum(t / 0.03, (d - t) / 0.05)); return lp(x, 3200) * e * 0.5
+def click(**_):
+    d = 0.16; t = tt(d); return (np.sin(2 * np.pi * 2300 * t) * np.exp(-t * 70) + 0.8 * np.sin(2 * np.pi * 900 * t) * np.exp(-t * 45) + bp(noise(d), 1500, 5000) * np.exp(-t * 90) * 0.5)
+def scrape(d=0.6, **_):
+    t = tt(d); x = bp(noise(d), 1100, 3600) * (0.55 + 0.45 * np.sign(np.sin(2 * np.pi * (26 + 14 * t) * t))); return (x + 0.35 * np.sin(2 * np.pi * (1500 + 260 * np.sin(2 * np.pi * 5 * t)) * t)) * np.minimum(1, np.minimum(t / 0.02, (d - t) / 0.06))
+FX.update(drill=drill, click=click, scrape=scrape)
+LEVEL.update(drill=-20, click=-11, scrape=-12)
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
