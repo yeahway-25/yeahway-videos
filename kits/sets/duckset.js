@@ -8,9 +8,9 @@ import * as WD from './core/world.js';
 export const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
 export const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const M = (o) => WD.mat(o), INK = '#1F1C33';
-const box = (w, h, d, m, x, y, z, p) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; p.add(b); return b; };
-const cyl = (r1, r2, h, m, x, y, z, p, seg = 16) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, seg), m); c.position.set(x, y, z); c.castShadow = c.receiveShadow = true; p.add(c); return c; };
-const ball = (r, m, x, y, z, p, sx = 1, sy = 1, sz = 1) => { const c = new THREE.Mesh(new THREE.SphereGeometry(r, 20, 14), m); c.position.set(x, y, z); c.scale.set(sx, sy, sz); c.castShadow = c.receiveShadow = true; p.add(c); return c; };
+export const box = (w, h, d, m, x, y, z, p) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; p.add(b); return b; };
+export const cyl = (r1, r2, h, m, x, y, z, p, seg = 16) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, seg), m); c.position.set(x, y, z); c.castShadow = c.receiveShadow = true; p.add(c); return c; };
+export const ball = (r, m, x, y, z, p, sx = 1, sy = 1, sz = 1) => { const c = new THREE.Mesh(new THREE.SphereGeometry(r, 20, 14), m); c.position.set(x, y, z); c.scale.set(sx, sy, sz); c.castShadow = c.receiveShadow = true; p.add(c); return c; };
 
 // ---------- sea ----------
 export const wave = (x, z, t) => 0.085 * (Math.sin(0.9 * x + 1.5 * t) * 0.5 + Math.sin(0.8 * z + 0.35 * x + 1.9 * t) * 0.45 + Math.sin(2.1 * x - 1.7 * z + 2.6 * t) * 0.16);
@@ -21,7 +21,7 @@ const seaTex = (a, b, l) => WD.canvasTex('sea' + a + b, 1024, 1024, (g, w) => {
   for (let k = 0; k < 74; k++) wrap(rnd(k * 11 + 3) * w, rnd(k * 13 + 5) * w, () => { g.globalAlpha = 0.25 + rnd(k) * 0.55; g.lineWidth = 4 + rnd(k * 2) * 7; const r = 34 + rnd(k * 17) * 74; g.beginPath(); g.moveTo(-r, 0); g.bezierCurveTo(-r * 0.6, -r * 0.4, -r * 0.2, r * 0.3, r * 0.1, -r * 0.05); g.bezierCurveTo(r * 0.4, -r * 0.35, r * 0.7, r * 0.2, r, -r * 0.05); g.stroke(); });
   g.globalAlpha = 1;
 });
-function sea(scene, { a = '#12B4DC', b = '#0A86C8', l = '#D8FBFF', y = 0 } = {}) {
+export function sea(scene, { a = '#12B4DC', b = '#0A86C8', l = '#D8FBFF', y = 0 } = {}) {
   const n = 120, P = [], U = [], I = [], f = (i) => { const s = (i / n) * 2 - 1; return 9 * s + 291 * Math.sign(s) * Math.abs(s) ** 5; };
   for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) { const x = f(i), z = f(j); P.push(x, 0, z); U.push(x / 7, -z / 7); }
   for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const q = j * (n + 1) + i; I.push(q, q + n + 1, q + 1, q + 1, q + n + 1, q + n + 2); }
@@ -96,7 +96,7 @@ export function bay(E, { fog = false } = {}) {
   const reset = (t) => { [tug, tub, spd, res, pier, ring].forEach((o) => { o.visible = false; o.position.set(0, 0, 0); o.rotation.set(0, 0, 0); }); tub.ducks(90); spd.names.forEach((n) => (n.visible = false)); near.done(0); far.done(0); smoke.forEach((s) => (s.visible = false)); sw.move(t); };
   return { scene, tug, tub, spd, res, pier, near, far, smoke, ring, reset };
 }
-const palm = (s, lean) => { const g = new THREE.Group(), pts = []; for (let i = 0; i <= 6; i++) pts.push(V3(lean * (i / 6) ** 2, i * 0.62, 0)); const tr = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.13, 8), M({ map: WD.T.planks('#B07A48', [6, 1]) })); tr.castShadow = true; g.add(tr); const lm = [M({ color: '#2FA94A', side: THREE.DoubleSide }), M({ color: '#4CC45A', side: THREE.DoubleSide })];
+export const palm = (s, lean) => { const g = new THREE.Group(), pts = []; for (let i = 0; i <= 6; i++) pts.push(V3(lean * (i / 6) ** 2, i * 0.62, 0)); const tr = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.13, 8), M({ map: WD.T.planks('#B07A48', [6, 1]) })); tr.castShadow = true; g.add(tr); const lm = [M({ color: '#2FA94A', side: THREE.DoubleSide }), M({ color: '#4CC45A', side: THREE.DoubleSide })];
   for (let k = 0; k < 11; k++) { const G = new THREE.PlaneGeometry(1.9, 0.62, 10, 2), p = G.attributes.position; for (let i = 0; i < p.count; i++) { const u = (p.getX(i) + 0.95) / 1.9, w = Math.sin(Math.min(1, u * 1.05 + 0.08) * Math.PI) ** 0.6; p.setXYZ(i, u * 1.9, 0.5 * Math.sin(u * 2.1) - 1.05 * u * u - Math.abs(p.getY(i)) * 0.5 * w, p.getY(i) * w); } G.computeVertexNormals(); const l = new THREE.Mesh(G, lm[k % 2]); l.castShadow = true; l.position.set(lean, 3.72, 0); l.rotation.y = k / 11 * 6.283; g.add(l); } [0, 2, 4].forEach((a) => ball(0.13, M({ color: '#7A4A24' }), lean + Math.cos(a) * 0.16, 3.58, Math.sin(a) * 0.16, g)); g.scale.setScalar(s); return g; };
 /** ground height of the cove (sea level 0, sea at z < -2.2) */
 export const sandY = (x, z) => 0.1 * (z + 2.2) + 0.05 * Math.sin(x * 1.1 + z * 0.7) + 0.03 * Math.sin(x * 2.3 - z) + (z > 5 ? (z - 5) * 0.12 : 0);

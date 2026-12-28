@@ -37,5 +37,7 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - RUIN: He Flooded His Own Basement: a river flood is coming, clean water inside pushes back against the water outside, the neighbour's wall caves in. Say that the power is off first. Verify who recommends it and when.
 - OUTSMART: He Picked The Worst Flight Every Single Time: full flights, airlines pay volunteers to give up a seat.
 - OUTSMART: She Put The Same Sofa In Her Online Cart For 30 Days: sale prices and cart reminders, with a price counter.
+- RUIN: He Sank His Brand-New Boat On Purpose: USED Dec 28.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+2026-12-28 1st run | RUIN | brand-new red boat | harbour before and after a hurricane | Manny, fisherman | yacht owner next door, laughs | doubter copies it wrong (engine still in) | He Sank His Brand-New Boat On Purpose 🚤 (https://www.youtube.com/shorts/SqPfwm66bBk) | -

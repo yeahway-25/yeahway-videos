@@ -1,0 +1,164 @@
+{
+ "title": "He Sank His Brand-New Boat On Purpose",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.35,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: NOAA Institutional Repository noaa_39436 (hurricane guide for boats): small open vessels may be moved to shallow water and flooded, rocks or bricks as ballast, gear removed, refloated after the storm; gCaptain 'Storm Warning - Preparing Vessels' item 11 (sinking as an extreme measure); owners' accounts, forums.sailboatowners.com 154371 (outboards removed first)."
+ ],
+ "lines": [
+  {
+   "text": "He's sinking his own BRAND-NEW boat...",
+   "speed": 1.1
+  },
+  {
+   "text": "on PURPOSE.",
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Manny saved THREE years for her.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "And now? He's filling her with ROCKS.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Next door, Rick is HOWLING.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "There's a hurricane coming...",
+   "speed": 1.1
+  },
+  {
+   "text": "and HIS yacht's got TWENTY ropes on it.",
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"Nice submarine, Manny!\"",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Glug. Glug.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Gone.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "Then the storm hits.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "All night, that harbor SCREAMS.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "By morning? It's matchsticks.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And Rick's yacht...",
+   "speed": 1.04
+  },
+  {
+   "text": "is in a TREE.",
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "So Manny dives.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "He comes up with... a fish.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"HA!\" yells Rick. From the tree.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "But then... bubbles.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And UP she pops! Not a scratch.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "See, a storm smashes whatever's on TOP.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Down at the bottom, it's WAY calmer.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "So, motor off, rocks in...",
+   "speed": 1.12
+  },
+  {
+   "text": "storm's over? Rocks out. Wood floats!",
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Subscribe, before the next storm.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "'Cause Rick brought his OWN rocks.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "\"Rick... RICK! Take the ENGINE out first!\"",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.1
+  }
+ ]
+}
