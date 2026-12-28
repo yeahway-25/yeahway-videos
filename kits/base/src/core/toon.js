@@ -101,7 +101,7 @@ export function drawToon(g, look = {}, st = {}) {
       if (side > 0 || side < 0) { g.strokeStyle = shadeOf(L.wing, 0.8); g.lineWidth = 5; [0.35, 0.6, 0.85].forEach((k) => { const x = sx + (hx - sx) * k, y = sy + (hy - sy) * k; g.beginPath(); g.arc(x, y, 12, 0.2, 2.6); g.stroke(); }); } }
     else { g.strokeStyle = INK; g.lineWidth = 14; g.beginPath(); g.moveTo(sx, sy); g.quadraticCurveTo(ex, ey, hx, hy); g.stroke(); }
     if (hold) { g.save(); hold(g, hx, hy, side * (a + e) * R2D, side); g.restore(); }
-    if (!L.wing) { g.fillStyle = INK; g.beginPath(); g.ellipse(hx, hy, 15, 17, 0, 0, Math.PI * 2); g.fill(); }
+    if (!L.wing && !(hold && hold.noDot)) { g.fillStyle = INK; g.beginPath(); g.ellipse(hx, hy, 15, 17, 0, 0, Math.PI * 2); g.fill(); }
     hands[side < 0 ? 'L' : 'R'] = [hx, hy];
   };
   arm(-1, S.armL, S.holdL); if (!S.topR) arm(1, S.armR, S.holdR);
@@ -176,6 +176,9 @@ function drawPattern(g, L, bx, top, bot, bw) {
     g.fillStyle = L.patCol || '#FF5C8D'; g.fillRect(bx - 140, top + 176, 280, 200); g.fillStyle = '#FFFFFF'; g.fillRect(bx - 140, top + 168, 280, 20);
     g.strokeStyle = INK; g.lineWidth = 6; [168, 188].forEach((d) => { g.beginPath(); g.moveTo(bx - 140, top + d); g.lineTo(bx + 140, top + d); g.stroke(); });
     g.fillStyle = '#FFFFFF'; [[-56, 212], [0, 206], [56, 212], [-28, 244], [30, 246]].forEach(([dx, dy]) => { g.save(); g.translate(bx + dx, top + dy); g.beginPath(); g.moveTo(0, 14); g.bezierCurveTo(-26, -6, -14, -20, 0, -8); g.bezierCurveTo(14, -20, 26, -6, 0, 14); g.fill(); g.restore(); });
+  } else if (L.pattern === 'team') {                         // matching family T-shirt: big white print
+    g.fillStyle = L.patCol || '#FFFFFF'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+    (L.print || ['BEST', 'FAMILY', 'EVER']).forEach((w, i) => { let f = 62; g.font = `900 ${f}px Inter`; while (g.measureText(w).width > 142) { f -= 1; g.font = `900 ${f}px Inter`; } g.fillText(w, bx - 2, top + 92 + i * 55); });
   } else if (L.pattern === 'apron') {
     g.fillStyle = L.patCol || '#F4EFE4'; g.beginPath(); g.roundRect(bx - 70, top + 90, 140, bot - top, 18); g.fill();
     g.strokeStyle = shadeOf(L.patCol || '#F4EFE4', 0.8); g.lineWidth = 4; g.beginPath(); g.roundRect(bx - 40, top + 190, 80, 60, 8); g.stroke();
