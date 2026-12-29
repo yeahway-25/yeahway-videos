@@ -106,7 +106,7 @@ export function drawToon(g, look = {}, st = {}) {
     if (!L.wing && !(hold && hold.noDot)) { g.fillStyle = INK; g.beginPath(); g.ellipse(hx, hy, 15, 17, 0, 0, Math.PI * 2); g.fill(); }
     hands[side < 0 ? 'L' : 'R'] = [hx, hy];
   };
-  arm(-1, S.armL, S.holdL); if (!S.topR) arm(1, S.armR, S.holdR);
+  if (!S.noL) arm(-1, S.armL, S.holdL); if (!S.topR && !S.noR) arm(1, S.armR, S.holdR);
   if (S.clapFx && hands.L && hands.R) { const mx = (hands.L[0] + hands.R[0]) / 2, my = (hands.L[1] + hands.R[1]) / 2; g.strokeStyle = INK; g.lineWidth = 7; g.lineCap = 'round';
     [[-1, -0.6], [-1.15, 0.1], [-0.9, 0.75], [1, -0.6], [1.15, 0.1], [0.9, 0.75]].forEach(([dx, dy]) => { const ux = dx, uy = dy, l = Math.hypot(ux, uy); g.beginPath(); g.moveTo(mx + ux / l * 48, my + uy / l * 48); g.lineTo(mx + ux / l * 84, my + uy / l * 84); g.stroke(); }); }
 
@@ -270,6 +270,7 @@ function drawFace(g, L, S, hx, hy) {
   else if (m === 'sad') { g.beginPath(); g.moveTo(hx - 24, my + 12); g.quadraticCurveTo(hx, my - 4, hx + 24, my + 12); g.stroke(); }
   else if (m === 'tired' || m === 'dizzy') { g.beginPath(); g.moveTo(hx - 18, my + 6); g.lineTo(hx + 18, my + 6); g.stroke(); }
   else { g.beginPath(); g.moveTo(hx - 20, my + 2); g.quadraticCurveTo(hx, my + 14, hx + 20, my + 2); g.stroke(); }
+  if (S.rednose) { g.fillStyle = '#F0182D'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.arc(hx, ey + 26, 32, 0, 7); g.fill(); g.stroke(); g.fillStyle = 'rgba(255,255,255,.75)'; g.beginPath(); g.ellipse(hx - 10, ey + 14, 9, 6, -0.6, 0, 7); g.fill(); g.fillStyle = 'rgba(31,139,255,.75)'; g.beginPath(); g.ellipse(hx - 88, ey + 34, 24, 15, 0.3, 0, 7); g.fill(); g.fillStyle = 'rgba(34,197,94,.75)'; g.beginPath(); g.ellipse(hx + 84, ey + 50, 22, 14, -0.3, 0, 7); g.fill(); }
   if (L.extra.includes('mustache')) {
     g.fillStyle = L.mustacheCol || '#3A2A22'; g.strokeStyle = INK; g.lineWidth = 4;
     g.beginPath(); g.moveTo(hx, my - 18); g.bezierCurveTo(hx - 20, my - 32, hx - 60, my - 22, hx - 64, my - 2); g.bezierCurveTo(hx - 44, my - 8, hx - 20, my - 4, hx, my - 10);
@@ -298,6 +299,10 @@ function drawHat(g, L, hx, hy, r) {
     g.fillStyle = shadeOf(c, 0.7); g.beginPath(); g.roundRect(hx - r * 1.06, top + 52, r * 2.12, 30, 12); g.fill(); g.stroke();
     g.fillStyle = 'rgba(255,255,255,0.45)'; g.beginPath(); g.ellipse(hx - r * 0.35, top - 10, 34, 12, -0.4, 0, 7); g.fill();
     g.strokeStyle = INK; g.lineWidth = 4; [-1, 1].forEach((s2) => { g.beginPath(); g.moveTo(hx + s2 * r * 0.98, top + 80); g.quadraticCurveTo(hx + s2 * r * 0.9, hy + r * 0.8, hx + s2 * r * 0.3, hy + r * 0.95); g.stroke(); });
+  } else if (L.hat === 'beret') {                                // artist's beret, tilted, with white side hair
+    g.fillStyle = L.hairCol || '#FFFFFF'; [-1, 1].forEach((s2) => { g.beginPath(); [[0.98, -0.3, 30], [1.1, 0.0, 34], [1.0, 0.3, 28]].forEach(([a, b, q]) => { g.moveTo(hx + s2 * r * a + q, hy + r * b); g.arc(hx + s2 * r * a, hy + r * b, q, 0, 7); }); g.fill(); g.stroke(); });
+    g.fillStyle = c; g.save(); g.translate(hx + 14, top + 26); g.rotate(-0.12); g.beginPath(); g.moveTo(-r * 0.86, 26); g.bezierCurveTo(-r * 1.5, -10, -r * 0.9, -96, r * 0.1, -92); g.bezierCurveTo(r * 1.0, -90, r * 1.25, -20, r * 0.78, 30); g.quadraticCurveTo(0, -6, -r * 0.86, 26); g.closePath(); g.fill(); g.stroke();
+    g.lineWidth = 12; g.beginPath(); g.moveTo(r * 0.1, -92); g.lineTo(r * 0.16, -116); g.stroke(); g.fillStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.ellipse(-r * 0.45, -56, 40, 13, -0.4, 0, 7); g.fill(); g.restore();
   } else if (L.hat === 'quiff') {                                // slick gelled hair swoop (modern)
     g.beginPath(); g.moveTo(hx - r * 0.95, top + 70); g.bezierCurveTo(hx - r * 1.0, top - 30, hx - r * 0.2, top - 70, hx + r * 0.7, top - 58);
     g.bezierCurveTo(hx + r * 1.15, top - 50, hx + r * 1.05, top + 10, hx + r * 0.95, top + 70);

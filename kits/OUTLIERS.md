@@ -40,8 +40,10 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - OUTSMART: He Pretended Not To Know His Own Family (single rider line): USED Dec 28.
 - OUTSMART: He Barks At The Phone Company Every Day: phone robots that fail to understand you hand you to a human; many systems hang up instead, so verify first.
 - RUIN: He Sank His Brand-New Boat On Purpose: USED Dec 28.
+- RUIN: Grandpa Painted A Clown On His $2 Million Masterpiece: USED Dec 29.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2026-12-29 (1st run) | RUIN | $2 million oil painting | violet living room, garden, museum, wash garage | Grandpa and little Mia | nephew Rick, screams, picks the plastic gold clock instead | Rick washes 40 clown paintings, becomes the 41st clown | Grandpa Painted A Clown On His $2 Million Masterpiece 🤡 | https://www.youtube.com/shorts/rrXgKXw8ZM0 | -
 - 2026-12-28 (3rd run) | RUIN | brand-new $200 red sneakers | pizzeria, steep icy street, customer's hall | Leo, pizza delivery guy | Kyle, who sold him the sneakers, screams and faints, then slides down the hill | the screws scratch a customer's brand-new floor | He Drilled 40 Screws Into His Brand-New Sneakers 👟 | https://www.youtube.com/shorts/vATQ-L5r5ZU | -
 2026-12-28 2nd run | OUTSMART | 2-hour coaster queue | theme park, sunny | glasses dad with wife and two kids | Greg, ropes his family together, preaches | doubter disowns his own family | He Pretended Not To Know His Own Family 🎢 (https://www.youtube.com/shorts/GxBbgQCOiEk) | -
 2026-12-28 1st run | RUIN | brand-new red boat | harbour before and after a hurricane | Manny, fisherman | yacht owner next door, laughs | doubter copies it wrong (engine still in) | He Sank His Brand-New Boat On Purpose 🚤 (https://www.youtube.com/shorts/SqPfwm66bBk) | -

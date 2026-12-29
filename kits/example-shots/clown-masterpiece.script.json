@@ -1,0 +1,161 @@
+{
+ "title": "Grandpa Painted A Clown On His $2 Million Masterpiece",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: watercolor painted over varnished oil paintings washes off with a sponge; Mohammad Yousef Asefi hid figures in about 80 (RFE/RL, rferl.org/a/1098240.html) to 120+ (ASU News, 2024-10-14) museum oil paintings this way."
+ ],
+ "lines": [
+  {
+   "text": "Grandpa's painting a CLOWN...",
+   "speed": 1.1
+  },
+  {
+   "text": "on his two-million-dollar MASTERPIECE.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Nephew Rick? NOT taking it well.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "See, Grandpa's moving out,",
+   "speed": 1.15
+  },
+  {
+   "text": "so everybody gets ONE thing.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "And greedy Rick picks first.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "He called that painting in MARCH.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Now it's got a big red NOSE.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Rick rubs it. Nothing.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "\"It's GARBAGE!\"",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "So he grabs the giant gold clock.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Then little Mia picks...",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.32
+  },
+  {
+   "text": "the clown.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "\"Because YOU made it, Grandpa.\"",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.16,
+   "voice": "af_bella"
+  },
+  {
+   "text": "Grandpa hands her... a wet sponge.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "One wipe...",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.42
+  },
+  {
+   "text": "and the clown MELTS off.",
+   "speed": 1.03,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "The masterpiece? OIL paint, under varnish.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "The clown? Just watercolor on top.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "An artist really saved dozens of paintings this way.",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Rick sprints back. \"TRADE! TRADE!\"",
+   "speed": 1.17,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Sorry, Rick. ONE thing each.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Oh, and the gold clock? Plastic.",
+   "speed": 1.07,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Now Rick washes every clown painting in town.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "So far? FORTY clowns.",
+   "speed": 1.03,
+   "para": true,
+   "gap": 0.1
+  }
+ ]
+}
