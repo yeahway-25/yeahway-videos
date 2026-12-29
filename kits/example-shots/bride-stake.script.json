@@ -1,0 +1,177 @@
+{
+ "title": "The Bride Hammered A Stake Through Her Wedding Cake",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.45,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: bakers sharpen a wooden dowel and hammer it down through all tiers and cake boards into the base board when a stacked cake has to travel (sugargeekshow.com/cake-decorating-basics-stacking-cakes; bakers on cakecentral.com/forum/t/585293; cakeflix.com centre dowel Q&A)."
+ ],
+ "lines": [
+  {
+   "text": "This bride's hammering a STAKE...",
+   "speed": 1.1
+  },
+  {
+   "text": "through her own WEDDING cake.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Her mother-in-law? NOT okay.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Three days of baking!",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "And the wedding's on top of a MOUNTAIN.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "So Barbara buys a backup.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Three thousand dollars!",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "The baker says, don't DRIVE it stacked!",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "\"Just load it.\"",
+   "speed": 1.0,
+   "voice": "bf_emma",
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Two cakes. One terrible road.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Pothole!",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "The fancy cake does a little dance.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Hairpin turn!",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "There goes the top...",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and the middle...",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "right into Barbara's LAP.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "They open the doors.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "One pancake.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "One PERFECT cake.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "See, tiers just SIT on each other.",
+   "speed": 1.12
+  },
+  {
+   "text": "One bump, and they slide.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "The stake pins all four to the board.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Bakers really do this.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "The last wedding cake YOU ate...",
+   "speed": 1.04
+  },
+  {
+   "text": "might've had one in it, too.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "So the bride pulls out her stake,",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and one guest at table nine...",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "goes home early.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}

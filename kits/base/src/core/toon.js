@@ -53,6 +53,10 @@ export function drawToon(g, look = {}, st = {}) {
   const bx = 256, top = 330 + by, bot = 600 + by * 0.98, bw = 92;     // half width at the hips
   const hipY = bot - 26;
 
+  // ---- things worn on the back: bridal veil, vampire cape ----
+  const under = (p, c, a = 1) => { g.save(); g.globalAlpha = a; g.fillStyle = c; g.fill(p); g.restore(); g.strokeStyle = INK; g.lineWidth = 7; g.stroke(p); };
+  if (L.veil) { const p = new Path2D(), w = S.wind || 0, y0 = 60 + by; p.moveTo(160, y0); p.bezierCurveTo(40, y0 + 60, 60 - w * 40, 420 + by, 20 - w * 70, 700 + by * .6); p.quadraticCurveTo(130, 740 + by * .6, 256, 700 + by * .6); p.quadraticCurveTo(380, 740 + by * .6, 492 - w * 70, 700 + by * .6); p.bezierCurveTo(452 - w * 40, 420 + by, 472, y0 + 60, 352, y0); p.closePath(); under(p, '#DDEBFF', .92); }
+  if (L.cape) { const p = new Path2D(), k = S.capeUp || 0; p.moveTo(190, 330 + by); p.lineTo(90, 210 + by); p.lineTo(120, 400 + by); p.bezierCurveTo(60 - k * 90, 560 + by, 40 - k * 110, 760, 30 - k * 60, 930 - k * 120); [0, 1, 2, 3].forEach((i) => p.quadraticCurveTo(30 + i * 113 + 56, 880 - k * 120, 30 + (i + 1) * 113, 930 - (i === 3 ? k * 120 : 0))); p.bezierCurveTo(472 + k * 110, 760, 452 + k * 90, 560 + by, 392, 400 + by); p.lineTo(422, 210 + by); p.lineTo(322, 330 + by); p.closePath(); under(p, L.cape); }
   // ---- legs (behind the body) ----
   g.strokeStyle = L.legCol ? shadeOf(L.legCol, 0.92) : INK; g.lineWidth = L.legCol ? 22 : 15;
   const leg = (sx, side) => {
@@ -73,6 +77,7 @@ export function drawToon(g, look = {}, st = {}) {
   };
   leg(bx - 42, -1); leg(bx + 42, 1);
 
+  if (L.gown) { const p = new Path2D(), sw = (S.sway || 0) * 14; p.moveTo(bx - 84, bot - 110); if (sit) { p.bezierCurveTo(bx - 150, bot - 40, bx - 150, 960, bx - 140, 990); p.lineTo(bx + 140, 990); p.bezierCurveTo(bx + 150, 960, bx + 150, bot - 40, bx + 84, bot - 110); } else { p.bezierCurveTo(bx - 110, bot + 40, bx - 170 + sw, 900, bx - 196 + sw, 986); for (let i = 0; i < 4; i++) p.quadraticCurveTo(bx - 196 + sw + i * 98 + 49, 1012, bx - 196 + sw + (i + 1) * 98, 986); p.bezierCurveTo(bx + 170 + sw, 900, bx + 110, bot + 40, bx + 84, bot - 110); } p.closePath(); g.fillStyle = L.gown; g.fill(p); g.save(); g.clip(p); g.fillStyle = shadeOf(L.gown, .84); g.beginPath(); g.moveTo(bx + 60, bot - 60); g.lineTo(bx + 110, 1010); g.lineTo(bx + 240, 1010); g.lineTo(bx + 150, bot - 60); g.fill(); g.strokeStyle = shadeOf(L.gown, .78); g.lineWidth = 6; [-90, -20, 50].forEach((d) => { g.beginPath(); g.moveTo(bx + d * .4, bot); g.quadraticCurveTo(bx + d * .8, 850, bx + d * 1.4 + sw, 990); g.stroke(); }); g.restore(); g.strokeStyle = INK; g.lineWidth = LW; g.stroke(p); }
   // ---- body (a bean) ----
   const body = new Path2D();
   body.moveTo(bx - 58, top + 10);
@@ -123,6 +128,9 @@ export function drawToon(g, look = {}, st = {}) {
   g.strokeStyle = INK; g.lineWidth = LW + 1; g.stroke(head);
   drawFace(g, L, S, hx, hy);
   drawHat(g, L, hx, hy, r);
+  if (L.veil) { const top = hy - r * .97 - 14; g.fillStyle = '#FFD02E'; g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(hx - 80, top + 6); g.lineTo(hx - 88, top - 50); g.lineTo(hx - 46, top - 28); g.lineTo(hx, top - 74); g.lineTo(hx + 46, top - 28); g.lineTo(hx + 88, top - 50); g.lineTo(hx + 80, top + 6); g.quadraticCurveTo(hx, top - 24, hx - 80, top + 6); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#FF3D7F'; g.beginPath(); g.arc(hx, top - 36, 9, 0, 7); g.fill(); }
+  if (L.fangs) { g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 4; const y = hy + 74; [-1, 1].forEach((s) => { g.beginPath(); g.moveTo(hx + s * 20 - 9, y); g.lineTo(hx + s * 20 + 9, y); g.lineTo(hx + s * 20, y + 26); g.closePath(); g.fill(); g.stroke(); }); }
+  if (S.icing) { const k = S.icing; g.fillStyle = S.icingCol || '#2F6BFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.moveTo(hx - r * 1.08, hy - r * .35); g.bezierCurveTo(hx - r * 1.1, hy - r * 1.5, hx + r * 1.1, hy - r * 1.5, hx + r * 1.08, hy - r * .35); [[.8, .5], [.45, .05], [.1, .3], [-.3, .02], [-.7, .42]].forEach(([a, d]) => { g.quadraticCurveTo(hx + r * (a + .13), hy - r * .5 + r * d * k * 2, hx + r * a, hy - r * .5 + r * d * k * 1.4); g.quadraticCurveTo(hx + r * (a - .1), hy - r * .8, hx + r * (a - .2), hy - r * .55); }); g.closePath(); g.fill(); g.stroke(); }
   g.restore();
   if (S.topR) arm(1, S.armR, S.holdR);
   g.restore();
@@ -287,6 +295,8 @@ function drawHat(g, L, hx, hy, r) {
   const c = L.hatCol || '#7A5236', top = hy - r * 0.97;
   g.strokeStyle = INK; g.lineWidth = LW; g.fillStyle = c;
   const band = (y, w, col) => { g.fillStyle = col; g.fillRect(hx - w, y - 12, w * 2, 24); g.strokeRect(hx - w, y - 12, w * 2, 24); };
+  if (L.veil) { g.save(); g.fillStyle = '#FFD02E'; g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(hx - 80, top + 6); g.lineTo(hx - 88, top - 60); g.lineTo(hx - 46, top - 34); g.lineTo(hx, top - 88); g.lineTo(hx + 46, top - 34); g.lineTo(hx + 88, top - 60); g.lineTo(hx + 80, top + 6); g.quadraticCurveTo(hx, top - 24, hx - 80, top + 6); g.closePath(); g.restore(); }
+  if (L.hat === 'widow') { g.beginPath(); g.moveTo(hx - r * 1.03, hy - r * .1); g.bezierCurveTo(hx - r * 1.1, top - 34, hx + r * 1.1, top - 34, hx + r * 1.03, hy - r * .1); g.quadraticCurveTo(hx + r * .8, hy - r * .74, hx + r * .3, hy - r * .74); g.lineTo(hx, hy - r * .34); g.lineTo(hx - r * .3, hy - r * .74); g.quadraticCurveTo(hx - r * .8, hy - r * .74, hx - r * 1.03, hy - r * .1); g.closePath(); g.fill(); g.stroke(); return; }
   if (L.hat === 'toque') { g.beginPath(); g.moveTo(hx - r * 0.72, top + 34); g.lineTo(hx - r * 0.76, top - 40); g.bezierCurveTo(hx - r * 1.35, top - 60, hx - r * 1.05, top - 150, hx - r * 0.5, top - 118); g.bezierCurveTo(hx - r * 0.3, top - 175, hx + r * 0.3, top - 175, hx + r * 0.5, top - 118); g.bezierCurveTo(hx + r * 1.05, top - 150, hx + r * 1.35, top - 60, hx + r * 0.76, top - 40); g.lineTo(hx + r * 0.72, top + 34); g.quadraticCurveTo(hx, top + 4, hx - r * 0.72, top + 34); g.closePath(); g.fill(); g.stroke(); g.lineWidth = 6; [-30, 30].forEach((d) => { g.beginPath(); g.moveTo(hx + d, top - 30); g.lineTo(hx + d * 1.1, top - 80); g.stroke(); });
   } else if (L.hat === 'bob') {                                          // modern bob haircut (fringe + side locks to the chin)
     g.beginPath(); g.moveTo(hx - r * 1.12, hy + r * 0.62); g.bezierCurveTo(hx - r * 1.34, hy - r * 0.5, hx - r * 0.95, top - 44, hx, top - 40); g.bezierCurveTo(hx + r * 0.95, top - 44, hx + r * 1.34, hy - r * 0.5, hx + r * 1.12, hy + r * 0.62);
