@@ -1,0 +1,186 @@
+{
+ "title": "She Wore Her Entire Suitcase Onto The Plane",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.22,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: airlines weigh the bag, not the clothes you wear. A Scottish dad put on 15 shirts at Nice airport in July 2019 to get an 8 kg overweight bag under the limit (NPR, July 8 2019, npr.org/transcripts/739416323; The Connexion; HuffPost UK). Some airlines refuse: British Airways turned away a man in about 10 layers in January 2018 (Fortune)."
+ ],
+ "lines": [
+  {
+   "text": "This girl's wearing her ENTIRE suitcase...",
+   "speed": 1.1
+  },
+  {
+   "text": "onto a PLANE.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "That's fifteen sweaters.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Her ticket cost forty bucks.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Her BAG? NINETY.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "It weighs fifteen kilos,",
+   "speed": 1.14
+  },
+  {
+   "text": "and the limit's seven.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Preston just pays his, howling.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "\"Just PAY it, peasant!\"",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "So... she puts a sweater on.",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Fourteen kilos.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Twelve.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Ten! Nine! Eight!",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Seven point ONE.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "\"That's still ninety bucks.\"",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "So the socks... go on her EARS.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "SEVEN!",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "'Cause they weigh your BAG.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "Nobody weighs YOU.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "One tiny problem. The door.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Okay, everybody... PUSH!",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Then it all goes right back in the bag.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Same bag. Same fifteen kilos.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Yes, a real dad did this. Fifteen shirts.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Subscribe. It weighs nothing.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Then the air conditioning kicks in.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Preston's FROZEN. \"Can I borrow a sweater?\"",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Sure!",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.15
+  },
+  {
+   "text": "Ninety bucks.",
+   "voice": "af_bella",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}
