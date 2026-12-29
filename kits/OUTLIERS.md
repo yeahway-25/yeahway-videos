@@ -13,10 +13,15 @@ Read from the scripts, the logs and refs/sheet-pools and sheet-bike. Two hits ca
 | The end | the doubter copies the act | a question tacked on |
 Both: tall-tale 3D, an everyday modern place, one hero, one doubter, one prop in a strong colour, 40-42 s, about 131 words, 28 shots, title = who + did what + to which nice thing, as a plain statement (not "Why Did She").
 
-## The two formats
+## The three formats
 **RUIN** (pools, bike): someone wrecks their own nice thing on purpose, and later it is the only one that survives.
 Checklist, all six needed: 1) a nice thing viewers own or want; 2) the act looks like ruining it and reads in a silent still; 3) a common problem is coming; 4) the trick is REAL (2 sources) and is said in one sentence; 5) the payoff is one side-by-side picture; 6) the doubter ends up doing it too, or wishing they had.
 **OUTSMART** (test-drive 13,437 views and 100% viewed; exam answers 3,988 and 86%): someone calmly repeats a weird act to beat a system everyone finds annoying (prices, queues, bosses, airlines). Real mechanism, a counter that climbs, one last-second flip. It wins views but few subscribers so far (test-drive: 1), so it is the smaller share, and it should end by giving the viewer the trick to use.
+
+**GOODBYE** (added Dec 29; "They Finally Fired Monday", Dec 27: 7 of the roughly 20 subscribers gained between Dec 24 and Dec 29, count from the channel owner, views not read yet): an everyday thing everyone has feelings about becomes a character, people finally get rid of it, and the wish goes wrong step by step until they want it back.
+Checklist, all six needed: 1) everyone knows the thing and has an opinion on it; 2) it is a likeable character with a face, and frame 0 shows it being got rid of; 3) it starts as a dream come true; 4) then a chain of at least four consequences, each bigger, funnier and different, each following logically from the last; 5) the thing turns out to have been doing a job nobody noticed; 6) it comes back on its own terms, and the last joke lands in the viewer's own day.
+Look: inside-out flat 2D like Monday (`kits/inside-out/days.js`, `example-shots/fired-monday.*`), or tall-tale when the thing works better in 3D. 34-42 s. Never another weekday, never another firing, never the title pattern "They Finally Fired X", and a different way to get rid of it each time (banned, outvoted, dumped, evicted, retired, returned to the shop).
+One Short proves little, and Monday had a subscribe line, so keep alternating SUBLINE inside this format as well.
 
 ## Not repetitive (viewer feedback, Dec 24)
 Keep the engine, change everything you can see. Against the last 6 Shorts, a new one needs a different: nice thing, place, weather or time of day, hero (age, job, look), problem, and title wording. Also rotate the doubter (a neighbour, a spouse, a boss, a shop clerk, the hero's own kid, a whole street, a silent rival), how they doubt (laughs, panics, bets, calls someone, tries to stop it, says nothing) and the ending. No grandma with a pool, no bikes, no "Why Did/Does She/He" titles, no viral-phone-post beat.
@@ -26,12 +31,17 @@ Keep the engine, change everything you can see. Against the last 6 Shorts, a new
 |---|---|
 | 1st | RUIN |
 | 2nd | OUTSMART |
-| 3rd | RUIN |
-kits/VARIETY.md's other shapes are paused. Bring one back only when Studio shows a Short of that shape with 3x the channel median views, or at least 1.5 subscribers per 1,000 views on 2,000+ views. When a RUIN or OUTSMART Short does that, make the next two in the same format (a new story, never a copy).
+| 3rd | GOODBYE (since Dec 30; was RUIN) |
+kits/VARIETY.md's other shapes are paused. Bring one back only when Studio shows a Short of that shape with 3x the channel median views, or at least 1.5 subscribers per 1,000 views on 2,000+ views. COUNT came back early, as GOODBYE, because Monday brought subscribers. When a Short of any live format does that, make the next two in the same format (a new story, never a copy).
 GO-LIVE TIME CHANGED: the Dec 28-29 Shorts went public at 4:30-9:45 am, those from Dec 30 at 5, 7 and 9 pm Toronto. Count age from the go-live time, and compare the morning and evening groups separately, so that a change in views is not credited to the format when it may be the hour.
 Judge after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
 
 ## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
+- GOODBYE: Everyone Voted To Ban Bedtime: a sleepy pillow character carried out of town; night one is a party, by night four pilots, teachers and dogs are falling over.
+- GOODBYE: The World Evicted All The Spiders: a polite spider with eight suitcases; then the flies arrive (spiders eat a huge mass of insects each year; verify with 2 sources).
+- GOODBYE: She Broke Up With Boredom: a grey, slow roommate moves out; nobody daydreams, so nobody has an idea again.
+- GOODBYE: They Cancelled Rain For The Weekend: a little cloud handed its coat; then every weekend, then every day.
+- GOODBYE: He Gave Pain The Year Off: a nagging red character sent on holiday; he stops noticing hot pans and a stone in his shoe (pain protects us; keep it light, no gore).
 - RUIN: He Drilled 40 Screws Into His Brand-New Sneakers: USED Dec 28.
 - RUIN: She Painted Her $900 Suitcase Like A Slice Of Pizza: 200 black suitcases on the belt, someone grabs the wrong one, hers is seen from across the airport.
 - RUIN: She Let 100 Goats Eat Her Whole Garden: wildfire, a brown bare ring round one untouched house (goats as fire breaks are used in the US West).
