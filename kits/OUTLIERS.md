@@ -28,6 +28,7 @@ Keep the engine, change everything you can see. Against the last 6 Shorts, a new
 | 2nd | OUTSMART |
 | 3rd | RUIN |
 kits/VARIETY.md's other shapes are paused. Bring one back only when Studio shows a Short of that shape with 3x the channel median views, or at least 1.5 subscribers per 1,000 views on 2,000+ views. When a RUIN or OUTSMART Short does that, make the next two in the same format (a new story, never a copy).
+GO-LIVE TIME CHANGED: the Dec 28-29 Shorts went public at 4:30-9:45 am, those from Dec 30 at 5, 7 and 9 pm Toronto. Count age from the go-live time, and compare the morning and evening groups separately, so that a change in views is not credited to the format when it may be the hour.
 Judge after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
 
 ## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
