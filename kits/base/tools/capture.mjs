@@ -63,6 +63,7 @@ async function openPage(port) {
     const st = await ev('window.OP ? (OP.bootError ? "ERR:" + OP.bootError : OP.ready) : false').catch(() => false);
     if (st === true) break;
     if (typeof st === 'string') throw new Error('boot failed: ' + st + '\n' + logs.join('\n'));
+    if (logs.length && i > 30) throw new Error("boot stuck " + logs.join("\n"));
     if (i > 1200) throw new Error('boot timeout\n' + logs.join('\n'));
     await sleep(100);
   }

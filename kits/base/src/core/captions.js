@@ -49,5 +49,5 @@ export function captionText(text, x = 540, y = CAP.y, sc = 1, hi = -1) {
 export function drawCaption(t) {
   const c = caps.find((c) => t >= c.s && t < c.e); if (!c) return;
   let hi = 0; c.words.forEach((w, i) => { if (t >= w.s - 0.03) hi = i; });
-  const lt = t - c.s; captionText(c.words.map((w) => w.w), 540, CAP.y, lt < 0.1 ? lerp(0.88, 1, eob(seg(lt, 0, 0.1))) : 1, hi);
+  const lt = t - c.s; captionText(c.words.map((w) => w.w), 540, (window.CAPY && window.CAPY(t)) || CAP.y, lt < 0.1 ? lerp(0.88, 1, eob(seg(lt, 0, 0.1))) : 1, hi);
 }

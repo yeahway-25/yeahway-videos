@@ -1,0 +1,196 @@
+{
+ "title": "She Dumps Her Internet Every Single Year",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.8,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: asking to cancel sends the call to a retention team that can offer discounts; have a real competing offer (popsci.com/negotiate-cable-bill, pcworld.com/article/2835433). Loyal customers often pay more than new ones (citizensadvice.org.uk, Exploring the loyalty penalty in the broadband market; which.co.uk)."
+ ],
+ "lines": [
+  {
+   "text": "She's DUMPING her internet...",
+   "speed": 1.139
+  },
+  {
+   "text": "in a RESTAURANT.",
+   "speed": 1.139,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Every single YEAR.",
+   "speed": 1.087,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "They met at forty bucks a month.",
+   "speed": 1.159,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Every year, he gets comfortable.",
+   "speed": 1.087,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Fifty-five. Seventy. NINETY.",
+   "speed": 1.201,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Same SPEED.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Doug's horrified.",
+   "speed": 1.159,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "\"Twelve years with MINE! Loyalty pays off!\"",
+   "speed": 1.201,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Doug pays one-ten.",
+   "speed": 1.118,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Loyalty just PAYS.",
+   "speed": 1.035,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "So... three magic words.",
+   "speed": 1.139,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "\"Cancel my service.\"",
+   "speed": 1.014,
+   "para": true,
+   "gap": 0.18,
+   "voice": "af_bella"
+  },
+  {
+   "text": "That gets you the team",
+   "speed": 1.242
+  },
+  {
+   "text": "that's PAID to make you stay.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Suddenly, flowers.",
+   "speed": 1.097,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "\"Seventy!\"",
+   "speed": 1.139,
+   "para": true,
+   "gap": 0.1,
+   "voice": "bm_fable"
+  },
+  {
+   "text": "\"Fifty-five!\"",
+   "speed": 1.139,
+   "para": true,
+   "gap": 0.14,
+   "voice": "bm_fable"
+  },
+  {
+   "text": "But this year... he shrugs.",
+   "speed": 1.087,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "\"Fine. Go.\"",
+   "speed": 0.983,
+   "para": true,
+   "gap": 0.5,
+   "voice": "bm_fable"
+  },
+  {
+   "text": "So she opens her purse...",
+   "speed": 1.076,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "and pulls out the OTHER guy.",
+   "speed": 1.097,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "New customers pay FORTY.",
+   "speed": 1.159,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "\"FORTY! I can do forty!\"",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.16,
+   "voice": "bm_fable"
+  },
+  {
+   "text": "Same internet.",
+   "speed": 1.159,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "Forty... and one-ten.",
+   "speed": 1.097,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Don't bluff. Bring a REAL offer.",
+   "speed": 1.159,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "So Doug tried it on his boss.",
+   "speed": 1.159,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "\"Give me a raise, or I'm LEAVING!\"",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.42
+  },
+  {
+   "text": "\"Okay.\"",
+   "speed": 0.952,
+   "para": true,
+   "gap": 0.3,
+   "voice": "af_bella"
+  }
+ ]
+}
