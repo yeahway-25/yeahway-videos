@@ -55,9 +55,12 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - OUTSMART: She Wore Her Entire Suitcase Onto The Plane: USED Dec 29.
 - OUTSMART: She Sawed The Legs Off Every Chair At Work: sit-down meetings ran 34% longer than stand-up ones with no better decisions (Univ. of Missouri, Bluedorn 1999). Premise 9/6/6/8: keep the numbers fair and find a one-picture payoff.
 - RUIN: The Bride Hammered A Stake Through Her Wedding Cake: USED Dec 29.
+- RUIN: She Sawed Her Dream Couch In Half: USED Dec 30.
+- RUIN: He Stabbed A Hole In His Own Ceiling: a water-filled bulge, one small hole over a bucket stops the whole ceiling falling (verify with 2 sources; power off, keep clear). Premise 7/7/8/8.
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2026-12-30 (1st run, live 5 pm) | RUIN | dream yellow couch bought that morning | teal street, turning staircase, elevator, top flat | couch doctor in a red headscarf | new neighbor Carl, screams, bets a month's rent on his own blue couch | Carl lives on floor three and a half | She Sawed Her Dream Couch In Half 🛋️ | https://www.youtube.com/shorts/PwPbeHikYIU | -
 - 2026-12-29 (3rd run) | RUIN | four-tier pink wedding cake | kitchen, bakery, mountain road, van, sunset terrace | the bride | mother-in-law Barbara, screams, buys a $3,000 backup | a vampire guest sees the stake and leaves as a bat | The Bride Hammered A Stake Through Her Wedding Cake 🎂 | https://www.youtube.com/shorts/LX0Xr0tSQgE | -
 - 2026-12-29 (2nd run) | OUTSMART | $90 bag fee on a $40 ticket | airport gate, plane door, cabin | red-haired girl in 15 sweaters | Preston, pays and mocks | he freezes and has to buy a sweater for $90 | She Wore Her Entire Suitcase Onto The Plane ✈️ | https://www.youtube.com/shorts/-a-D_IvgPlQ | -
 - 2026-12-29 (1st run) | RUIN | $2 million oil painting | violet living room, garden, museum, wash garage | Grandpa and little Mia | nephew Rick, screams, picks the plastic gold clock instead | Rick washes 40 clown paintings, becomes the 41st clown | Grandpa Painted A Clown On His $2 Million Masterpiece 🤡 | https://www.youtube.com/shorts/rrXgKXw8ZM0 | -

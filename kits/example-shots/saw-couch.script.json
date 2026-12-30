@@ -1,0 +1,167 @@
+{
+ "title": "She Sawed Her Dream Couch In Half",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.2,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: couch doctors lift the upholstery, take apart or cut the wooden frame, and rejoin the cuts with steel mending plates and wood screws (6sqft.com New Yorker Spotlight, Sal Giangrande; apartmenttherapy.com New York Couch Doctor; weekendamerica Dr. Sofa)."
+ ],
+ "lines": [
+  {
+   "text": "She's SAWING her dream couch in half!",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "She bought it THIS morning.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Her new neighbor Carl has the SAME couch, in blue.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And he bets her a month's rent...",
+   "speed": 1.1
+  },
+  {
+   "text": "HIS goes up in ONE piece.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "First floor? Easy.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Second floor? Sweaty.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Third floor...",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "CRUNCH.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "It won't go up. It won't go down.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "And Carl's on the wrong side of it.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "The neighbors are climbing OVER him.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Meanwhile... ding!",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "The elevator's tiny.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "But HALF a couch?",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Fits perfectly. Twice.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "\"Enjoy your two broken HALVES!\"",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16,
+   "voice": "bm_george"
+  },
+  {
+   "text": "Except upstairs...",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "there's ONE perfect couch.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "Under the fabric, it's just a wooden frame.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "You open the seams, saw the wood,",
+   "speed": 1.14
+  },
+  {
+   "text": "and screw it back with steel plates.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "It's a real job. Couch doctor.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "And Carl just bet against one.",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "Subscribe... it fits through any door.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "And Carl? He lives on floor three and a HALF.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}
