@@ -37,6 +37,8 @@ GO-LIVE TIME CHANGED: the Dec 28-29 Shorts went public at 4:30-9:45 am, those fr
 Judge after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
 
 ## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
+- GOODBYE: They Flushed Embarrassment Down The Toilet: USED Dec 30.
+- GOODBYE: They Returned Gravity To The Store: he comes back if he may drop your phone on your face in bed. Premise 7/6/7/6: keep it one family, start the floating when the receipt prints.
 - GOODBYE: Everyone Voted To Ban Bedtime: a sleepy pillow character carried out of town; night one is a party, by night four pilots, teachers and dogs are falling over.
 - GOODBYE: The World Evicted All The Spiders: a polite spider with eight suitcases; then the flies arrive (spiders eat a huge mass of insects each year; verify with 2 sources).
 - GOODBYE: She Broke Up With Boredom: a grey, slow roommate moves out; nobody daydreams, so nobody has an idea again.
@@ -62,6 +64,7 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2026-12-30 (3rd run, live 9 pm) | GOODBYE | embarrassment, flushed down the toilet | bathroom, bus, office, dentist, file room, bedroom at 3 a.m. | Embarrassment, a paper-bag guy; 'you' with a blue bun | everybody cheers, then begs | he works nights now, 'See you at three.' | They Flushed Embarrassment Down The Toilet 🚽 | https://www.youtube.com/shorts/wDt2nZgntM0 | -
 - 2026-12-30 (2nd run, live 7 pm) | OUTSMART | internet bill that creeps from $40 to $90 | night restaurant, call room, twin porches, office | Nina, and a crying WiFi router as her ex | Doug, 12 loyal years, pays $110 | Doug tries it on his boss, who says okay | She Dumps Her Internet Every Single Year 💔 | https://www.youtube.com/shorts/0vcNbMj6giQ | -
 - 2026-12-30 (1st run, live 5 pm) | RUIN | dream yellow couch bought that morning | teal street, turning staircase, elevator, top flat | couch doctor in a red headscarf | new neighbor Carl, screams, bets a month's rent on his own blue couch | Carl lives on floor three and a half | She Sawed Her Dream Couch In Half 🛋️ | https://www.youtube.com/shorts/PwPbeHikYIU | -
 - 2026-12-29 (3rd run) | RUIN | four-tier pink wedding cake | kitchen, bakery, mountain road, van, sunset terrace | the bride | mother-in-law Barbara, screams, buys a $3,000 backup | a vampire guest sees the stake and leaves as a bat | The Bride Hammered A Stake Through Her Wedding Cake 🎂 | https://www.youtube.com/shorts/LX0Xr0tSQgE | -
