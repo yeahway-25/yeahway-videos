@@ -284,6 +284,21 @@ def scrape(d=0.6, **_):
 FX.update(drill=drill, click=click, scrape=scrape)
 LEVEL.update(drill=-20, click=-11, scrape=-12)
 
+def _sour(f, d, g=1.0):
+    t = tt(d); x = sum(np.sin(2 * np.pi * f * k * m * t) / k ** 1.3 for k in range(1, 6) for m in (1.0, 1.017)); return (x + 0.25 * bp(noise(d), 800, 2500) * np.exp(-t * 60)) * np.exp(-t * 4.2) * np.minimum(1, t / 0.004) * g
+def _seq(notes, d):
+    x = np.zeros(int(d * SR))
+    for at, f, l in notes:
+        i = int(at * SR); s = _sour(f, l)[:max(0, len(x) - i)]; x[i:i + len(s)] += s
+    return x
+def plonk(d=0.8, **_): return _seq([(0, f * k, d) for f, k in ((196, 1), (208, 1.01), (277, .985), (370, 1.02))], d)
+def jangle(d=1.2, **_):   # a piano being carried: loose notes on every step
+    fs = [262, 175, 330, 233, 415, 156, 294, 370]; return _seq([(i * 0.17, fs[i % 8] * (1 + .02 * (i % 3 - 1)), .5) for i in range(int(d / 0.17))], d)
+def badelise(d=2.4, **_): # the first bars of Fuer Elise (1810) on an untuned piano
+    fs = [659, 622, 659, 610, 659, 494, 600, 523, 432]; return _seq([(i * 0.19, f, .55) for i, f in enumerate(fs)] + [(8 * .19, 110, .8), (9.5 * .19, 233, .8), (9.5 * .19, 247, .8)], d)
+FX.update(plonk=plonk, jangle=jangle, badelise=badelise)
+LEVEL.update(plonk=-9, jangle=-12, badelise=-6)
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a

@@ -1,0 +1,158 @@
+{
+ "title": "He Cheered While Thieves Stole His Piano",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.3,
+ "gap": 0.2,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick: people expect a hidden catch when something is free or too cheap ('phantom costs', Vonasch et al.): scientificamerican.com/article/phantom-costs-explain-why-some-deals-seem-too-good-to-be-true, 1news.co.nz/2024/10/09. Old pianos are hard to give away and cost money to remove: angi.com/articles/how-to-dispose-of-piano.htm, nextavenue.org/when-a-piano-is-no-longer-grand."
+ ],
+ "lines": [
+  {
+   "text": "This guy's CHEERING...",
+   "speed": 1.15
+  },
+  {
+   "text": "while two thieves steal his PIANO.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "The piano came with the house.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "Eighty-eight keys. ALL of them wrong.",
+   "speed": 1.13,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "The dump wants FOUR hundred bucks.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "So he puts out a sign. FREE.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Week one? A RACCOON moves in.",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Week two? People leave him THEIR junk.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Denise, next door:",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.06
+  },
+  {
+   "text": "\"You couldn't PAY someone to take that!\"",
+   "speed": 1.15,
+   "para": true,
+   "gap": 0.2,
+   "voice": "af_bella"
+  },
+  {
+   "text": "So he changes ONE thing. The SIGN.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "Nine hundred dollars.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Same piano. Same raccoon.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "STOLEN by midnight.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "Because FREE says... what's WRONG with it?",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "Nine hundred says... TREASURE.",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "So if nobody wants your free stuff, put a PRICE on it.",
+   "speed": 1.17,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Subscribe. It's free.",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.36
+  },
+  {
+   "text": "FINE. Nine hundred.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "Next morning, Denise runs over.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "\"Look what I got! HALF price! From two men in masks!\"",
+   "speed": 1.2,
+   "para": true,
+   "gap": 0.2,
+   "voice": "af_bella"
+  },
+  {
+   "text": "Now she practices. At SIX a.m.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.6
+  },
+  {
+   "text": "So tonight... he's got a NEW sign.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Twelve HUNDRED.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}

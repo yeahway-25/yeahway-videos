@@ -255,6 +255,7 @@ function drawFace(g, L, S, hx, hy) {
     g.beginPath(); g.moveTo(hx + s * (ex - 26), y + tilt * 0.5); g.quadraticCurveTo(hx + s * ex, y - 7, hx + s * (ex + 26), y - tilt * 0.5);
     g.stroke();
   });
+  if (L.extra.includes('mask')) { g.save(); g.fillStyle = INK; g.beginPath(); g.moveTo(hx - 134, ey - 30); g.quadraticCurveTo(hx, ey - 52, hx + 134, ey - 30); g.lineTo(hx + 134, ey + 24); g.quadraticCurveTo(hx + 60, ey + 52, hx, ey + 26); g.quadraticCurveTo(hx - 60, ey + 52, hx - 134, ey + 24); g.closePath(); g.fill(); g.fillStyle = '#FFFFFF'; [-1, 1].forEach((s) => { g.beginPath(); g.ellipse(hx + s * ex, ey, 31, 30, 0, 0, 7); g.fill(); }); g.restore(); }
   eye(g, hx - ex, ey, S, -1, L); eye(g, hx + ex, ey, S, 1, L);
   if (L.extra.includes('glasses')) { g.strokeStyle = INK; g.lineWidth = 5; [-1, 1].forEach((s) => { g.beginPath(); g.arc(hx + s * ex, ey, 30, 0, 7); g.stroke(); }); g.beginPath(); g.moveTo(hx - 16, ey - 4); g.lineTo(hx + 16, ey - 4); g.stroke(); }
   if (L.extra.includes('monocle')) { g.strokeStyle = '#C9A13B'; g.lineWidth = 5; g.beginPath(); g.arc(hx + ex, ey, 30, 0, 7); g.stroke(); g.beginPath(); g.moveTo(hx + ex + 22, ey + 22); g.quadraticCurveTo(hx + ex + 40, ey + 90, hx + ex + 10, ey + 140); g.stroke(); }
@@ -353,6 +354,9 @@ function drawHat(g, L, hx, hy, r) {
     g.beginPath(); g.ellipse(hx, top + 24, r * 1.0, 20, 0, 0, 7); g.fill(); g.stroke();
     g.beginPath(); g.roundRect(hx - r * 0.6, top - 140, r * 1.2, 164, 8); g.fill(); g.stroke();
     band(top - 4, r * 0.6, L.band || '#B5372E');
+  } else if (L.hat === 'nightcap') {                            // long floppy sleeping cap with a pompom
+    const c = L.hatCol || '#7A3FF2'; g.fillStyle = c; g.strokeStyle = INK; g.lineWidth = LW; g.beginPath(); g.moveTo(hx - r * .92, hy - r * .42); g.bezierCurveTo(hx - r * .8, hy - r * 1.5, hx + r * .3, hy - r * 1.75, hx + r * 1.0, hy - r * 1.05); g.bezierCurveTo(hx + r * 1.5, hy - r * .6, hx + r * 1.42, hy - r * .1, hx + r * 1.38, hy + r * .02); g.bezierCurveTo(hx + r * 1.25, hy - r * .25, hx + r * 1.15, hy - r * .5, hx + r * .92, hy - r * .42); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = L.band || '#FFFFFF'; g.beginPath(); g.roundRect(hx - r * 1.0, hy - r * .62, r * 2.0, r * .3, 20); g.fill(); g.stroke(); g.beginPath(); g.arc(hx + r * 1.38, hy + r * .1, r * .17, 0, 7); g.fill(); g.stroke();
   } else if (L.hat === 'captain') {                              // yacht captain cap: puffy white top, dark band, gold anchor badge, black peak
     g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(hx - r * 0.86, top + 36); g.bezierCurveTo(hx - r * 1.35, top - 40, hx - r * 0.7, top - 84, hx, top - 80); g.bezierCurveTo(hx + r * 0.7, top - 84, hx + r * 1.35, top - 40, hx + r * 0.86, top + 36); g.closePath(); g.fill(); g.stroke();
     g.fillStyle = c; g.beginPath(); g.moveTo(hx - r * 0.88, top + 14); g.quadraticCurveTo(hx, top - 16, hx + r * 0.88, top + 14); g.lineTo(hx + r * 0.9, top + 56); g.quadraticCurveTo(hx, top + 26, hx - r * 0.9, top + 56); g.closePath(); g.fill(); g.stroke();

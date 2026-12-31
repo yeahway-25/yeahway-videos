@@ -51,6 +51,7 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - OUTSMART: He Picked The Worst Flight Every Single Time: full flights, airlines pay volunteers to give up a seat.
 - OUTSMART: She Put The Same Sofa In Her Online Cart For 30 Days: sale prices and cart reminders, with a price counter.
 - OUTSMART: He Pretended Not To Know His Own Family (single rider line): USED Dec 28.
+- OUTSMART: He Cheered While Thieves Stole His Piano (free says junk, a price says treasure): USED Dec 31.
 - OUTSMART: He Barks At The Phone Company Every Day: phone robots that fail to understand you hand you to a human; many systems hang up instead, so verify first.
 - RUIN: He Sank His Brand-New Boat On Purpose: USED Dec 28.
 - RUIN: Grandpa Painted A Clown On His $2 Million Masterpiece: USED Dec 29.
@@ -66,6 +67,7 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2026-12-31 (2nd run, live 7 pm) | OUTSMART | an old piano nobody takes, $400 at the dump | twilight and day lawn, dump, two living rooms, bedroom | Otis, purple nightcap | Denise next door, laughs, then buys it from the thieves | she practices at 6 a.m., so he puts up a $1,200 sign at her house | He Cheered While Thieves Stole His Piano 🎹 | https://www.youtube.com/shorts/3mnwCL5iQkQ | -
 - 2026-12-31 (1st run, live 5 pm) | RUIN | new $58,000 green truck | beach by day, sunset road, sea | Gus, ginger-bearded beach guy | Brenda in a $90,000 SUV, laughs, then refuses his help | the ocean takes her SUV, 'Technically... it's a boat now.' | He Flattened All 4 Tires On His New Truck 🛻 | https://www.youtube.com/shorts/fQiPIxs3Z3Q | -
 - 2026-12-30 (3rd run, live 9 pm) | GOODBYE | embarrassment, flushed down the toilet | bathroom, bus, office, dentist, file room, bedroom at 3 a.m. | Embarrassment, a paper-bag guy; 'you' with a blue bun | everybody cheers, then begs | he works nights now, 'See you at three.' | They Flushed Embarrassment Down The Toilet 🚽 | https://www.youtube.com/shorts/wDt2nZgntM0 | -
 - 2026-12-30 (2nd run, live 7 pm) | OUTSMART | internet bill that creeps from $40 to $90 | night restaurant, call room, twin porches, office | Nina, and a crying WiFi router as her ex | Doug, 12 loyal years, pays $110 | Doug tries it on his boss, who says okay | She Dumps Her Internet Every Single Year 💔 | https://www.youtube.com/shorts/0vcNbMj6giQ | -
