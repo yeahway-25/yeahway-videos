@@ -60,10 +60,13 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - RUIN: She Sawed Her Dream Couch In Half: USED Dec 30.
 - OUTSMART: She Dumps Her Internet Every Single Year: USED Dec 30.
 - OUTSMART: He Left A Giant Gap In Traffic Every Day: one car with a big gap soaks up stop-and-go waves (verify with 2 sources). Premise 7/6/9/8: show cars merging in and him calmly reopening the gap.
+- RUIN: He Flattened All 4 Tires On His New Truck: USED Dec 31.
+- RUIN: She Gave Her Show Horse Zebra Stripes: horseflies struggle to land on stripes (studies on horses and cows). Premise 6/7/6/9: make it a stand-perfectly-still contest, not a race.
 - RUIN: He Stabbed A Hole In His Own Ceiling: a water-filled bulge, one small hole over a bucket stops the whole ceiling falling (verify with 2 sources; power off, keep clear). Premise 7/7/8/8.
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2026-12-31 (1st run, live 5 pm) | RUIN | new $58,000 green truck | beach by day, sunset road, sea | Gus, ginger-bearded beach guy | Brenda in a $90,000 SUV, laughs, then refuses his help | the ocean takes her SUV, 'Technically... it's a boat now.' | He Flattened All 4 Tires On His New Truck 🛻 | https://www.youtube.com/shorts/fQiPIxs3Z3Q | -
 - 2026-12-30 (3rd run, live 9 pm) | GOODBYE | embarrassment, flushed down the toilet | bathroom, bus, office, dentist, file room, bedroom at 3 a.m. | Embarrassment, a paper-bag guy; 'you' with a blue bun | everybody cheers, then begs | he works nights now, 'See you at three.' | They Flushed Embarrassment Down The Toilet 🚽 | https://www.youtube.com/shorts/wDt2nZgntM0 | -
 - 2026-12-30 (2nd run, live 7 pm) | OUTSMART | internet bill that creeps from $40 to $90 | night restaurant, call room, twin porches, office | Nina, and a crying WiFi router as her ex | Doug, 12 loyal years, pays $110 | Doug tries it on his boss, who says okay | She Dumps Her Internet Every Single Year 💔 | https://www.youtube.com/shorts/0vcNbMj6giQ | -
 - 2026-12-30 (1st run, live 5 pm) | RUIN | dream yellow couch bought that morning | teal street, turning staircase, elevator, top flat | couch doctor in a red headscarf | new neighbor Carl, screams, bets a month's rent on his own blue couch | Carl lives on floor three and a half | She Sawed Her Dream Couch In Half 🛋️ | https://www.youtube.com/shorts/PwPbeHikYIU | -
