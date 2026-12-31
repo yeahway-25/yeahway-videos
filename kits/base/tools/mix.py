@@ -312,6 +312,10 @@ if vf.exists():
     v = load_audio(vf)[:N]; voice = np.zeros((N, 2)); voice[:len(v)] = v
     rms = np.sqrt(np.mean(voice ** 2) + 1e-12); voice *= db(-19) / rms
     mix += voice
+def toot(**_):
+    d=0.42; t=tt(d); f=330+260*(t/d)**1.5+18*np.sin(2*np.pi*31*t); ph=2*np.pi*np.cumsum(f)/SR
+    x=np.tanh(3*np.sin(ph))*(0.55+0.45*np.sign(np.sin(2*np.pi*46*t))); return lp(x,2600)*env(len(t),0.01,2.2)*0.8
+FX.update(toot=toot); LEVEL.update(toot=-9)
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':

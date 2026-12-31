@@ -37,10 +37,12 @@ GO-LIVE TIME CHANGED: the Dec 28-29 Shorts went public at 4:30-9:45 am, those fr
 Judge after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
 
 ## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
+- GOODBYE: This Town Launched Its Last Fart Into Space: USED Dec 31.
+- GOODBYE: They Voted To Ban Tomorrow: everything ever put off falls due today; he carried it all in one small suitcase. Premise 6/7/8/5: close to Monday, wait a while.
 - GOODBYE: They Flushed Embarrassment Down The Toilet: USED Dec 30.
 - GOODBYE: They Returned Gravity To The Store: he comes back if he may drop your phone on your face in bed. Premise 7/6/7/6: keep it one family, start the floating when the receipt prints.
 - GOODBYE: Everyone Voted To Ban Bedtime: a sleepy pillow character carried out of town; night one is a party, by night four pilots, teachers and dogs are falling over.
-- GOODBYE: The World Evicted All The Spiders: a polite spider with eight suitcases; then the flies arrive (spiders eat a huge mass of insects each year; verify with 2 sources).
+- GOODBYE: The World Evicted All The Spiders: a polite spider with eight suitcases; then the flies arrive (spiders eat a huge mass of insects each year; verify with 2 sources). Premise 6/5/6/7: everyone guesses the flies, needs a better secret.
 - GOODBYE: She Broke Up With Boredom: a grey, slow roommate moves out; nobody daydreams, so nobody has an idea again.
 - GOODBYE: They Cancelled Rain For The Weekend: a little cloud handed its coat; then every weekend, then every day.
 - GOODBYE: He Gave Pain The Year Off: a nagging red character sent on holiday; he stops noticing hot pans and a stone in his shoe (pain protects us; keep it light, no gore).
@@ -67,6 +69,7 @@ Judge after the first 8 new-format Shorts are at least 3 days old. If none beats
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2026-12-31 (3rd run, live 9 pm) | GOODBYE | farts, the last one launched into space | lawn, elevator, court, chili night, church, park, sky, moon, belly, party | The Last Fart, green cloud in a hard hat | everybody cheers, then floats up and begs | silent countdown, pffft, all look at the dog with the INNOCENT medal | This Town Launched Its Last Fart Into Space 🚀 | https://www.youtube.com/shorts/Ma31mPPKRvU | -
 - 2026-12-31 (2nd run, live 7 pm) | OUTSMART | an old piano nobody takes, $400 at the dump | twilight and day lawn, dump, two living rooms, bedroom | Otis, purple nightcap | Denise next door, laughs, then buys it from the thieves | she practices at 6 a.m., so he puts up a $1,200 sign at her house | He Cheered While Thieves Stole His Piano 🎹 | https://www.youtube.com/shorts/3mnwCL5iQkQ | -
 - 2026-12-31 (1st run, live 5 pm) | RUIN | new $58,000 green truck | beach by day, sunset road, sea | Gus, ginger-bearded beach guy | Brenda in a $90,000 SUV, laughs, then refuses his help | the ocean takes her SUV, 'Technically... it's a boat now.' | He Flattened All 4 Tires On His New Truck 🛻 | https://www.youtube.com/shorts/fQiPIxs3Z3Q | -
 - 2026-12-30 (3rd run, live 9 pm) | GOODBYE | embarrassment, flushed down the toilet | bathroom, bus, office, dentist, file room, bedroom at 3 a.m. | Embarrassment, a paper-bag guy; 'you' with a blue bun | everybody cheers, then begs | he works nights now, 'See you at three.' | They Flushed Embarrassment Down The Toilet 🚽 | https://www.youtube.com/shorts/wDt2nZgntM0 | -
