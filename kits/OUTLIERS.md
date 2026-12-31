@@ -13,10 +13,14 @@ Read from the scripts, the logs and refs/sheet-pools and sheet-bike. Two hits ca
 | The end | the doubter copies the act | a question tacked on |
 Both: tall-tale 3D, an everyday modern place, one hero, one doubter, one prop in a strong colour, 40-42 s, about 131 words, 28 shots, title = who + did what + to which nice thing, as a plain statement (not "Why Did She").
 
-## The three formats
+## The live formats: RUIN, IMPOSSIBLE RULE, GOODBYE (OUTSMART is paused since Jan 1)
 **RUIN** (pools, bike): someone wrecks their own nice thing on purpose, and later it is the only one that survives.
 Checklist, all six needed: 1) a nice thing viewers own or want; 2) the act looks like ruining it and reads in a silent still; 3) a common problem is coming; 4) the trick is REAL (2 sources) and is said in one sentence; 5) the payoff is one side-by-side picture; 6) the doubter ends up doing it too, or wishing they had.
-**OUTSMART** (test-drive 13,437 views and 100% viewed; exam answers 3,988 and 86%): someone calmly repeats a weird act to beat a system everyone finds annoying (prices, queues, bosses, airlines). Real mechanism, a counter that climbs, one last-second flip. It wins views but few subscribers so far (test-drive: 1), so it is the smaller share, and it should end by giving the viewer the trick to use.
+**OUTSMART** (PAUSED since Jan 1, after 4 Shorts: weakest subscriber record; its Dec 28-31 Shorts are still judged with the others) (test-drive 13,437 views and 100% viewed; exam answers 3,988 and 86%): someone calmly repeats a weird act to beat a system everyone finds annoying (prices, queues, bosses, airlines). Real mechanism, a counter that climbs, one last-second flip. It wins views but few subscribers so far (test-drive: 1), so it is the smaller share, and it should end by giving the viewer the trick to use.
+
+**IMPOSSIBLE RULE** (added Dec 31, runs from Jan 1): normal life with ONE impossible thing changed for everybody, and we watch it go wrong for one person. Why: three young faceless channels built on this gain about 2.1 subscribers per 1,000 views (vidIQ snapshots, Dec 2026), against 0.8 for this channel overall. Against it: they use a Roblox look and run 1-2.5 min, and our own mild, possible, local rules (porch lights, never wear yellow, never clap) stalled at 1.4-2.5K views.
+Checklist, all six needed: 1) the rule is impossible, not merely odd; 2) it hits everybody, all the time; 3) frame 0 SHOWS it with the sound off; 4) the rule is said in one short sentence in the first 3 s; 5) one likeable person with one clear want (get to work, a first date, keep a secret), and each beat is a new consequence that makes it harder, including one about money or unfairness; 6) a clever way round the rule, or a last twist, pays off the first shot. Keep the rule strict: it never changes for convenience.
+Our own look and plots only: never copy those channels' titles, premises or Roblox style, and don't open every title with "In This Town". No Part 2s. Length 36-42 s; make the 4th one 60-75 s as a length test, if the script earns it (a new consequence every 6-8 s), and log LONG yes/no.
 
 **GOODBYE** (added Dec 29; "They Finally Fired Monday", Dec 27: 7 of the roughly 20 subscribers gained between Dec 24 and Dec 29, count from the channel owner, views not read yet): an everyday thing everyone has feelings about becomes a character, people finally get rid of it, and the wish goes wrong step by step until they want it back.
 Checklist, all six needed: 1) everyone knows the thing and has an opinion on it; 2) it is a likeable character with a face, and frame 0 shows it being got rid of; 3) it starts as a dream come true; 4) then a chain of at least four consequences, each bigger, funnier and different, each following logically from the last; 5) the thing turns out to have been doing a job nobody noticed; 6) it comes back on its own terms, and the last joke lands in the viewer's own day.
@@ -30,17 +34,23 @@ Keep the engine, change everything you can see. Against the last 6 Shorts, a new
 | Run | Format |
 |---|---|
 | 1st | RUIN |
-| 2nd | OUTSMART |
+| 2nd | IMPOSSIBLE RULE (since Jan 1; was OUTSMART) |
 | 3rd | GOODBYE (since Dec 30; was RUIN) |
 kits/VARIETY.md's other shapes are paused. Bring one back only when Studio shows a Short of that shape with 3x the channel median views, or at least 1.5 subscribers per 1,000 views on 2,000+ views. COUNT came back early, as GOODBYE, because Monday brought subscribers. When a Short of any live format does that, make the next two in the same format (a new story, never a copy).
 GO-LIVE TIME CHANGED: the Dec 28-29 Shorts went public at 4:30-9:45 am, those from Dec 30 at 5, 7 and 9 pm Toronto. Count age from the go-live time, and compare the morning and evening groups separately, so that a change in views is not credited to the format when it may be the hour.
-Judge after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
+IMPOSSIBLE RULE and GOODBYE together are one test: judge them after 8 are 3+ days old (about Jan 6-7), and keep them if they beat 1.5 subs per 1,000 views or 3x the channel median.
+Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
 
 ## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
 - GOODBYE: This Town Launched Its Last Fart Into Space: USED Dec 31.
 - GOODBYE: They Voted To Ban Tomorrow: everything ever put off falls due today; he carried it all in one small suitcase. Premise 6/7/8/5: close to Monday, wait a while.
 - GOODBYE: They Flushed Embarrassment Down The Toilet: USED Dec 30.
 - GOODBYE: They Returned Gravity To The Store: he comes back if he may drop your phone on your face in bed. Premise 7/6/7/6: keep it one family, start the floating when the receipt prints.
+- IMPOSSIBLE RULE: Every Lie Makes You An Inch Taller: a man too tall for his own front door on a first date; the mayor's head is in the clouds.
+- IMPOSSIBLE RULE: You Only Get 100 Steps A Day: a counter over every head; he is on 97 and the bus is across the road; rich people buy steps.
+- IMPOSSIBLE RULE: Your Shadow Tells Everyone Your Secrets: a chatty shadow at a job interview; people only go out at noon.
+- IMPOSSIBLE RULE: The Whole City Shares One Alarm Clock: one kid holds the button.
+- IMPOSSIBLE RULE: You Can Sell Your Sleep: a price board for hours of sleep; the richest woman naps for a year.
 - GOODBYE: Everyone Voted To Ban Bedtime: a sleepy pillow character carried out of town; night one is a party, by night four pilots, teachers and dogs are falling over.
 - GOODBYE: The World Evicted All The Spiders: a polite spider with eight suitcases; then the flies arrive (spiders eat a huge mass of insects each year; verify with 2 sources). Premise 6/5/6/7: everyone guesses the flies, needs a better secret.
 - GOODBYE: She Broke Up With Boredom: a grey, slow roommate moves out; nobody daydreams, so nobody has an idea again.
