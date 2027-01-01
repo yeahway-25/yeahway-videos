@@ -124,27 +124,27 @@ ROTATION (newest first): Jan 1 1st run: RUIN tall-tale, SUBLINE no. Next = IMPOS
 | F2 | Strange act (true) | 2026-12-16 (evening) | Why Did He Mail 15,000 Bricks? 🧱 | https://www.youtube.com/shorts/ug-cFZrqHX8 | 1,011 at 18 h | - |
 | F1 | The Real Reason | 2026-12-17 (afternoon) | The Real Reason Toilet Paper Stopped Having Splinters 🧻 | https://www.youtube.com/shorts/enbeqpmOFqE | 1,081 at 4 d | - |
 | F2 | Strange act (true) | 2026-12-19 (afternoon) | Why Did They Make This Rhino Radioactive? ☢️ | https://www.youtube.com/shorts/S9fSYSQf-0I | 1,416 at 2 d | - |
-| F2 | Strange act (invented) | 2026-12-22 (3:51 am trial) | Why Does She Take 200 Phones For A Walk? 📱 | https://www.youtube.com/shorts/HuEONFs1KZY | - | - |
-| F2 | Strange act (invented) | 2026-12-22 (afternoon) | Why Did She Bring 10 Chickens To Court? 🐔 | https://www.youtube.com/shorts/fgo04BxruUc | - | - |
-| F2 | Strange act (invented) | 2026-12-23 (noon) | Why Did She Put 200 Band-Aids On A Pumpkin? 🎃 | https://www.youtube.com/shorts/qXS_rm6tEBw | - | - |
-| (one-off) | F2 strange act | 2026-12-24 (noon) | Why Did She Dump 5,000 Rubber Ducks In The Ocean? 🦆 | https://www.youtube.com/shorts/FSt54Xoksn4 | - | - |
-| (one-off) | WHATIF | 2026-12-25 (early) | The Sun Is Screaming At You Right Now ☀️ | https://www.youtube.com/shorts/gua3yfa5VGA | - | - |
-| (one-off) | RULE | 2026-12-25 (morning) | Never Unpack At This Hotel 🧳 | https://www.youtube.com/shorts/YXyXfyvckcQ | - | - |
-| (WEST) | true tall tale | 2026-12-25 (noon) | He Lied About A Donkey. It Cost Him A Fortune ⛏️ | https://www.youtube.com/shorts/D5WNnidwX5E | - | - |
-| (one-off) | POV | 2026-12-26 (early) | POV: You're King Until Thursday 👑 | https://www.youtube.com/shorts/P4hzHxBRnrI | - | - |
-| (one-off) | CREEPY | 2026-12-26 (noon) | There's Something Standing In The Ocean 🌊 | https://www.youtube.com/shorts/fc75nmDodt0 | - | - |
-| (FACT) | true fact | 2026-12-26 (morning) | Australia Keeps Running Off Its Own Map 🦘 | https://www.youtube.com/shorts/f-GxX-Kvqdw | - | - |
-| (one-off) | COUNT | 2026-12-27 (early) | They Finally Fired Monday 📅 | https://www.youtube.com/shorts/kgX61oPxpLg | - | 7 (Dec 29) |
-| (one-off) | DUEL | 2026-12-27 (morning) | My Parachute Said No 🪂 | https://www.youtube.com/shorts/ZQ3OpVUJTPQ | - | - |
-| RUIN-1 | Ruin | 2026-12-28 (1st run) | He Sank His Brand-New Boat On Purpose 🚤 | https://www.youtube.com/shorts/SqPfwm66bBk | - | - |
-| OUTSMART-1 | Outsmart | 2026-12-28 (2nd run) | He Pretended Not To Know His Own Family 🎢 | https://www.youtube.com/shorts/GxBbgQCOiEk | - | - |
-| RUIN-2 | Ruin | 2026-12-28 (3rd run) | He Drilled 40 Screws Into His Brand-New Sneakers 👟 | https://www.youtube.com/shorts/vATQ-L5r5ZU | - | - |
-| RUIN-3 | Ruin | 2026-12-29 (1st run) | Grandpa Painted A Clown On His $2 Million Masterpiece 🤡 | https://www.youtube.com/shorts/rrXgKXw8ZM0 | - | - |
-| OUTSMART-2 | Outsmart | 2026-12-29 (2nd run) | She Wore Her Entire Suitcase Onto The Plane ✈️ | https://www.youtube.com/shorts/-a-D_IvgPlQ | - | - |
-| RUIN-4 | Ruin | 2026-12-29 (3rd run) | The Bride Hammered A Stake Through Her Wedding Cake 🎂 | https://www.youtube.com/shorts/LX0Xr0tSQgE | - | - |
-| RUIN-5 | Ruin | 2026-12-30 (1st run, live 5 pm) | She Sawed Her Dream Couch In Half 🛋️ | https://www.youtube.com/shorts/PwPbeHikYIU | - | - |
-| OUTSMART-3 | Outsmart | 2026-12-30 (2nd run) | She Dumps Her Internet Every Single Year 💔 | https://www.youtube.com/shorts/0vcNbMj6giQ | - | - |
-| GOODBYE-1 | Goodbye | 2026-12-30 (3rd run, live 9 pm) | They Flushed Embarrassment Down The Toilet 🚽 | https://www.youtube.com/shorts/wDt2nZgntM0 | - | - |
+| F2 | Strange act (invented) | 2026-12-22 (3:51 am trial) | Why Does She Take 200 Phones For A Walk? 📱 | https://www.youtube.com/shorts/HuEONFs1KZY | 1,116 (Jan 1) | 1 |
+| F2 | Strange act (invented) | 2026-12-22 (afternoon) | Why Did She Bring 10 Chickens To Court? 🐔 | https://www.youtube.com/shorts/fgo04BxruUc | 1,071 (Jan 1) | 0 |
+| F2 | Strange act (invented) | 2026-12-23 (noon) | Why Did She Put 200 Band-Aids On A Pumpkin? 🎃 | https://www.youtube.com/shorts/qXS_rm6tEBw | 1,508 (Jan 1) | 0 |
+| (one-off) | F2 strange act | 2026-12-24 (noon) | Why Did She Dump 5,000 Rubber Ducks In The Ocean? 🦆 | https://www.youtube.com/shorts/FSt54Xoksn4 | 1,018 (Jan 1) | 0 |
+| (one-off) | WHATIF | 2026-12-25 (early) | The Sun Is Screaming At You Right Now ☀️ | https://www.youtube.com/shorts/gua3yfa5VGA | 1,470 (Jan 1) | 5 |
+| (one-off) | RULE | 2026-12-25 (morning) | Never Unpack At This Hotel 🧳 | https://www.youtube.com/shorts/YXyXfyvckcQ | 1,178 (Jan 1) | 0 |
+| (WEST) | true tall tale | 2026-12-25 (noon) | He Lied About A Donkey. It Cost Him A Fortune ⛏️ | https://www.youtube.com/shorts/D5WNnidwX5E | 789 (Jan 1) | 0 |
+| (one-off) | POV | 2026-12-26 (early) | POV: You're King Until Thursday 👑 | https://www.youtube.com/shorts/P4hzHxBRnrI | 1,321 (Jan 1) | 2 |
+| (one-off) | CREEPY | 2026-12-26 (noon) | There's Something Standing In The Ocean 🌊 | https://www.youtube.com/shorts/fc75nmDodt0 | 1,031 (Jan 1) | 0 |
+| (FACT) | true fact | 2026-12-26 (morning) | Australia Keeps Running Off Its Own Map 🦘 | https://www.youtube.com/shorts/f-GxX-Kvqdw | 1,171 (Jan 1) | 2 |
+| (one-off) | COUNT | 2026-12-27 (early) | They Finally Fired Monday 📅 | https://www.youtube.com/shorts/kgX61oPxpLg | 1,175 (Jan 1) | 7 (Dec 29) |
+| (one-off) | DUEL | 2026-12-27 (morning) | My Parachute Said No 🪂 | https://www.youtube.com/shorts/ZQ3OpVUJTPQ | 1,206 (Jan 1) | 1 |
+| RUIN-1 | Ruin | 2026-12-28 (1st run) | He Sank His Brand-New Boat On Purpose 🚤 | https://www.youtube.com/shorts/SqPfwm66bBk | - | 0 |
+| OUTSMART-1 | Outsmart | 2026-12-28 (2nd run) | He Pretended Not To Know His Own Family 🎢 | https://www.youtube.com/shorts/GxBbgQCOiEk | 1,090 (Jan 1) | 3 |
+| RUIN-2 | Ruin | 2026-12-28 (3rd run) | He Drilled 40 Screws Into His Brand-New Sneakers 👟 | https://www.youtube.com/shorts/vATQ-L5r5ZU | 1,059 (Jan 1) | 1 |
+| RUIN-3 | Ruin | 2026-12-29 (1st run) | Grandpa Painted A Clown On His $2 Million Masterpiece 🤡 | https://www.youtube.com/shorts/rrXgKXw8ZM0 | 1,085 (Jan 1) | 2 |
+| OUTSMART-2 | Outsmart | 2026-12-29 (2nd run) | She Wore Her Entire Suitcase Onto The Plane ✈️ | https://www.youtube.com/shorts/-a-D_IvgPlQ | 1,185 (Jan 1) | 1 |
+| RUIN-4 | Ruin | 2026-12-29 (3rd run) | The Bride Hammered A Stake Through Her Wedding Cake 🎂 | https://www.youtube.com/shorts/LX0Xr0tSQgE | 1,176 (Jan 1) | 1 |
+| RUIN-5 | Ruin | 2026-12-30 (1st run, live 5 pm) | She Sawed Her Dream Couch In Half 🛋️ | https://www.youtube.com/shorts/PwPbeHikYIU | 1,094 (Jan 1) | 1 |
+| OUTSMART-3 | Outsmart | 2026-12-30 (2nd run) | She Dumps Her Internet Every Single Year 💔 | https://www.youtube.com/shorts/0vcNbMj6giQ | 1,110 (Jan 1) | 0 |
+| GOODBYE-1 | Goodbye | 2026-12-30 (3rd run, live 9 pm) | They Flushed Embarrassment Down The Toilet 🚽 | https://www.youtube.com/shorts/wDt2nZgntM0 | 949 (Jan 1) | 1 |
 | RUIN-6 | Ruin | 2026-12-31 (1st run, live 5 pm) | He Flattened All 4 Tires On His New Truck 🛻 | https://www.youtube.com/shorts/fQiPIxs3Z3Q | - | - |
 | OUTSMART-4 | Outsmart | 2026-12-31 (2nd run, live 7 pm) | He Cheered While Thieves Stole His Piano 🎹 | https://www.youtube.com/shorts/3mnwCL5iQkQ | - | - |
 | GOODBYE-2 | Goodbye | 2026-12-31 (3rd run, live 9 pm) | This Town Launched Its Last Fart Into Space 🚀 | https://www.youtube.com/shorts/Ma31mPPKRvU | - | - |
