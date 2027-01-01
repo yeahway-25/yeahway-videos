@@ -52,9 +52,9 @@ Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days 
 - GOODBYE: They Voted To Ban Tomorrow: everything ever put off falls due today; he carried it all in one small suitcase. Premise 6/7/8/5: close to Monday, wait a while.
 - GOODBYE: They Flushed Embarrassment Down The Toilet: USED Dec 30.
 - GOODBYE: They Returned Gravity To The Store: he comes back if he may drop your phone on your face in bed. Premise 7/6/7/6: keep it one family, start the floating when the receipt prints.
-- IMPOSSIBLE RULE: Every Lie Makes You An Inch Taller: a man too tall for his own front door on a first date; the mayor's head is in the clouds.
-- IMPOSSIBLE RULE: You Only Get 100 Steps A Day: a counter over every head; he is on 97 and the bus is across the road; rich people buy steps.
-- IMPOSSIBLE RULE: Your Shadow Tells Everyone Your Secrets: a chatty shadow at a job interview; people only go out at noon.
+- IMPOSSIBLE RULE: Every Lie Makes You An Inch Taller: a man too tall for his own front door on a first date; the mayor's head is in the clouds. Premise 7/7/7/9: an inch is invisible, so let all her old lies arrive at once.
+- IMPOSSIBLE RULE: You Only Get 100 Steps A Day: a counter over every head; he is on 97 and the bus is across the road; rich people buy steps. Premise 6/6/6/8: wheels beat the rule, so count any movement.
+- IMPOSSIBLE RULE: Your Shadow Tells Everyone Your Secrets: USED Jan 1.
 - IMPOSSIBLE RULE: The Whole City Shares One Alarm Clock: one kid holds the button.
 - IMPOSSIBLE RULE: You Can Sell Your Sleep: a price board for hours of sleep; the richest woman naps for a year.
 - GOODBYE: Everyone Voted To Ban Bedtime: a sleepy pillow character carried out of town; night one is a party, by night four pilots, teachers and dogs are falling over.
@@ -85,6 +85,7 @@ Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days 
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2027-01-01 (2nd run, live 7 pm) | IMPOSSIBLE RULE | everybody's shadow shouts their secrets | street, pool, poker, noon, candlelit restaurant, chapel | Sam with a hidden ring | his own shadow, then the dark itself | 'any objections?', every shadow raises its hand | Your Shadow Tells Everyone Your Secrets 🤫 | https://www.youtube.com/shorts/GkoFWrk0YBo | -
 - 2027-01-01 (1st run, live 5 pm) | RUIN | her own ceiling under an overflowing bathtub | cutaway house: mint flat, orange flat, pink bathroom | ginger girl in blue overalls | Frank next door, screams, props his up with mops and Grandma | the bather lands in his living room, 'Got a towel?' 'Five dollars.' | She Stabbed A Hole In Her Own Ceiling 🪛 | https://www.youtube.com/shorts/y9BuyjYiwMo | -
 - 2026-12-31 (3rd run, live 9 pm) | GOODBYE | farts, the last one launched into space | lawn, elevator, court, chili night, church, park, sky, moon, belly, party | The Last Fart, green cloud in a hard hat | everybody cheers, then floats up and begs | silent countdown, pffft, all look at the dog with the INNOCENT medal | This Town Launched Its Last Fart Into Space 🚀 | https://www.youtube.com/shorts/Ma31mPPKRvU | -
 - 2026-12-31 (2nd run, live 7 pm) | OUTSMART | an old piano nobody takes, $400 at the dump | twilight and day lawn, dump, two living rooms, bedroom | Otis, purple nightcap | Denise next door, laughs, then buys it from the thieves | she practices at 6 a.m., so he puts up a $1,200 sign at her house | He Cheered While Thieves Stole His Piano 🎹 | https://www.youtube.com/shorts/3mnwCL5iQkQ | -
