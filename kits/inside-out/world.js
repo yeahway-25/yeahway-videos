@@ -114,7 +114,7 @@ export function person(o) {
     ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(ex, ey, hx, hy); ctx.lineCap = 'round'; ctx.strokeStyle = skin; ctx.lineWidth = 44; ctx.stroke();
     if (sleeve) { ctx.save(); ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(ex, ey, hx, hy); ctx.setLineDash([Math.max(60, d * 0.8 + Math.abs(k) * 0.5), 2000]); ctx.strokeStyle = col; ctx.lineWidth = 60; ctx.lineCap = 'round'; ctx.stroke(); ctx.restore(); }
     circle(hx, hy, 34, skin); circle(hx - 8, hy - 8, 14, 'rgba(255,255,255,0.14)'); };
-  arm(-1, hL, bendL, top); arm(1, hR, bendR, topD.startsWith('rgba') ? top : topD);
+  if (!o.noL) arm(-1, hL, bendL, top); if (!o.noR) arm(1, hR, bendR, topD.startsWith('rgba') ? top : topD);
   if (o.held) o.held();
   ctx.restore();
 }

@@ -48,6 +48,8 @@ IMPOSSIBLE RULE and GOODBYE together are one test: judge them after 8 are 3+ day
 Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days old. If none beats 3x the median, rewrite this file with what the numbers say.
 
 ## Idea seeds (use one, mark it USED, add better ones). Check the trick with 2 sources before building
+- GOODBYE: She Evicted The Monster Under Her Bed: USED Jan 1.
+- GOODBYE: She Broke Up With Sleep: Sleep is the night janitor who takes out the brain's trash; he returns only for important meetings. Premise 6/7/7/5: show him in uniform with a mop from frame 0.
 - GOODBYE: This Town Launched Its Last Fart Into Space: USED Dec 31.
 - GOODBYE: They Voted To Ban Tomorrow: everything ever put off falls due today; he carried it all in one small suitcase. Premise 6/7/8/5: close to Monday, wait a while.
 - GOODBYE: They Flushed Embarrassment Down The Toilet: USED Dec 30.
@@ -85,6 +87,7 @@ Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days 
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2027-01-01 (3rd run, live 9 pm) | GOODBYE | the monster under the bed | bedroom, curb, under the bed, sunset street, bus stop | fluffy purple monster, and Zoe in yellow pajamas | the girl herself, drags him out, then begs | CRUNCH under your bed, 'let him eat' | She Evicted The Monster Under Her Bed 👹 | https://www.youtube.com/shorts/souBOGkNjk0 | -
 - 2027-01-01 (2nd run, live 7 pm) | IMPOSSIBLE RULE | everybody's shadow shouts their secrets | street, pool, poker, noon, candlelit restaurant, chapel | Sam with a hidden ring | his own shadow, then the dark itself | 'any objections?', every shadow raises its hand | Your Shadow Tells Everyone Your Secrets 🤫 | https://www.youtube.com/shorts/GkoFWrk0YBo | -
 - 2027-01-01 (1st run, live 5 pm) | RUIN | her own ceiling under an overflowing bathtub | cutaway house: mint flat, orange flat, pink bathroom | ginger girl in blue overalls | Frank next door, screams, props his up with mops and Grandma | the bather lands in his living room, 'Got a towel?' 'Five dollars.' | She Stabbed A Hole In Her Own Ceiling 🪛 | https://www.youtube.com/shorts/y9BuyjYiwMo | -
 - 2026-12-31 (3rd run, live 9 pm) | GOODBYE | farts, the last one launched into space | lawn, elevator, court, chili night, church, park, sky, moon, belly, party | The Last Fart, green cloud in a hard hat | everybody cheers, then floats up and begs | silent countdown, pffft, all look at the dog with the INNOCENT medal | This Town Launched Its Last Fart Into Space 🚀 | https://www.youtube.com/shorts/Ma31mPPKRvU | -

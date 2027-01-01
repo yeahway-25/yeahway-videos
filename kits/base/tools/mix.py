@@ -315,6 +315,14 @@ if vf.exists():
 def toot(**_):
     d=0.42; t=tt(d); f=330+260*(t/d)**1.5+18*np.sin(2*np.pi*31*t); ph=2*np.pi*np.cumsum(f)/SR
     x=np.tanh(3*np.sin(ph))*(0.55+0.45*np.sign(np.sin(2*np.pi*46*t))); return lp(x,2600)*env(len(t),0.01,2.2)*0.8
+def crunch(**_):
+    d=0.85; x=np.zeros(int(d*SR))
+    for a,g in ((0,1),(.3,.7),(.55,.5)):
+        for k in range(16):
+            j=int((a+rng.uniform(0,.13))*SR); n=int(rng.uniform(.012,.035)*SR); x[j:j+n]+=bp(rng.standard_normal(n),500,5200)*env(n,0.0005,9)*rng.uniform(.5,1)*g
+        j=int(a*SR); b=sweep(180,70,.12)*env(int(.12*SR),.002,7); x[j:j+len(b)]+=b*g
+    return x
+FX.update(crunch=crunch); LEVEL.update(crunch=-4)
 FX.update(toot=toot); LEVEL.update(toot=-9)
 def snore(d=1.0, **_):
     t=tt(d); x=signal.sawtooth(2*np.pi*(62+14*np.sin(np.pi*t/d))*t)*(0.6+0.4*np.sign(np.sin(2*np.pi*23*t))); return (bp(x,120,900)+0.4*bp(noise(d),300,1400))*np.sin(np.pi*t/d)**0.8

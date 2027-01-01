@@ -1,0 +1,20 @@
+{"title":"She Evicted The Monster Under Her Bed","voice":"am_puck:0.5,am_liam:0.5","speed":1.12,"lead":0.05,"outro":0.35,"gap":0.2,"music":"audio/score.wav","sources":["Made-up story"],"lines":[
+{"text":"She EVICTED the monster under her bed.","caps":"SHE *EVICTED | THE *MONSTER | UNDER | HER *BED","speed":1.1,"para":true,"gap":0.2},
+{"text":"Finally. One foot... OUT of the blanket.","caps":"*FINALLY | ONE *FOOT | *OUT | OF THE BLANKET","speed":1.1,"para":true,"gap":0.14},
+{"text":"Best sleep of her life.","caps":"BEST *SLEEP | OF HER LIFE","speed":1.12,"para":true,"gap":0.2},
+{"text":"Then... a dust bunny hopped out.","caps":"THEN | A *DUST BUNNY | HOPPED *OUT","speed":1.08,"para":true,"gap":0.3},
+{"text":"Cute! But, you know... BUNNIES.","caps":"*CUTE! | BUT YOU KNOW | *BUNNIES","speed":1.06,"para":true,"gap":0.2},
+{"text":"By Friday, she had four hundred.","caps":"BY *FRIDAY | SHE HAD | *FOUR HUNDRED","speed":1.12,"para":true,"gap":0.14},
+{"text":"They ate her socks. Her homework. The VACUUM.","caps":"THEY ATE | HER *SOCKS | HER *HOMEWORK | THE *VACUUM","speed":1.16,"para":true,"gap":0.2},
+{"text":"Then they all cuddled up... into ONE.","caps":"THEN THEY ALL | *CUDDLED UP | INTO *ONE","speed":1.06,"para":true,"gap":0.4},
+{"text":"So she opened the monster's lunchbox.","caps":"SO SHE OPENED | THE MONSTER'S | *LUNCHBOX","speed":1.1,"para":true,"gap":0.5},
+{"text":"He never wanted her FEET. He was there for the BUNNIES.","caps":"HE NEVER WANTED | HER *FEET | HE WAS THERE | FOR THE | *BUNNIES","speed":1.1,"para":true,"gap":0.2},
+{"text":"She begged him to come back.","caps":"SHE *BEGGED HIM | TO COME BACK","speed":1.16,"para":true,"gap":0.14},
+{"text":"One bib. One SLURP.","caps":"ONE *BIB | ONE *SLURP","speed":1.0,"para":true,"gap":1.3},
+{"text":"Fine, I'll stay. But the foot stays IN.","caps":"*FINE | I'LL STAY | BUT THE *FOOT | STAYS *IN","speed":1.08,"para":true,"gap":0.16,"voice":"am_fenrir"},
+{"text":"Why?","caps":"*WHY?","speed":1.05,"para":true,"gap":0.14,"voice":"af_bella"},
+{"text":"I'm a messy eater.","caps":"I'M A | *MESSY EATER","speed":1.0,"para":true,"gap":0.24,"voice":"am_fenrir"},
+{"text":"Subscribe. He knows where you sleep.","caps":"*SUBSCRIBE | HE KNOWS WHERE | YOU *SLEEP","speed":1.12,"para":true,"gap":0.22},
+{"text":"And if you hear a crunch tonight...","caps":"AND IF YOU HEAR | A *CRUNCH | TONIGHT","speed":1.08,"para":true,"gap":1.0},
+{"text":"let him eat.","caps":"LET HIM *EAT","speed":1.0,"para":true,"gap":0.2}
+]}
