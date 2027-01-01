@@ -1,0 +1,22 @@
+{"title":"She Stabbed A Hole In Her Own Ceiling","voice":"am_puck:0.5,am_liam:0.5","speed":1.1,"lead":0.05,"outro":0.35,"gap":0.3,"music":"bounce",
+"sources":["Invented story. Trick: a water-filled ceiling bulge is relieved with a small hole over a bucket so it does not collapse, power off, keep clear (rotorooter.com/blog/water-leaking-through-ceiling; mybuilder.com water-leak-from-ceiling-guide). 300 lb: about 36 US gallons at 8.34 lb."],
+"lines":[
+{"text":"She's STABBING a hole... in her own ceiling!","speed":1.14,"para":true,"gap":0.14},
+{"text":"Because the guy upstairs fell asleep in the bathtub.","speed":1.16,"para":true,"gap":0.1},
+{"text":"With the water ON.","speed":1.04,"para":true,"gap":0.24},
+{"text":"Now there's a giant water balloon over her couch...","speed":1.12},
+{"text":"and another one over Frank's, next door.","speed":1.12,"para":true,"gap":0.2},
+{"text":"So she pokes ONE tiny hole, and lets it drain.","speed":1.14,"para":true,"gap":0.18},
+{"text":"\"I'm not putting a HOLE in my ceiling!\"","speed":1.12,"para":true,"gap":0.16,"voice":"bm_george"},
+{"text":"No. Frank has a mop.","speed":1.04,"para":true,"gap":0.22},
+{"text":"It gets bigger. Two mops.","speed":1.14,"para":true,"gap":0.14},
+{"text":"Bigger. Grandma.","speed":1.04,"para":true,"gap":0.14},
+{"text":"\"ZERO holes!\"","speed":1.06,"para":true,"gap":0.24,"voice":"bm_george"},
+{"text":"But that's three hundred pounds of water up there.","speed":1.14,"para":true,"gap":0.14},
+{"text":"And if YOU don't pick the hole...","speed":1.06,"para":true,"gap":0.34},
+{"text":"the water does.","speed":0.98,"para":true,"gap":0.95},
+{"text":"Her ceiling? One tiny hole.","speed":1.1,"para":true,"gap":0.16},
+{"text":"Frank's ceiling? One... BATHTUB.","speed":1.04,"para":true,"gap":0.34},
+{"text":"\"Hey, man. Got a towel?\"","speed":1.06,"para":true,"gap":0.34,"voice":"am_michael"},
+{"text":"\"Five dollars.\"","speed":1.0,"para":true,"gap":0.3,"voice":"bm_george"}
+]}

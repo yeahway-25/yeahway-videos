@@ -330,6 +330,9 @@ function drawHat(g, L, hx, hy, r) {
     g.bezierCurveTo(hx + r * 1.15, top - 50, hx + r * 1.05, top + 10, hx + r * 0.95, top + 70);
     g.bezierCurveTo(hx + r * 0.5, top + 20, hx - r * 0.5, top + 26, hx - r * 0.95, top + 70); g.closePath(); g.fill(); g.stroke();
     g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(hx + r * 0.2, top - 30, 40, 9, -0.15, 0, 7); g.fill();
+  } else if (L.hat === 'shower') {                              // puffy dotted shower cap with a frill
+    g.fillStyle = c; g.beginPath(); g.moveTo(hx - r * .98, hy - r * .34); g.bezierCurveTo(hx - r * 1.5, hy - r * 1.6, hx + r * 1.5, hy - r * 1.6, hx + r * .98, hy - r * .34); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#FFFFFF'; [[-70, -100], [0, -140], [70, -100], [-30, -90], [36, -86], [-95, -62], [98, -60]].forEach(([a, b]) => { g.beginPath(); g.arc(hx + a, hy + b, 12, 0, 7); g.fill(); });
+    g.fillStyle = L.band || '#FFFFFF'; g.lineWidth = 7; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(hx - r * .92 + i * r * .23, hy - r * .42 - Math.sin(i / 8 * 3.14) * 16, 22, 0, 7); g.fill(); g.stroke(); }
   } else if (L.hat === 'cap') {
     g.beginPath(); g.ellipse(hx + 6, top + 34, r * 0.98, 62, -0.05, Math.PI, 0); g.closePath(); g.fill(); g.stroke();
     g.fillStyle = shadeOf(c, 0.75); g.beginPath(); g.ellipse(hx - 24, top + 40, r * 0.78, 22, 0.05, 0, Math.PI); g.fill(); g.stroke();

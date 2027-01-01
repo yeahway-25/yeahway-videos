@@ -316,6 +316,13 @@ def toot(**_):
     d=0.42; t=tt(d); f=330+260*(t/d)**1.5+18*np.sin(2*np.pi*31*t); ph=2*np.pi*np.cumsum(f)/SR
     x=np.tanh(3*np.sin(ph))*(0.55+0.45*np.sign(np.sin(2*np.pi*46*t))); return lp(x,2600)*env(len(t),0.01,2.2)*0.8
 FX.update(toot=toot); LEVEL.update(toot=-9)
+def snore(d=1.0, **_):
+    t=tt(d); x=signal.sawtooth(2*np.pi*(62+14*np.sin(np.pi*t/d))*t)*(0.6+0.4*np.sign(np.sin(2*np.pi*23*t))); return (bp(x,120,900)+0.4*bp(noise(d),300,1400))*np.sin(np.pi*t/d)**0.8
+def creak(d=0.8, **_):
+    t=tt(d); f=170+90*np.sin(np.pi*t/d)+40*t/d; ph=2*np.pi*np.cumsum(f)/SR; return bp(signal.sawtooth(ph)*(0.5+0.5*np.sign(np.sin(2*np.pi*(17+10*t)*t))),250,2400)*np.minimum(1,np.minimum(t/0.03,(d-t)/0.1))
+def splash(d=1.2, **_):
+    t=tt(d); return (lp(noise(d),3800)*np.exp(-t*3.2)+0.6*lp(noise(d),500)*np.exp(-t*5))*np.minimum(1,t/0.01)
+FX.update(snore=snore, creak=creak, splash=splash); LEVEL.update(snore=-12, creak=-12, splash=-7)
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
