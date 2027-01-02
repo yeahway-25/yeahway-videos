@@ -57,6 +57,9 @@ Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days 
 - IMPOSSIBLE RULE: Every Lie Makes You An Inch Taller: a man too tall for his own front door on a first date; the mayor's head is in the clouds. Premise 7/7/7/9: an inch is invisible, so let all her old lies arrive at once.
 - IMPOSSIBLE RULE: You Only Get 100 Steps A Day: a counter over every head; he is on 97 and the bus is across the road; rich people buy steps. Premise 6/6/6/8: wheels beat the rule, so count any movement.
 - IMPOSSIBLE RULE: Your Shadow Tells Everyone Your Secrets: USED Jan 1.
+- IMPOSSIBLE RULE: Every Dollar Screams When You Spend It: USED Jan 2.
+- IMPOSSIBLE RULE: Every House Walks Away At Night: a man in a towel chases his own house. Premise 8/6/8/9: the reason it runs must be planted early.
+- IMPOSSIBLE RULE: When Your Phone Dies, You Fall Asleep. Premise 7/7/5/6: needs one strong payoff picture, no wedding.
 - IMPOSSIBLE RULE: The Whole City Shares One Alarm Clock: one kid holds the button.
 - IMPOSSIBLE RULE: You Can Sell Your Sleep: a price board for hours of sleep; the richest woman naps for a year.
 - GOODBYE: Everyone Voted To Ban Bedtime: a sleepy pillow character carried out of town; night one is a party, by night four pilots, teachers and dogs are falling over.
@@ -89,6 +92,7 @@ Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days 
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2027-01-02 (2nd run, live 7 pm) | IMPOSSIBLE RULE | all money screams when you spend it | burger diner, rent-day night, wallet, queue, cash register | Ten, a $10 bill, and Pete in a blue beanie | Ten himself, clings and guilt-trips | the change is a coin baby, screams at a gumball machine | Every Dollar Screams When You Spend It 💸 | https://www.youtube.com/shorts/zoRI6Hy8tSg | -
 - 2027-01-02 (1st run, live 5 pm) | RUIN | her solid gold trophy | kitchen, night street, den, bedroom, garden, 1940 lab, porch | girl with a blue bob and pink goggles | her brother, calls it soup, trusts a $5,000 safe | the burglar mails his trophy back: plastic | She Dissolved Her Solid Gold Trophy In Acid 🏆 | https://www.youtube.com/shorts/bOY_ZVWU4cI | -
 - 2027-01-01 (3rd run, live 9 pm) | GOODBYE | the monster under the bed | bedroom, curb, under the bed, sunset street, bus stop | fluffy purple monster, and Zoe in yellow pajamas | the girl herself, drags him out, then begs | CRUNCH under your bed, 'let him eat' | She Evicted The Monster Under Her Bed 👹 | https://www.youtube.com/shorts/souBOGkNjk0 | -
 - 2027-01-01 (2nd run, live 7 pm) | IMPOSSIBLE RULE | everybody's shadow shouts their secrets | street, pool, poker, noon, candlelit restaurant, chapel | Sam with a hidden ring | his own shadow, then the dark itself | 'any objections?', every shadow raises its hand | Your Shadow Tells Everyone Your Secrets 🤫 | https://www.youtube.com/shorts/GkoFWrk0YBo | -

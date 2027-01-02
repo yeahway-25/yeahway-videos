@@ -1,0 +1,143 @@
+{
+ "title": "Every Dollar Screams When You Spend It",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.12,
+ "lead": 0.05,
+ "outro": 1.55,
+ "gap": 0.2,
+ "music": "audio/score.wav",
+ "sources": [
+  "Made-up story"
+ ],
+ "lines": [
+  {
+   "text": "Here, your money SCREAMS when you spend it.",
+   "caps": "HERE, YOUR | *MONEY | *SCREAMS | WHEN YOU | *SPEND IT",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Rent day? Sounds like a horror movie.",
+   "caps": "*RENT DAY? | SOUNDS LIKE | A *HORROR | *MOVIE",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.16
+  },
+  {
+   "text": "Credit cards don't scream. They giggle.",
+   "caps": "*CREDIT CARDS | DON'T *SCREAM | THEY *GIGGLE",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.26
+  },
+  {
+   "text": "And Pete? Pete just wants a burger.",
+   "caps": "AND *PETE? | PETE JUST | WANTS A | *BURGER",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "But his last ten won't let go.",
+   "caps": "BUT HIS | LAST *TEN | WON'T | *LET GO",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "I was your BIRTHDAY money!",
+   "caps": "I WAS YOUR | *BIRTHDAY | MONEY!",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.14,
+   "voice": "am_fenrir"
+  },
+  {
+   "text": "Forty people are waiting.",
+   "caps": "*FORTY PEOPLE | ARE *WAITING",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "He screams so loud, the windows crack.",
+   "caps": "HE SCREAMS | SO *LOUD | THE *WINDOWS | *CRACK",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "And then... something screams BACK.",
+   "caps": "AND THEN | *SOMETHING | SCREAMS *BACK",
+   "speed": 1.05,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "From INSIDE the register.",
+   "caps": "FROM *INSIDE | THE *REGISTER",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.42
+  },
+  {
+   "text": "Another ten. With eyelashes.",
+   "caps": "*ANOTHER TEN | WITH | *EYELASHES",
+   "speed": 1.02,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "Ten shuts up. Fixes his corners.",
+   "caps": "TEN *SHUTS UP | FIXES HIS | *CORNERS",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Pete who?",
+   "caps": "PETE *WHO?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.14,
+   "voice": "am_fenrir"
+  },
+  {
+   "text": "And he jumps right in.",
+   "caps": "AND HE | *JUMPS | RIGHT *IN",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.36
+  },
+  {
+   "text": "Subscribe. It's free, so nobody screams.",
+   "caps": "*SUBSCRIBE | IT'S *FREE | SO NOBODY | *SCREAMS",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "Pete finally gets his burger. Then the drawer pops open.",
+   "caps": "PETE FINALLY | GETS HIS | *BURGER | THEN THE | *DRAWER | POPS *OPEN",
+   "speed": 1.12,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Daddy?",
+   "caps": "*DADDY?",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.3,
+   "voice": "af_bella"
+  },
+  {
+   "text": "And THAT'S where change comes from.",
+   "caps": "AND *THAT'S | WHERE *CHANGE | COMES FROM",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.2
+  }
+ ]
+}
