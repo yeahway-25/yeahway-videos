@@ -84,9 +84,12 @@ Judge RUIN and OUTSMART after the first 8 new-format Shorts are at least 3 days 
 - RUIN: He Flattened All 4 Tires On His New Truck: USED Dec 31.
 - RUIN: She Gave Her Show Horse Zebra Stripes: horseflies struggle to land on stripes (studies on horses and cows). Premise 6/7/6/9: make it a stand-perfectly-still contest, not a race.
 - RUIN: She Stabbed A Hole In Her Own Ceiling: USED Jan 1.
+- RUIN: She Dissolved Her Solid Gold Trophy In Acid: USED Jan 2.
+- RUIN: He Wrapped His Brand-New House In Tinfoil: wildfire, fire crews wrap cabins in reflective fire-resistant wrap (not kitchen foil; verify with 2 sources), an alien ship likes the shine. Premise 5/6/9/8: make it look ruinous, not silly.
 - RUIN: He Hung 40 Beehives Around His Mango Trees: elephants raid farms at night and avoid bees; real beehive fences are hives hung on a wire that swings when an elephant bumps it (verify with 2 sources; a deterrent, not a guarantee). Premise 7/9/8/9.
 
 ## Log (newest first): date | format | nice thing or system | place | hero | doubter and how | ending | title | views and subs at 3 days
+- 2027-01-02 (1st run, live 5 pm) | RUIN | her solid gold trophy | kitchen, night street, den, bedroom, garden, 1940 lab, porch | girl with a blue bob and pink goggles | her brother, calls it soup, trusts a $5,000 safe | the burglar mails his trophy back: plastic | She Dissolved Her Solid Gold Trophy In Acid 🏆 | https://www.youtube.com/shorts/bOY_ZVWU4cI | -
 - 2027-01-01 (3rd run, live 9 pm) | GOODBYE | the monster under the bed | bedroom, curb, under the bed, sunset street, bus stop | fluffy purple monster, and Zoe in yellow pajamas | the girl herself, drags him out, then begs | CRUNCH under your bed, 'let him eat' | She Evicted The Monster Under Her Bed 👹 | https://www.youtube.com/shorts/souBOGkNjk0 | -
 - 2027-01-01 (2nd run, live 7 pm) | IMPOSSIBLE RULE | everybody's shadow shouts their secrets | street, pool, poker, noon, candlelit restaurant, chapel | Sam with a hidden ring | his own shadow, then the dark itself | 'any objections?', every shadow raises its hand | Your Shadow Tells Everyone Your Secrets 🤫 | https://www.youtube.com/shorts/GkoFWrk0YBo | -
 - 2027-01-01 (1st run, live 5 pm) | RUIN | her own ceiling under an overflowing bathtub | cutaway house: mint flat, orange flat, pink bathroom | ginger girl in blue overalls | Frank next door, screams, props his up with mops and Grandma | the bather lands in his living room, 'Got a towel?' 'Five dollars.' | She Stabbed A Hole In Her Own Ceiling 🪛 | https://www.youtube.com/shorts/y9BuyjYiwMo | -

@@ -1,0 +1,124 @@
+{
+ "title": "She Dissolved Her Solid Gold Trophy In Acid",
+ "voice": "am_puck:0.5,am_liam:0.5",
+ "speed": 1.1,
+ "lead": 0.05,
+ "outro": 0.4,
+ "gap": 0.3,
+ "music": "bounce",
+ "sources": [
+  "Invented story. Trick is real: in Copenhagen in 1940 de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in acid; the orange solution sat on a lab shelf through the war, the gold was precipitated out and the medals recast, presented 1952 (aip.org/library/the-invisible-prize; sydney.edu.au/news-opinion/news/2017/07/05/gold-slips-past-nazis.html). Acids and powder are never named."
+ ],
+ "lines": [
+  {
+   "text": "She's DISSOLVING her solid gold trophy... in acid!",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Because a burglar is robbing the whole street.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.18
+  },
+  {
+   "text": "Her brother locks HIS in a five thousand dollar safe.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "\"Yours is SOUP!\"",
+   "speed": 1.06,
+   "para": true,
+   "gap": 0.2,
+   "voice": "bm_lewis"
+  },
+  {
+   "text": "She just puts it on a shelf. Next to the pickles.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "Midnight. He checks the freezer.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.08
+  },
+  {
+   "text": "The mattress. Under the fish.",
+   "speed": 1.16,
+   "para": true,
+   "gap": 0.12
+  },
+  {
+   "text": "He takes the ENTIRE safe.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.24
+  },
+  {
+   "text": "And then... he gets thirsty.",
+   "speed": 1.04,
+   "para": true,
+   "gap": 0.2
+  },
+  {
+   "text": "\"Ooh. Orange juice.\"",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.2,
+   "voice": "am_onyx"
+  },
+  {
+   "text": "One sniff...",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.6
+  },
+  {
+   "text": "He puts it back.",
+   "speed": 1.08,
+   "para": true,
+   "gap": 0.28
+  },
+  {
+   "text": "Next morning? One spoon of powder, and the gold falls right out.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.14
+  },
+  {
+   "text": "Brown mud. Fire.",
+   "speed": 1.1,
+   "para": true,
+   "gap": 0.1
+  },
+  {
+   "text": "TROPHY.",
+   "speed": 1.0,
+   "para": true,
+   "gap": 0.62
+  },
+  {
+   "text": "Scientists really did this to hide two Nobel medals from the Nazis.",
+   "speed": 1.18,
+   "para": true,
+   "gap": 0.22
+  },
+  {
+   "text": "And her brother's trophy? The burglar mailed it back.",
+   "speed": 1.14,
+   "para": true,
+   "gap": 0.3
+  },
+  {
+   "text": "It's plastic.",
+   "speed": 0.98,
+   "para": true,
+   "gap": 0.3
+  }
+ ]
+}
